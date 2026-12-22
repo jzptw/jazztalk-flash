@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:08:16+08:00",
+  "updated_at": "2026-12-23T04:01:28+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -21,6 +21,13 @@
       "source": "The Australian（引述澳洲航空）",
       "title": "澳洲航空 A220 機師勞資行動至 12/27，12/22 取消 20 班國內線、增開 22 班疏運",
       "url": "https://www.theaustralian.com.au/business/aviation/qantas-puts-on-larger-aircraft-to-counter-christmas-flight-cancellations-as-pilots-strike/news-story/d0200faaa7b155e0c4a295a0b5a66073"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "航班異動",
+      "source": "印度民航部",
+      "title": "印度民航部確認 SpiceJet 全部定期航班停飛至12/31，1月復飛尚未確定",
+      "url": "https://sansad.in/getFile/annex/272/AU21_3YnYT1.pdf?source=pqars"
     },
     {
       "date": "2026-12-21",
@@ -77,13 +84,6 @@
       "source": "長榮航空",
       "title": "長榮航空12/22至2027/1/8買哩程最高65折，5萬哩起適用，每次兌換購買哩程最多占50%",
       "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "機場動態",
-      "source": "中華航空",
-      "title": "華信航空 2027/1/21 起廈門飛桃園、高雄航班改由翔安機場出發，於港澳臺國際出發廳 D 區報到",
-      "url": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/announcements"
     }
   ]
 }
