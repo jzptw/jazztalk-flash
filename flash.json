@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:11:35+08:00",
+  "updated_at": "2026-12-22T20:01:59+08:00",
   "items": [
     {
       "date": "2026-12-21",
@@ -30,6 +30,13 @@
       "url": "https://news.koreanair.com/2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC-%ED%86%B5%ED%95%A9-%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%B6%9C%EB%B2%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%ED%95%AD%EA%B3%B5%EC%82%B0%EC%97%85"
     },
     {
+      "date": "2026-12-21",
+      "category": "機隊動態",
+      "source": "波音",
+      "title": "波音777-9取證試飛完成75%，獲准推進至近90%，GE9X密封件修正未通過驗證，交機時程仍待確認",
+      "url": "https://www.boeing.com/features/2026/12/777-9-completes-75-of-certification-flight-tests"
+    },
+    {
       "date": "2026-12-22",
       "category": "航空會籍",
       "source": "英國航空",
@@ -56,13 +63,6 @@
       "source": "長榮航空",
       "title": "長榮航空12/22至2027/1/8買哩程最高65折，5萬哩起適用，每次兌換購買哩程最多占50%",
       "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html"
-    },
-    {
-      "date": "2026-12-15",
-      "category": "哩程優惠",
-      "source": "新加坡航空",
-      "title": "新航 2027 年 1 月新加坡飛台北 SQ876、SQ878 經濟艙單程 10,850 哩另加稅費，12/31 前限量兌換",
-      "url": "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/krisflyer-spontaneous-escapes/"
     },
     {
       "date": "2026-12-20",
