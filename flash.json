@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-12-22T11:09:00+08:00",
+  "items": [
+    {
+      "date": "2026-12-22",
+      "category": "台灣航空",
+      "source": "臺灣證券交易所",
+      "title": "星宇航空現增每股 15.5 元，12/22 至 12/24 開放申購，每人可申購 2 張",
+      "url": "https://www.twse.com.tw/announcement/publicForm?response=html&yy=2026"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "機型調度",
+      "source": "AeroRoutes 班表",
+      "title": "國航 12/31 北京首都往返深圳，CA1313、CA1314 暫排 Boeing 747-400 執飛",
+      "url": "https://www.aeroroutes.com/eng/261221-cadec26szx"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "新航線",
+      "source": "AeroRoutes 班表",
+      "title": "濟州航空預計 2027 年 2 月開航濟州往返成都天府、重慶，各每週 2 班",
+      "url": "https://www.aeroroutes.com/eng/261221-7c1q27cn"
+    }
+  ]
+}
