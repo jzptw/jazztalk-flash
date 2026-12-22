@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-22T14:21:23+08:00",
+  "updated_at": "2026-12-22T15:14:04+08:00",
   "items": [
+    {
+      "date": "2026-12-21",
+      "category": "航班異動",
+      "source": "阿拉斯加航空",
+      "title": "西雅圖暴雪後續：阿拉斯加航空累計取消逾 600 班，合資格機票可免費改搭至 12/25",
+      "url": "https://news.alaskaair.com/on-the-record/alaska-airlines-statement-on-dec-20-seattle-snowstorm/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "罷工預警",
+      "source": "葡萄牙勞動主管機關 DGERT",
+      "title": "葡萄牙 easyJet 空服員預告 12/30 至 2027/1/3 罷工，政府公布最低服務安排",
+      "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
+    },
     {
       "date": "2026-12-17",
       "category": "航空整併",
@@ -12,7 +26,7 @@
       "date": "2026-12-18",
       "category": "轉點優惠",
       "source": "傑私聊",
-      "title": "Rove 轉點至日航、土耳其航空，依會籍加贈 50% 至 65%，12/24 截止",
+      "title": "Rove 轉點至日航、土耳其航空依會籍加贈 50% 至 65%，台北時間 12/25 12:59 截止",
       "url": "https://jazztalk.tw/rove-transfer-bonuses/"
     },
     {
@@ -70,20 +84,6 @@
       "source": "傑私聊",
       "title": "阿拉斯加航空開放 3 家航空會籍匹配，限美加居民，6 個月飛滿 4 個合格航段可保銀卡至 2029 年 1 月底",
       "url": "https://jazztalk.tw/alaska-airlines-atmos-rewards-status-match-2027-2029/"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "航班異動",
-      "source": "AeroRoutes 班表",
-      "title": "大溪地航空延長東京成田往返帕皮提季節性停飛期，2027 年 7 月 8 日至 10 月 30 日已停止訂位",
-      "url": "https://www.aeroroutes.com/eng/261221-tnns27"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "新航線",
-      "source": "AeroRoutes 班表",
-      "title": "濟州航空預計 2027 年 2 月開航濟州往返成都天府、重慶，各每週 2 班",
-      "url": "https://www.aeroroutes.com/eng/261221-7c1q27cn"
     }
   ]
 }
