@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-22T20:01:59+08:00",
+  "updated_at": "2026-12-22T21:12:20+08:00",
   "items": [
+    {
+      "date": "2026-12-22",
+      "category": "航班異動",
+      "source": "達美航空",
+      "title": "美國東岸、中西部及東南部12/23–24冬季天候預警，達美指定機場合資格機票可改搭至12/27",
+      "url": "https://www.delta.com/us/en/advisories/weather-alerts/overview"
+    },
     {
       "date": "2026-12-21",
       "category": "航班異動",
@@ -23,11 +30,11 @@
       "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
     },
     {
-      "date": "2026-12-17",
-      "category": "航空整併",
-      "source": "大韓航空",
-      "title": "大韓航空 12/17 合併韓亞，原 OZ 航班全改為 KE，旅客可沿用原 6 碼訂位代號",
-      "url": "https://news.koreanair.com/2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC-%ED%86%B5%ED%95%A9-%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%B6%9C%EB%B2%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%ED%95%AD%EA%B3%B5%EC%82%B0%EC%97%85"
+      "date": "2026-12-21",
+      "category": "會員公告",
+      "source": "國泰航空",
+      "title": "國泰會員系統2027/1/1 00:00–10:00暫停登入及帳戶功能，當日旅客宜先連結訂位",
+      "url": "https://www.cathaypacific.com/cx/zh_TW/latest-news/security-and-operational-changes/system-maintenance-membership-programme-20270101.html"
     },
     {
       "date": "2026-12-21",
@@ -35,13 +42,6 @@
       "source": "波音",
       "title": "波音777-9取證試飛完成75%，獲准推進至近90%，GE9X密封件修正未通過驗證，交機時程仍待確認",
       "url": "https://www.boeing.com/features/2026/12/777-9-completes-75-of-certification-flight-tests"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "航空會籍",
-      "source": "英國航空",
-      "title": "英航與南航合作擴大：中英直飛可累積英航定級積分，銀卡及金卡可攜1人使用指定貴賓室",
-      "url": "https://www.britishairways.com/content/information/partners-and-alliances/our-partnership-with-china-southern"
     },
     {
       "date": "2026-12-18",
