@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:03:25+08:00",
+  "updated_at": "2026-12-22T18:11:20+08:00",
   "items": [
     {
       "date": "2026-12-21",
@@ -37,6 +37,13 @@
       "url": "https://jazztalk.tw/rove-transfer-bonuses/"
     },
     {
+      "date": "2026-12-20",
+      "category": "機票優惠",
+      "source": "中華航空",
+      "title": "華航67週年台灣出發優惠延至12/25，指定商務、豪經、經濟艙88折，部分歐洲航班85折",
+      "url": "https://party67.china-airlines.com/"
+    },
+    {
       "date": "2026-12-12",
       "category": "機票優惠",
       "source": "長榮航空",
@@ -49,6 +56,13 @@
       "source": "星宇航空",
       "title": "星宇航空台灣始發精選航線 88 折起，12/25 截止，指定豪經艙及經濟艙適用",
       "url": "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/2026_promotion"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "哩程優惠",
+      "source": "長榮航空",
+      "title": "長榮航空12/22至2027/1/8買哩程最高65折，5萬哩起適用，每次兌換購買哩程最多占50%",
+      "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html"
     },
     {
       "date": "2026-12-15",
@@ -70,20 +84,6 @@
       "source": "中華航空",
       "title": "華信航空 2027/1/21 起廈門飛桃園、高雄航班改由翔安機場出發，於港澳臺國際出發廳 D 區報到",
       "url": "https://www.china-airlines.com/tw/zh/prepare-for-the-fly/information/announcements"
-    },
-    {
-      "date": "2026-12-16",
-      "category": "航空會籍",
-      "source": "美國航空",
-      "title": "美國航空 2027 年 3 月 1 日調高白金以上會籍門檻，5 月 4 日新增 Silverbird 會籍",
-      "url": "https://news.aa.com/news/news-details/2026/American-Airlines-launches-AAdvantage-Silverbird-tier-creating-an-easy-path-to-status-and-rewards-AADV-12/default.aspx"
-    },
-    {
-      "date": "2026-12-16",
-      "category": "飯店會籍",
-      "source": "傑私聊",
-      "title": "IHG 定級點數開放購買至 12 月 30 日，部分白金會員可用 US$800 升鑽並取得 12 萬點",
-      "url": "https://jazztalk.tw/ihg-buy-elite-qualifying-points-800-diamond-status-december-30/"
     }
   ]
 }
