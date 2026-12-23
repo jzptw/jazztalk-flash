@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:05:42+08:00",
+  "updated_at": "2026-12-23T15:08:55+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -45,10 +45,24 @@
     },
     {
       "date": "2026-12-23",
+      "category": "機場費用",
+      "source": "TRAICY（引述成田機場）",
+      "title": "成田機場2027/4/1起發券及搭乘的國際線PSFC調漲約26%，T1／T2成人出境2,460→3,100日圓、T3為1,370→1,730日圓，保安費700日圓不變",
+      "url": "https://www.traicy.com/posts/20261223400505/"
+    },
+    {
+      "date": "2026-12-23",
       "category": "國內航班",
       "source": "經濟日報（引述民航局）",
       "title": "2027年228連假離島機票12/28 09:00開賣，澎湖、金門、馬祖共79,638席，尖峰票退票費最高10%至30%",
       "url": "https://money.udn.com/money/story/122328/9957287"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "行李規定",
+      "source": "Aviation Wire（核對ANA規定）",
+      "title": "全日空2027/1/1起國內外航班行動電源每個上限由160Wh降至100Wh，每人最多2個，不得託運；日航亦適用100Wh上限",
+      "url": "https://www.aviationwire.jp/archives/356992"
     },
     {
       "date": "2026-12-22",
@@ -56,6 +70,13 @@
       "source": "AeroTime（引述日航官方安全報告）",
       "title": "日航亂流安全帶燈亮起時空服員須立即就座，不再先檢查洗手間；可預判亂流仍須提前完成客艙準備",
       "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "機場費用",
+      "source": "日本國土交通省",
+      "title": "關西機場T1國際線2027/4/1起發券及搭乘，成人出境設施費由3,310增至3,680日圓、轉機由660增至740日圓",
+      "url": "https://www.mlit.go.jp/report/press/kouku18_hh_000064.html"
     },
     {
       "date": "2026-12-21",
@@ -100,11 +121,25 @@
       "url": "https://www.aeroroutes.com/eng/261222-eknw27tpe"
     },
     {
+      "date": "2026-12-17",
+      "category": "航空整併",
+      "source": "大韓航空",
+      "title": "大韓航空12/17正式合併韓亞航空，原OZ航班改為KE，既有6碼訂位代號仍有效，報到櫃檯及貴賓室整合",
+      "url": "https://news.koreanair.com/?p=34478"
+    },
+    {
       "date": "2026-12-22",
       "category": "航班容量",
       "source": "Reuters（引述FAA）",
       "title": "美國FAA擬於2027年1月初與航司商討聖地牙哥機場夏季減班，尚未公布減班數量及生效日期",
       "url": "https://www.reuters.com/business/aerospace-defense/faa-convene-meeting-cut-flights-san-diego-airport-citing-congestion-2026-12-22/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空營運",
+      "source": "TOKI AIR",
+      "title": "日本TOKI AIR於12/23獲東京地方法院裁定開始民事再生程序，將在法院及監督委員監督下持續營運",
+      "url": "https://tokiair.com/news/7479/"
     },
     {
       "date": "2026-12-22",
@@ -135,11 +170,25 @@
       "url": "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202612/t20261221_31067.html"
     },
     {
+      "date": "2026-12-23",
+      "category": "航線新增",
+      "source": "福岡縣政府",
+      "title": "大韓航空2027/2/1首開仁川至北九州定期客運航線每日一班，2/1至3/1連同真航空暫增至每日3班",
+      "url": "https://www.pref.fukuoka.lg.jp/press-release/kkj-ke-icn.html"
+    },
+    {
       "date": "2026-12-22",
       "category": "航空財務",
       "source": "臺灣證券交易所",
       "title": "星宇航空現金增資公開申購12/24截止，承銷價每股15.5元、公開申購25,504張，每人申購2張，12/29抽籤",
       "url": "https://www.twse.com.tw/announcement/publicForm?response=html&yy=2026"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "航線首航",
+      "source": "加拿大航空",
+      "title": "加拿大航空12/17首航溫哥華至札幌新千歲，787每週3班冬季航班，至2027/3/25溫哥華末班",
+      "url": "https://www.aircanada.com/media/air-canada-launches-canadas-only-non-stop-service-to-sapporo-japan-from-vancouver/"
     },
     {
       "date": "2026-12-22",
@@ -198,6 +247,13 @@
       "url": "https://caa.gov.vn/hoat-dong-nganh/vietjet-air-nhan-14-tau-bay-moi-trong-14-ngay-don-sieu-pham-a330neo-20261220055658757.htm"
     },
     {
+      "date": "2026-12-20",
+      "category": "機隊交付",
+      "source": "AeroTime（引述波音）",
+      "title": "加拿大航空接收首架787-10（C-GAGC），集齊787三款機型，新客艙332席含4席Signature Plus高階商務艙",
+      "url": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival"
+    },
+    {
       "date": "2026-12-22",
       "category": "機隊取證",
       "source": "Aerospace Global News（媒體）",
@@ -212,11 +268,25 @@
       "url": "https://www.aeroroutes.com/eng/261222-ua1q27sfoicn"
     },
     {
+      "date": "2026-12-22",
+      "category": "航空整併",
+      "source": "AIRDO（共同公告）",
+      "title": "ANA控股收購AIRDO與Solaseed Air母公司RPW最終契約延至2027年1月，股東會延至3月上旬，4/1生效目標不變",
+      "url": "https://www.airdo.jp/corporate/release/2026/release-10763.html"
+    },
+    {
       "date": "2026-12-21",
       "category": "機隊策略",
       "source": "Handelsblatt（引述管理層）",
       "title": "漢莎主品牌規劃至 2030 年短程機隊由 160 架縮至 105 架、長程增至 110 架，另計畫裁減 1,000 職位",
       "url": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-baut-die-kernmarke-des-konzerns-um/100272930.html"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "客艙產品",
+      "source": "AeroRoutes（初步班表）",
+      "title": "阿提哈德194席A321LR首航由2027/1/1延至最早3/28，配置頭等2席、商務6席、經濟186席，先投入印度航線",
+      "url": "https://www.aeroroutes.com/eng/261221-eyns2732q"
     },
     {
       "date": "2026-12-22",
@@ -259,6 +329,13 @@
       "source": "波音",
       "title": "UPS正式訂購20架波音貨機，包含8架777F及12架777-8F，另有8架777-8F選購權",
       "url": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "機場設施",
+      "source": "史基浦機場",
+      "title": "阿姆斯特丹史基浦機場新A碼頭完工，55,000平方公尺、10個登機門，預計2027年4月中啟用，初期供申根航班使用",
+      "url": "https://news.schiphol.com/construction-of-new-pier-a-complete-schiphol-prepares-pier-for-its-first-travellers/"
     },
     {
       "date": "2026-12-21",
