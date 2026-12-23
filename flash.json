@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:03:29+08:00",
+  "updated_at": "2026-12-23T16:40:41+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -44,13 +44,6 @@
       "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
     },
     {
-      "date": "2026-12-19",
-      "category": "罷工異動",
-      "source": "Daily Nation（引述工會）",
-      "title": "肯亞民航員工原訂12/23罷工暫停至2027/1/8，聖誕期間罷工威脅解除，勞資協議仍待批准",
-      "url": "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516"
-    },
-    {
       "date": "2026-12-23",
       "category": "機場費用",
       "source": "TRAICY（引述成田機場）",
@@ -72,32 +65,11 @@
       "url": "https://money.udn.com/money/story/122328/9957287"
     },
     {
-      "date": "2026-12-19",
-      "category": "行李規定",
-      "source": "Aviation Wire（核對ANA規定）",
-      "title": "全日空2027/1/1起國內外航班行動電源每個上限由160Wh降至100Wh，每人最多2個，不得託運；日航亦適用100Wh上限",
-      "url": "https://www.aviationwire.jp/archives/356992"
-    },
-    {
       "date": "2026-12-22",
       "category": "飛航安全",
       "source": "AeroTime（引述日航官方安全報告）",
       "title": "日航亂流安全帶燈亮起時空服員須立即就座，不再先檢查洗手間；可預判亂流仍須提前完成客艙準備",
       "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot"
-    },
-    {
-      "date": "2026-12-17",
-      "category": "飛航規定",
-      "source": "交通部民航局",
-      "title": "廈門翔安機場預計2027/1/21啟用，民航局公布金廈航管協調協議，保障金門機場既有運作",
-      "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=7da786a4-6653-4daa-bddf-3cadf799dc3d"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "機場費用",
-      "source": "日本國土交通省",
-      "title": "關西機場T1國際線2027/4/1起發券及搭乘，成人出境設施費由3,310增至3,680日圓、轉機由660增至740日圓",
-      "url": "https://www.mlit.go.jp/report/press/kouku18_hh_000064.html"
     },
     {
       "date": "2026-12-21",
@@ -121,13 +93,6 @@
       "url": "https://news.alaskaair.com/loyalty/ready-to-make-a-move-atmos-rewards-will-match-members-status/"
     },
     {
-      "date": "2026-12-19",
-      "category": "哩程購買",
-      "source": "Mainly Miles（媒體核對價目）",
-      "title": "英航 Avios Balance Boost 12/1調漲，美元帳戶3倍加購每點由1.20升至1.258美分，漲幅約4.8%",
-      "url": "https://mainlymiles.com/2026/12/19/british-airways-devalues-avios-balance-boost-now-from-1-64-cents/"
-    },
-    {
       "date": "2026-12-21",
       "category": "會員公告",
       "source": "國泰航空",
@@ -140,13 +105,6 @@
       "source": "AeroRoutes（初步班表）",
       "title": "阿聯酋航空初步班表：2027/10/31至2028/2/28移除台北杜拜A350每日航班，保留A380每日一班",
       "url": "https://www.aeroroutes.com/eng/261222-eknw27tpe"
-    },
-    {
-      "date": "2026-12-17",
-      "category": "航空整併",
-      "source": "大韓航空",
-      "title": "大韓航空12/17正式合併韓亞航空，原OZ航班改為KE，既有6碼訂位代號仍有效，報到櫃檯及貴賓室整合",
-      "url": "https://news.koreanair.com/?p=34478"
     },
     {
       "date": "2026-12-22",
@@ -212,13 +170,6 @@
       "url": "https://www.twse.com.tw/announcement/publicForm?response=html&yy=2026"
     },
     {
-      "date": "2026-12-18",
-      "category": "航線首航",
-      "source": "加拿大航空",
-      "title": "加拿大航空12/17首航溫哥華至札幌新千歲，787每週3班冬季航班，至2027/3/25溫哥華末班",
-      "url": "https://www.aircanada.com/media/air-canada-launches-canadas-only-non-stop-service-to-sapporo-japan-from-vancouver/"
-    },
-    {
       "date": "2026-12-22",
       "category": "轉點異動",
       "source": "Doctor of Credit（媒體）",
@@ -233,60 +184,11 @@
       "url": "https://newsroom.hyatt.com/Unscripted_by_Hyatt_Brand_to_Debut_in_Japan_with_Hotels_in_Tokyo_and_Osaka"
     },
     {
-      "date": "2026-12-18",
-      "category": "轉點優惠",
-      "source": "傑私聊",
-      "title": "Rove 轉點至日航、土耳其航空依會籍加贈 50% 至 65%，台北時間 12/25 12:59 截止",
-      "url": "https://jazztalk.tw/rove-transfer-bonuses/"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "機票優惠",
-      "source": "中華航空",
-      "title": "華航67週年台灣出發優惠延至12/25，指定商務、豪經、經濟艙88折，部分歐洲航班85折",
-      "url": "https://party67.china-airlines.com/"
-    },
-    {
       "date": "2026-12-22",
       "category": "哩程優惠",
       "source": "One Mile at a Time（媒體實測）",
       "title": "Miles & More 指定帳戶 Bundle&Go 買哩程最高加贈60%，美國帳戶24萬哩US$3,160，限量且未公布統一截止日",
       "url": "https://onemileatatime.com/deals/buy-lufthansa-miles/"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "哩程優惠",
-      "source": "長榮航空",
-      "title": "長榮航空12/22至2027/1/8買哩程最高65折，5萬哩起適用，每次兌換購買哩程最多占50%",
-      "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "貴賓室",
-      "source": "達美航空條款",
-      "title": "達美金卡以上會員搭法航、荷航純申根區行程不再享會籍貴賓室待遇，同日合資格非申根航段除外",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/international-partner-skyteam-benefits"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "客艙產品",
-      "source": "全日空",
-      "title": "ANA 更正新客艙機材誤刊資訊，THE Room FX 正式投入日期及航線尚未確定",
-      "url": "https://cad.www.ana.co.jp/ja/sg/special-notice/001675.html"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "機隊交付",
-      "source": "越南民航局",
-      "title": "越捷12/19接收首架389席A330neo及4架A321neo，兩週規劃接收14架新機，首架為40架A330neo訂單之一",
-      "url": "https://caa.gov.vn/hoat-dong-nganh/vietjet-air-nhan-14-tau-bay-moi-trong-14-ngay-don-sieu-pham-a330neo-20261220055658757.htm"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "機隊交付",
-      "source": "AeroTime（引述波音）",
-      "title": "加拿大航空接收首架787-10（C-GAGC），集齊787三款機型，新客艙332席含4席Signature Plus高階商務艙",
-      "url": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival"
     },
     {
       "date": "2026-12-22",
@@ -308,13 +210,6 @@
       "source": "AIRDO（共同公告）",
       "title": "ANA控股收購AIRDO與Solaseed Air母公司RPW最終契約延至2027年1月，股東會延至3月上旬，4/1生效目標不變",
       "url": "https://www.airdo.jp/corporate/release/2026/release-10763.html"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "機型異動",
-      "source": "AeroRoutes（班表）",
-      "title": "大韓航空2027/2/28及3/4仁川至巴塞隆納KE915／916擬改用407席A380，配合MWC展期",
-      "url": "https://www.aeroroutes.com/eng/261217-kefeb27bcn"
     },
     {
       "date": "2026-12-21",
@@ -345,13 +240,6 @@
       "url": "https://www.rtve.es/noticias/20261222/plus-ultra-despedira-617-trabajadores-mantendra-plantilla-minima-salvar-aerolinea/17370805.shtml"
     },
     {
-      "date": "2026-12-18",
-      "category": "航空營運",
-      "source": "瑞士國際航空（資方估算）",
-      "title": "瑞航稱機師工會方案恐需增加400個全職機師職位，約30%機隊可能停飛，目前未宣布實際減班",
-      "url": "https://newsroom.swiss.com/en/cla-negotiations-swiss-calls-on-aeropers-to-present-the-full-facts-and-workable-solutions/"
-    },
-    {
       "date": "2026-12-22",
       "category": "航空整併",
       "source": "Volaris、Viva 聯合聲明",
@@ -366,25 +254,11 @@
       "url": "https://www.qatarairways.com/press-releases/en-WW/278731-qatar-airways-cargo-welcomes-new-boeing-777-freighter-unveils-dedicated-aerospace-product-livery-featuring-ge-aerospace-genx-1b-engine/"
     },
     {
-      "date": "2026-12-17",
-      "category": "貨機訂單",
-      "source": "波音",
-      "title": "UPS正式訂購20架波音貨機，包含8架777F及12架777-8F，另有8架777-8F選購權",
-      "url": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters"
-    },
-    {
       "date": "2026-12-21",
       "category": "航空財務",
       "source": "AIP Capital 官方新聞稿",
       "title": "JetSMART取得US$8,800萬新機預付款融資，2026年底目標62架空巴客機、2030年超過100架",
       "url": "https://www.prnewswire.com/news-releases/aip-capital-and-jetsmart-complete-financing-agreement-to-support-fleet-expansion-302972616.html"
-    },
-    {
-      "date": "2026-12-17",
-      "category": "機場設施",
-      "source": "史基浦機場",
-      "title": "阿姆斯特丹史基浦機場新A碼頭完工，55,000平方公尺、10個登機門，預計2027年4月中啟用，初期供申根航班使用",
-      "url": "https://news.schiphol.com/construction-of-new-pier-a-complete-schiphol-prepares-pier-for-its-first-travellers/"
     },
     {
       "date": "2026-12-21",
