@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:02:00+08:00",
+  "updated_at": "2026-12-23T21:07:45+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -70,6 +70,13 @@
       "source": "Mensajero（引述工會及政府）",
       "title": "阿根廷民航員工暫停原訂12/22至31的罷工，強制協商期15天，2027/1/4續談",
       "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "入境規定",
+      "source": "ITV（引述希斯洛機場）",
+      "title": "倫敦希斯洛四座航廈完成免掃描護照人臉辨識eGate部署，測試處理速度最高提升25%；台灣護照不在適用名單",
+      "url": "https://www.itv.com/news/london/2026-12-22/heathrow-hails-rollout-of-contactless-e-gate-tech-across-airport"
     },
     {
       "date": "2026-12-23",
@@ -238,6 +245,20 @@
       "source": "民視（引述法新社及黎巴嫩政府）",
       "title": "黎巴嫩第二座國際機場克拉亞特12/23正式展開商業航班，首航開羅，預估年旅客量35萬人",
       "url": "https://www.ftvnews.com.tw/news/detail/2026C23W0574"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（初步班表）",
+      "title": "阿拉斯加航空計畫2027/7/15恢復舊金山－紐瓦克航線，737-900ER每日2班",
+      "url": "https://www.aeroroutes.com/eng/261223-asjul27ewr"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線新增",
+      "source": "AeroRoutes（初步班表）",
+      "title": "阿拉斯加航空規劃2027/5/13至9/29波特蘭－加拿大維多利亞季節航線，Horizon Air E175每日1班",
+      "url": "https://www.aeroroutes.com/eng/261223-asns27pdxyvr"
     },
     {
       "date": "2026-12-22",
