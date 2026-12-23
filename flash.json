@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:01:28+08:00",
+  "updated_at": "2026-12-24T00:08:20+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -7,13 +7,6 @@
       "source": "The Points Guy（各航空公司公告）",
       "title": "美國聖誕天候預警：達美、美航、聯合、西南、阿拉斯加、夏威夷、JetBlue及Frontier提供指定航班彈性改票",
       "url": "https://thepointsguy.com/news/holiday-travel-bad-weather-airlines-issue-flexible-waivers"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "航班異動",
-      "source": "阿拉斯加航空",
-      "title": "西雅圖暴雪後續：阿拉斯加航空累計取消逾 600 班，合資格機票可免費改搭至 12/25",
-      "url": "https://news.alaskaair.com/on-the-record/alaska-airlines-statement-on-dec-20-seattle-snowstorm/"
     },
     {
       "date": "2026-12-23",
@@ -37,13 +30,6 @@
       "url": "https://www.reuters.com/legal/government/india-markets-regulator-probe-spicejet-auditors-resignation-chairman-says-2026-12-22/"
     },
     {
-      "date": "2026-12-21",
-      "category": "罷工預警",
-      "source": "葡萄牙勞動主管機關 DGERT",
-      "title": "葡萄牙 easyJet 空服員預告 12/30 至 2027/1/3 罷工，政府公布最低服務安排",
-      "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
-    },
-    {
       "date": "2026-12-23",
       "category": "燃油附加費",
       "source": "國泰航空",
@@ -63,13 +49,6 @@
       "source": "TRAICY（引述成田機場）",
       "title": "成田機場2027/4/1起發券及搭乘的國際線PSFC調漲約26%，T1／T2成人出境2,460→3,100日圓、T3為1,370→1,730日圓，保安費700日圓不變",
       "url": "https://www.traicy.com/posts/20261223400505/"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "罷工預警",
-      "source": "Mensajero（引述工會及政府）",
-      "title": "阿根廷民航員工暫停原訂12/22至31的罷工，強制協商期15天，2027/1/4續談",
-      "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5"
     },
     {
       "date": "2026-12-22",
@@ -114,13 +93,6 @@
       "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/flight/dadplus.html"
     },
     {
-      "date": "2026-12-21",
-      "category": "轉點異動",
-      "source": "國泰世華銀行",
-      "title": "國泰世華2027/1/1小樹點換哩程調整：Flying Blue由340增至500點，長榮380點、亞萬390點各換1,000哩",
-      "url": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/discount/2027/pointannounceInfo/index.html"
-    },
-    {
       "date": "2026-12-22",
       "category": "哩程兌換",
       "source": "DansDeals（引述阿拉斯加航空）",
@@ -133,20 +105,6 @@
       "source": "阿拉斯加航空",
       "title": "Atmos限美加合資格聯合、達美及西南會員1/31前申請六個月會籍匹配，4／8／20合資格航段保級至2029/1/31",
       "url": "https://news.alaskaair.com/loyalty/ready-to-make-a-move-atmos-rewards-will-match-members-status/"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "哩程累積",
-      "source": "Business Traveller（卡達航空合作條款後續）",
-      "title": "卡達航空與IndiGo哩程合作細節：6E自營航班每合資格美元累積3 Avios、銀卡以上4點，暫不互相兌換",
-      "url": "https://www.businesstraveller.com/news/qatar-airways-indigo-partnership/"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "會員公告",
-      "source": "國泰航空",
-      "title": "國泰會員系統2027/1/1 00:00–10:00暫停登入及帳戶功能，當日旅客宜先連結訂位",
-      "url": "https://www.cathaypacific.com/cx/zh_TW/latest-news/security-and-operational-changes/system-maintenance-membership-programme-20270101.html"
     },
     {
       "date": "2026-12-23",
@@ -191,18 +149,18 @@
       "url": "https://www.reuters.com/legal/litigation/latvias-airbaltic-receives-second-tranche-rescue-funding-worth-134-million-2026-12-23/"
     },
     {
+      "date": "2026-12-23",
+      "category": "航空整併",
+      "source": "KIRO 7（引述ALPA）",
+      "title": "阿拉斯加與夏威夷航空機師以62%反對票否決聯合勞動契約，投票率93.84%，雙方須續談、未宣布罷工",
+      "url": "https://www.kiro7.com/news/local/alaska-hawaiian-airlines-pilots-vote-down-joint-contract/R3OOUQMABJDYBDQL3SLZGVBJ54/"
+    },
+    {
       "date": "2026-12-22",
       "category": "航空會籍",
       "source": "英國航空",
       "title": "英航與南航擴大會員合作：英航會員搭南航中英直飛可累積 Tier Points，南航合資格高卡可使用英航指定貴賓室",
       "url": "https://www.britishairways.com/content/the-british-airways-club/about-tier-points/flights"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "航線異動",
-      "source": "Air Tahiti Nui",
-      "title": "Air Tahiti Nui 成田至大溪地改季節性營運，2027/7/6成田末班、11/2復飛，2028年預計擴大停飛期",
-      "url": "https://www.airtahitinui.com/en/news/corporate/air-tahiti-nui-moves-its-japan-route-seasonal-service"
     },
     {
       "date": "2026-12-22",
@@ -212,11 +170,11 @@
       "url": "https://airlinegeeks.com/2026/12/22/southwest-partners-with-air-china/"
     },
     {
-      "date": "2026-12-21",
-      "category": "航線異動",
-      "source": "中國東方航空",
-      "title": "東航C919於12/19開通上海浦東至澳門每日定期航線，首航採具衛星Wi-Fi的C919客機",
-      "url": "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202612/t20261221_31067.html"
+      "date": "2026-12-22",
+      "category": "客艙產品",
+      "source": "Executive Traveller（媒體及執行長專訪）",
+      "title": "卡達航空A321LR最新報導：160席含16席1-1獨立艙門商務艙，2027/1/4維也納首航、1/5阿布達比、2/17蘇黎世",
+      "url": "https://www.executivetraveller.com/news/qatar-airways-a321lr-business-class-qsuite"
     },
     {
       "date": "2026-12-23",
@@ -252,6 +210,13 @@
       "source": "民視（引述法新社及黎巴嫩政府）",
       "title": "黎巴嫩第二座國際機場克拉亞特12/23正式展開商業航班，首航開羅，預估年旅客量35萬人",
       "url": "https://www.ftvnews.com.tw/news/detail/2026C23W0574"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "法航2027/6/18至10/3巴黎戴高樂－魁北克由每週4班472席777-300ER改為3班324席A350-900，單向週運能減約48.5%",
+      "url": "https://www.aeroroutes.com/eng/261223-afns27yqb"
     },
     {
       "date": "2026-12-23",
@@ -304,6 +269,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "航空勞資",
+      "source": "Forbes（引述APA董事會通知）",
+      "title": "美國航空約1.6萬名機師將於2027年初投票決定是否加入ALPA，若通過預計3/31合併工會，既有勞動契約延續",
+      "url": "https://www.forbes.com/sites/tedreed/2026/12/22/american-airlines-pilots-will-vote-on-whether-to-join-alpa/"
+    },
+    {
+      "date": "2026-12-22",
       "category": "機隊取證",
       "source": "Aerospace Global News（媒體）",
       "title": "波音777-9引擎改良驗證失敗，阿聯酋航空及漢莎已不預期2027年投入營運，波音尚未正式更改交付目標",
@@ -338,20 +310,6 @@
       "url": "https://www.airdo.jp/corporate/release/2026/release-10763.html"
     },
     {
-      "date": "2026-12-21",
-      "category": "機隊策略",
-      "source": "Handelsblatt（引述管理層）",
-      "title": "漢莎主品牌規劃至 2030 年短程機隊由 160 架縮至 105 架、長程增至 110 架，另計畫裁減 1,000 職位",
-      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-baut-die-kernmarke-des-konzerns-um/100272930.html"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "客艙產品",
-      "source": "AeroRoutes（初步班表）",
-      "title": "阿提哈德194席A321LR首航由2027/1/1延至最早3/28，配置頭等2席、商務6席、經濟186席，先投入印度航線",
-      "url": "https://www.aeroroutes.com/eng/261221-eyns2732q"
-    },
-    {
       "date": "2026-12-22",
       "category": "航權異動",
       "source": "Reuters",
@@ -380,32 +338,11 @@
       "url": "https://www.qatarairways.com/press-releases/en-WW/278731-qatar-airways-cargo-welcomes-new-boeing-777-freighter-unveils-dedicated-aerospace-product-livery-featuring-ge-aerospace-genx-1b-engine/"
     },
     {
-      "date": "2026-12-21",
-      "category": "航空財務",
-      "source": "AIP Capital 官方新聞稿",
-      "title": "JetSMART取得US$8,800萬新機預付款融資，2026年底目標62架空巴客機、2030年超過100架",
-      "url": "https://www.prnewswire.com/news-releases/aip-capital-and-jetsmart-complete-financing-agreement-to-support-fleet-expansion-302972616.html"
-    },
-    {
       "date": "2026-12-22",
       "category": "航線異動",
       "source": "倫敦蓋威克機場",
       "title": "蓋威克機場確認奈及利亞Enugu Air倫敦－拉哥斯航線現已營運，每週5班",
       "url": "https://www.mediacentre.gatwickairport.com/news/new-direct-flights-to-lagos-give-london-gatwick-passengers-even-more-choice-across-africa-ef787-40f32.html"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "航空整併",
-      "source": "RTP Açores（引述 SATA）",
-      "title": "Azores Airlines 民營化收到四組具約束力收購提案，擬出售至少75%股權，尚未選定買家",
-      "url": "https://acores.rtp.pt/radio/sata-revela-nome-dos-4-candidatos-a-privatizacao-da-azores-airlines/"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "飯店開幕",
-      "source": "Hyatt",
-      "title": "坎昆首間 Grand Hyatt 全包式度假村開幕，共 500 間客房，指定會員房價可享雙倍點數",
-      "url": "https://newsroom.hyatt.com/2026-Dec-21-GrandHyattCancun"
     },
     {
       "date": "2026-12-23",
@@ -441,6 +378,20 @@
       "source": "英國航空",
       "title": "英航Starlink機材試播BBC News直播至2027/1/29，12/24至26指定頭等及長程商務艙提供聖誕紀念禮品",
       "url": "https://mediacentre.britishairways.com/news/23122026/british-airways-hits-the-high-notes-this-christmas-as-brit-school-students-spread-festive-cheer-at-london-gatwick"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "Discover Airlines取消2027/4/26至10/30原訂慕尼黑－卡加利每週3班A330航線，法蘭克福－卡加利仍最多每日1班",
+      "url": "https://www.aeroroutes.com/eng/261223-4yns27yyc"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "歐羅巴航空2027年夏季馬德里－哈瓦那全季改為每週6班，原訂3/28至10/14每日1班，787-9執飛",
+      "url": "https://www.aeroroutes.com/eng/261223-uxns27cu"
     }
   ]
 }
