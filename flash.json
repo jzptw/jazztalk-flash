@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:07:45+08:00",
+  "updated_at": "2026-12-23T22:02:25+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -184,6 +184,13 @@
       "url": "https://tokiair.com/news/7479/"
     },
     {
+      "date": "2026-12-23",
+      "category": "航空財務",
+      "source": "Reuters（引述航空公司）",
+      "title": "波羅的海航空 airBaltic 收到第二筆1.25億歐元重整融資，累計3億歐元，目標2027年中完成重整",
+      "url": "https://www.reuters.com/legal/litigation/latvias-airbaltic-receives-second-tranche-rescue-funding-worth-134-million-2026-12-23/"
+    },
+    {
       "date": "2026-12-22",
       "category": "航空會籍",
       "source": "英國航空",
@@ -301,6 +308,13 @@
       "source": "Aerospace Global News（媒體）",
       "title": "波音777-9引擎改良驗證失敗，阿聯酋航空及漢莎已不預期2027年投入營運，波音尚未正式更改交付目標",
       "url": "https://aerospaceglobalnews.com/news/boeing-777x-engine-setback-emirates-2027/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "客艙產品",
+      "source": "AeroRoutes（班表）",
+      "title": "維珍航空232席新版A330neo擴大2027年夏季航網，48席商務、56席豪經，6/5起希斯洛－西雅圖規劃每日一班",
+      "url": "https://www.aeroroutes.com/eng/261223-vsns27339"
     },
     {
       "date": "2026-12-22",
