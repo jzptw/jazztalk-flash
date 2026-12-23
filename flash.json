@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:09:25+08:00",
+  "updated_at": "2026-12-23T12:05:25+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -45,6 +45,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "信用卡",
+      "source": "Bilt 官方條款",
+      "title": "Bilt 2027/1/1起新接受卡片優惠者不再享日常消費4% Bilt Cash，既有合資格持卡人可於首次週年前選擇保留舊制",
+      "url": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
+    },
+    {
+      "date": "2026-12-22",
       "category": "哩程兌換",
       "source": "DansDeals（引述阿拉斯加航空）",
       "title": "阿拉斯加航空確認 Atmos 特定市場兌換受限，媒體實測至少 11 組美航往返航線無獎勵位",
@@ -70,6 +77,27 @@
       "source": "英國航空",
       "title": "英航與南航擴大會員合作：英航會員搭南航中英直飛可累積 Tier Points，南航合資格高卡可使用英航指定貴賓室",
       "url": "https://www.britishairways.com/content/the-british-airways-club/about-tier-points/flights"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航空合作",
+      "source": "AirlineGeeks（引述航司）",
+      "title": "中國國航與美國西南航空12/22啟動聯運，經洛杉磯及舊金山銜接美國國內線，可開立單張客票",
+      "url": "https://airlinegeeks.com/2026/12/22/southwest-partners-with-air-china/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航空財務",
+      "source": "臺灣證券交易所",
+      "title": "星宇航空現金增資公開申購12/24截止，承銷價每股15.5元、公開申購25,504張，每人申購2張，12/29抽籤",
+      "url": "https://www.twse.com.tw/announcement/publicForm?response=html&yy=2026"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "轉點異動",
+      "source": "Doctor of Credit（媒體）",
+      "title": "U.S. Bank 新增 JetBlue TrueBlue 轉點夥伴，1,000點兌換833點，銀行公開公告尚待確認",
+      "url": "https://www.doctorofcredit.com/u-s-bank-finally-adds-transfer-partners-accor-flying-blue-qantas-ethiopian/"
     },
     {
       "date": "2026-12-22",
@@ -147,6 +175,20 @@
       "source": "全日空",
       "title": "ANA 更正新客艙機材誤刊資訊，THE Room FX 正式投入日期及航線尚未確定",
       "url": "https://cad.www.ana.co.jp/ja/sg/special-notice/001675.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "機隊取證",
+      "source": "Aerospace Global News（媒體）",
+      "title": "波音777-9引擎改良驗證失敗，阿聯酋航空及漢莎已不預期2027年投入營運，波音尚未正式更改交付目標",
+      "url": "https://aerospaceglobalnews.com/news/boeing-777x-engine-setback-emirates-2027/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "客艙產品",
+      "source": "AeroRoutes（班表）",
+      "title": "聯合航空2027/2/12至3/26舊金山出發首爾UA805規劃使用222席新版787-9，含8席Polaris Studio，對應回程UA806",
+      "url": "https://www.aeroroutes.com/eng/261222-ua1q27sfoicn"
     },
     {
       "date": "2026-12-21",
