@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:08:55+08:00",
+  "updated_at": "2026-12-23T16:03:29+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -21,6 +21,13 @@
       "source": "NewsWire（引述澳洲航空）",
       "title": "澳航 QantasLink A220 機師勞資行動至 12/27，12/23 媒體統計約 30 班取消，合資格旅客可全額退款",
       "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航班異動",
+      "source": "Outlook India（引述航司及機場公告、Flightradar24）",
+      "title": "德里機場12/23濃霧擾亂航班，印度媒體截至當地11:57報導逾150班延誤、逾20班取消，出發前宜查航班",
+      "url": "https://www.outlookindia.com/national/dense-fog-disrupts-delhi-flights-more-than-150-delayed-and-over-20-cancelled"
     },
     {
       "date": "2026-12-23",
@@ -51,6 +58,13 @@
       "url": "https://www.traicy.com/posts/20261223400505/"
     },
     {
+      "date": "2026-12-21",
+      "category": "罷工預警",
+      "source": "Mensajero（引述工會及政府）",
+      "title": "阿根廷民航員工暫停原訂12/22至31的罷工，強制協商期15天，2027/1/4續談",
+      "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5"
+    },
+    {
       "date": "2026-12-23",
       "category": "國內航班",
       "source": "經濟日報（引述民航局）",
@@ -70,6 +84,13 @@
       "source": "AeroTime（引述日航官方安全報告）",
       "title": "日航亂流安全帶燈亮起時空服員須立即就座，不再先檢查洗手間；可預判亂流仍須提前完成客艙準備",
       "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "飛航規定",
+      "source": "交通部民航局",
+      "title": "廈門翔安機場預計2027/1/21啟用，民航局公布金廈航管協調協議，保障金門機場既有運作",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=7da786a4-6653-4daa-bddf-3cadf799dc3d"
     },
     {
       "date": "2026-12-18",
@@ -133,6 +154,13 @@
       "source": "Reuters（引述FAA）",
       "title": "美國FAA擬於2027年1月初與航司商討聖地牙哥機場夏季減班，尚未公布減班數量及生效日期",
       "url": "https://www.reuters.com/business/aerospace-defense/faa-convene-meeting-cut-flights-san-diego-airport-citing-congestion-2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "罷工預警",
+      "source": "加拿大公共服務工會 CUPE",
+      "title": "WestJet Encore空服員99.4%贊成罷工授權，工會向媒體指最早2027/2/14可採取行動，尚未宣布罷工",
+      "url": "https://cupe.ca/news/westjet-encore-flight-attendants-deliver-overwhelming-strike-mandate-over-unpaid-work"
     },
     {
       "date": "2026-12-23",
@@ -219,6 +247,13 @@
       "url": "https://party67.china-airlines.com/"
     },
     {
+      "date": "2026-12-22",
+      "category": "哩程優惠",
+      "source": "One Mile at a Time（媒體實測）",
+      "title": "Miles & More 指定帳戶 Bundle&Go 買哩程最高加贈60%，美國帳戶24萬哩US$3,160，限量且未公布統一截止日",
+      "url": "https://onemileatatime.com/deals/buy-lufthansa-miles/"
+    },
+    {
       "date": "2026-12-18",
       "category": "哩程優惠",
       "source": "長榮航空",
@@ -275,6 +310,13 @@
       "url": "https://www.airdo.jp/corporate/release/2026/release-10763.html"
     },
     {
+      "date": "2026-12-18",
+      "category": "機型異動",
+      "source": "AeroRoutes（班表）",
+      "title": "大韓航空2027/2/28及3/4仁川至巴塞隆納KE915／916擬改用407席A380，配合MWC展期",
+      "url": "https://www.aeroroutes.com/eng/261217-kefeb27bcn"
+    },
+    {
       "date": "2026-12-21",
       "category": "機隊策略",
       "source": "Handelsblatt（引述管理層）",
@@ -329,6 +371,13 @@
       "source": "波音",
       "title": "UPS正式訂購20架波音貨機，包含8架777F及12架777-8F，另有8架777-8F選購權",
       "url": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "航空財務",
+      "source": "AIP Capital 官方新聞稿",
+      "title": "JetSMART取得US$8,800萬新機預付款融資，2026年底目標62架空巴客機、2030年超過100架",
+      "url": "https://www.prnewswire.com/news-releases/aip-capital-and-jetsmart-complete-financing-agreement-to-support-fleet-expansion-302972616.html"
     },
     {
       "date": "2026-12-17",
