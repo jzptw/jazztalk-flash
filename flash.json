@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:32:32+08:00",
+  "updated_at": "2026-12-23T11:09:25+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -23,11 +23,11 @@
       "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "category": "航班異動",
-      "source": "印度民航部",
-      "title": "印度民航部確認 SpiceJet 全部定期航班停飛至12/31，1月復飛尚未確定",
-      "url": "https://sansad.in/getFile/annex/272/AU21_3YnYT1.pdf?source=pqars"
+      "source": "Reuters（引述印度證券監管機關）",
+      "title": "SpiceJet 全部定期航班停飛至12/31，印度證券監管機關另調查審計師辭任，股票交易仍暫停",
+      "url": "https://www.reuters.com/legal/government/india-markets-regulator-probe-spicejet-auditors-resignation-chairman-says-2026-12-22/"
     },
     {
       "date": "2026-12-21",
@@ -63,6 +63,27 @@
       "source": "AeroRoutes（初步班表）",
       "title": "阿聯酋航空初步班表：2027/10/31至2028/2/28移除台北杜拜A350每日航班，保留A380每日一班",
       "url": "https://www.aeroroutes.com/eng/261222-eknw27tpe"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航空會籍",
+      "source": "英國航空",
+      "title": "英航與南航擴大會員合作：英航會員搭南航中英直飛可累積 Tier Points，南航合資格高卡可使用英航指定貴賓室",
+      "url": "https://www.britishairways.com/content/the-british-airways-club/about-tier-points/flights"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "飯店加盟",
+      "source": "Hyatt",
+      "title": "東京築地銀座及大阪難波兩間京阪飯店 2027/4/1 加盟 Unscripted by Hyatt，已開放官網訂房，會員計畫加入日期另公布",
+      "url": "https://newsroom.hyatt.com/Unscripted_by_Hyatt_Brand_to_Debut_in_Japan_with_Hotels_in_Tokyo_and_Osaka"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "飯店會籍",
+      "source": "傑私聊（指定帳戶實測）",
+      "title": "IHG 指定帳戶購買定級點數至 12/30，部分聯名卡持卡人 US$800 可購 12 萬點並達鑽石門檻，不增加合格房晚",
+      "url": "https://jazztalk.tw/ihg-buy-elite-qualifying-points-800-diamond-status-december-30/"
     },
     {
       "date": "2026-12-18",
@@ -119,6 +140,48 @@
       "source": "達美航空條款",
       "title": "達美金卡以上會員搭法航、荷航純申根區行程不再享會籍貴賓室待遇，同日合資格非申根航段除外",
       "url": "https://www.delta.com/us/en/skymiles/medallion-program/international-partner-skyteam-benefits"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "客艙產品",
+      "source": "全日空",
+      "title": "ANA 更正新客艙機材誤刊資訊，THE Room FX 正式投入日期及航線尚未確定",
+      "url": "https://cad.www.ana.co.jp/ja/sg/special-notice/001675.html"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "機隊策略",
+      "source": "Handelsblatt（引述管理層）",
+      "title": "漢莎主品牌規劃至 2030 年短程機隊由 160 架縮至 105 架、長程增至 110 架，另計畫裁減 1,000 職位",
+      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-baut-die-kernmarke-des-konzerns-um/100272930.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航權異動",
+      "source": "Reuters",
+      "title": "美國法院要求重審華盛頓 DCA 2024 年航班豁免分配，Frontier 尚未獲准新航線、現有航班未宣布停飛",
+      "url": "https://www.reuters.com/legal/litigation/court-orders-us-reconsider-2024-washington-dc-flight-award-alaska-airlines-2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航空營運",
+      "source": "RTVE（引述裁員文件）",
+      "title": "已停航的西班牙 Plus Ultra 擬裁減 617 個職位、僅保留 31 名員工維持基本營運架構，復航未定",
+      "url": "https://www.rtve.es/noticias/20261222/plus-ultra-despedira-617-trabajadores-mantendra-plantilla-minima-salvar-aerolinea/17370805.shtml"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "貨機交付",
+      "source": "卡達航空",
+      "title": "卡達航空貨運接收新造 777F，貨機機隊增至 31 架，採航空航太專用貨運產品彩繪",
+      "url": "https://www.qatarairways.com/press-releases/en-WW/278731-qatar-airways-cargo-welcomes-new-boeing-777-freighter-unveils-dedicated-aerospace-product-livery-featuring-ge-aerospace-genx-1b-engine/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "飯店開幕",
+      "source": "Hyatt",
+      "title": "坎昆首間 Grand Hyatt 全包式度假村開幕，共 500 間客房，指定會員房價可享雙倍點數",
+      "url": "https://newsroom.hyatt.com/2026-Dec-21-GrandHyattCancun"
     }
   ]
 }
