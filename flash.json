@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:40:41+08:00",
+  "updated_at": "2026-12-23T17:02:33+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -70,6 +70,13 @@
       "source": "AeroTime（引述日航官方安全報告）",
       "title": "日航亂流安全帶燈亮起時空服員須立即就座，不再先檢查洗手間；可預判亂流仍須提前完成客艙準備",
       "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "華航2027/1/15至3/27台中－沖繩取消原規劃第二班每日航班CI312／313，保留A321neo執飛CI310／311每日一班",
+      "url": "https://www.aeroroutes.com/eng/261223-ci1q27rmqoka"
     },
     {
       "date": "2026-12-21",
@@ -161,6 +168,13 @@
       "source": "福岡縣政府",
       "title": "大韓航空2027/2/1首開仁川至北九州定期客運航線每日一班，2/1至3/1連同真航空暫增至每日3班",
       "url": "https://www.pref.fukuoka.lg.jp/press-release/kkj-ke-icn.html"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空合作",
+      "source": "AeroRoutes（班表；合作12/10已公告）",
+      "title": "國泰2027/1/9香港－阿拉木圖首航最新班表：每週3班A330-300，阿斯塔納航空共掛KC1716／1715班號",
+      "url": "https://www.aeroroutes.com/eng/261223-kccxcodeshare"
     },
     {
       "date": "2026-12-22",
@@ -273,6 +287,13 @@
       "source": "Hyatt",
       "title": "坎昆首間 Grand Hyatt 全包式度假村開幕，共 500 間客房，指定會員房價可享雙倍點數",
       "url": "https://newsroom.hyatt.com/2026-Dec-21-GrandHyattCancun"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "中國國航取消12/28北京首都－平壤CA121／122定期航班，12月僅保留已於12/21安排的一班往返",
+      "url": "https://www.aeroroutes.com/eng/261223-cadec26kp"
     }
   ]
 }
