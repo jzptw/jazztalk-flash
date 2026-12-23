@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T06:01:44+08:00",
+  "updated_at": "2026-12-24T07:04:01+08:00",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "category": "航班異動",
-      "source": "The Points Guy（各航空公司公告）",
-      "title": "美國聖誕天候預警：達美、美航、聯合、西南、阿拉斯加、夏威夷、JetBlue及Frontier提供指定航班彈性改票",
-      "url": "https://thepointsguy.com/news/holiday-travel-bad-weather-airlines-issue-flexible-waivers"
+      "source": "美聯社（引述FlightAware）、FAA",
+      "title": "美國聖誕風暴：截至當地12/23傍晚逾7,000班延誤、近400班取消；12/24東岸仍有強降雨風險，多家航司提供彈性改票",
+      "url": "https://apnews.com/article/snow-rain-tornado-texas-weather-christmas-travel-b6f5cac849e1807df84455ea1d38fcf4"
     },
     {
       "date": "2026-12-23",
@@ -88,9 +88,9 @@
     {
       "date": "2026-12-23",
       "category": "航空聯營",
-      "source": "The Points Guy（引述美國交通部申請文件）",
-      "title": "阿拉斯加航空12/23正式申請加入美航跨大西洋聯營，若獲批擬新增最多4條歐洲航線、深化Atmos會員權益，尚待監管核准",
-      "url": "https://thepointsguy.com/news/alaska-new-europe-routes-american-ba-joint-venture"
+      "source": "View from the Wing（引述DOT申請文件）、阿拉斯加航空",
+      "title": "阿拉斯加航空申請加入跨大西洋聯營，擬新增最多4條歐洲航線；媒體引述文件指若未獲反壟斷豁免，現有希斯洛時刻租約將終止",
+      "url": "https://viewfromthewing.com/alaska-airlines-will-lose-its-london-heathrow-slots-if-its-american-airlines-joint-venture-gets-blocked/"
     },
     {
       "date": "2026-12-23",
@@ -192,6 +192,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "哩程兌換",
+      "source": "利雅德航空新聞稿（ZAWYA刊載）",
+      "title": "利雅德航空Sfeer Seats預計2027年初開放固定點數兌換，經濟艙全年有位即可兌換、豪經與商務艙有限制，所需點數尚未公布",
+      "url": "https://www.zawya.com/en/press-release/companies-news/riyadh-air-to-become-the-first-airline-in-the-region-to-guarantee-seats-for-points-redemption-as-sfeer-seats-launch-3102905"
+    },
+    {
+      "date": "2026-12-22",
       "category": "航空會籍",
       "source": "英國航空",
       "title": "英航與南航擴大會員合作：英航會員搭南航中英直飛可累積 Tier Points，南航合資格高卡可使用英航指定貴賓室",
@@ -238,6 +245,13 @@
       "source": "AeroRoutes（班表）",
       "title": "國泰12月中旬起新增伊比利航空馬德里－波哥大航班共掛，涵蓋3組來回班號",
       "url": "https://www.aeroroutes.com/eng/261223-cxibcodeshare"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "機場營運",
+      "source": "TF1（引述巴黎機場及法航）",
+      "title": "巴黎戴高樂與奧利12/23邊境查驗系統故障約2小時，等候最長90及30分鐘，已恢復；法航確認約10班延誤",
+      "url": "https://www.tf1info.fr/justice-faits-divers/une-panne-nationale-du-systeme-de-controle-de-la-police-aux-frontieres-provoque-des-retards-dans-les-aeroports-de-paris-2484379.html"
     },
     {
       "date": "2026-12-23",
