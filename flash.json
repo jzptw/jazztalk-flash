@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:02:25+08:00",
+  "updated_at": "2026-12-23T23:01:28+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -310,6 +310,13 @@
       "url": "https://aerospaceglobalnews.com/news/boeing-777x-engine-setback-emirates-2027/"
     },
     {
+      "date": "2026-12-22",
+      "category": "客艙產品",
+      "source": "aeroTELEGRAPH（專訪奧地利航空執行長）",
+      "title": "奧地利航空執行長透露2029至2030年擬交付新造787採新一代魚骨式商務艙，不採漢莎Allegris；座椅型號及艙門未公布",
+      "url": "https://www.aerotelegraph.com/interviews/wachstum-bei-austrian-airlines-um-eine-zwei-zusaetzliche-boeing-787-vorstellbar/fsw4gp4"
+    },
+    {
       "date": "2026-12-23",
       "category": "客艙產品",
       "source": "AeroRoutes（班表）",
@@ -406,6 +413,34 @@
       "source": "AeroRoutes（班表）",
       "title": "中國國航取消12/28北京首都－平壤CA121／122定期航班，12月僅保留已於12/21安排的一班往返",
       "url": "https://www.aeroroutes.com/eng/261223-cadec26kp"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "波蘭航空2027年夏季華沙至芝加哥、邁阿密、紐約JFK、舊金山及多倫多指定期間各增每週一班，787-8／9執飛",
+      "url": "https://www.aeroroutes.com/eng/261223-lons27na"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "葡萄牙航空2027/3/28起里斯本－里約熱內盧直飛增至每週12班，另有3班經庫里蒂巴，合計每週15班",
+      "url": "https://www.aeroroutes.com/eng/261223-tpns27gig"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）",
+      "title": "塞爾維亞航空2027/5/22起貝爾格勒－多倫多季節航線每週2班，6/21至9/13增為每週3班，A330-200執飛",
+      "url": "https://www.aeroroutes.com/eng/261223-juns27yyz"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "機上服務",
+      "source": "英國航空",
+      "title": "英航Starlink機材試播BBC News直播至2027/1/29，12/24至26指定頭等及長程商務艙提供聖誕紀念禮品",
+      "url": "https://mediacentre.britishairways.com/news/23122026/british-airways-hits-the-high-notes-this-christmas-as-brit-school-students-spread-festive-cheer-at-london-gatwick"
     }
   ]
 }
