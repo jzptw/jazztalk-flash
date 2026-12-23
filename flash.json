@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:35:38+08:00",
+  "updated_at": "2026-12-23T14:05:42+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -37,11 +37,25 @@
       "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
     },
     {
+      "date": "2026-12-19",
+      "category": "罷工異動",
+      "source": "Daily Nation（引述工會）",
+      "title": "肯亞民航員工原訂12/23罷工暫停至2027/1/8，聖誕期間罷工威脅解除，勞資協議仍待批准",
+      "url": "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516"
+    },
+    {
       "date": "2026-12-23",
       "category": "國內航班",
       "source": "經濟日報（引述民航局）",
       "title": "2027年228連假離島機票12/28 09:00開賣，澎湖、金門、馬祖共79,638席，尖峰票退票費最高10%至30%",
       "url": "https://money.udn.com/money/story/122328/9957287"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "飛航安全",
+      "source": "AeroTime（引述日航官方安全報告）",
+      "title": "日航亂流安全帶燈亮起時空服員須立即就座，不再先檢查洗手間；可預判亂流仍須提前完成客艙準備",
+      "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot"
     },
     {
       "date": "2026-12-21",
@@ -52,17 +66,17 @@
     },
     {
       "date": "2026-12-22",
-      "category": "信用卡",
-      "source": "Bilt 官方條款",
-      "title": "Bilt 2027/1/1起新接受卡片優惠者不再享日常消費4% Bilt Cash，既有合資格持卡人可於首次週年前選擇保留舊制",
-      "url": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
-    },
-    {
-      "date": "2026-12-22",
       "category": "哩程兌換",
       "source": "DansDeals（引述阿拉斯加航空）",
       "title": "阿拉斯加航空確認 Atmos 特定市場兌換受限，媒體實測至少 11 組美航往返航線無獎勵位",
       "url": "https://www.dansdeals.com/points-travel/milespoints/atmos-rewards-at-least-11-fewer-routes-alaska-responds-to-award-blocking-accusations/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "會籍匹配",
+      "source": "阿拉斯加航空",
+      "title": "Atmos限美加合資格聯合、達美及西南會員1/31前申請六個月會籍匹配，4／8／20合資格航段保級至2029/1/31",
+      "url": "https://news.alaskaair.com/loyalty/ready-to-make-a-move-atmos-rewards-will-match-members-status/"
     },
     {
       "date": "2026-12-19",
@@ -87,6 +101,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "航班容量",
+      "source": "Reuters（引述FAA）",
+      "title": "美國FAA擬於2027年1月初與航司商討聖地牙哥機場夏季減班，尚未公布減班數量及生效日期",
+      "url": "https://www.reuters.com/business/aerospace-defense/faa-convene-meeting-cut-flights-san-diego-airport-citing-congestion-2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
       "category": "航空會籍",
       "source": "英國航空",
       "title": "英航與南航擴大會員合作：英航會員搭南航中英直飛可累積 Tier Points，南航合資格高卡可使用英航指定貴賓室",
@@ -105,6 +126,13 @@
       "source": "AirlineGeeks（引述航司）",
       "title": "中國國航與美國西南航空12/22啟動聯運，經洛杉磯及舊金山銜接美國國內線，可開立單張客票",
       "url": "https://airlinegeeks.com/2026/12/22/southwest-partners-with-air-china/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "航線異動",
+      "source": "中國東方航空",
+      "title": "東航C919於12/19開通上海浦東至澳門每日定期航線，首航採具衛星Wi-Fi的C919客機",
+      "url": "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202612/t20261221_31067.html"
     },
     {
       "date": "2026-12-22",
@@ -163,6 +191,13 @@
       "url": "https://cad.www.ana.co.jp/ja/sg/special-notice/001675.html"
     },
     {
+      "date": "2026-12-20",
+      "category": "機隊交付",
+      "source": "越南民航局",
+      "title": "越捷12/19接收首架389席A330neo及4架A321neo，兩週規劃接收14架新機，首架為40架A330neo訂單之一",
+      "url": "https://caa.gov.vn/hoat-dong-nganh/vietjet-air-nhan-14-tau-bay-moi-trong-14-ngay-don-sieu-pham-a330neo-20261220055658757.htm"
+    },
+    {
       "date": "2026-12-22",
       "category": "機隊取證",
       "source": "Aerospace Global News（媒體）",
@@ -198,6 +233,13 @@
       "url": "https://www.rtve.es/noticias/20261222/plus-ultra-despedira-617-trabajadores-mantendra-plantilla-minima-salvar-aerolinea/17370805.shtml"
     },
     {
+      "date": "2026-12-18",
+      "category": "航空營運",
+      "source": "瑞士國際航空（資方估算）",
+      "title": "瑞航稱機師工會方案恐需增加400個全職機師職位，約30%機隊可能停飛，目前未宣布實際減班",
+      "url": "https://newsroom.swiss.com/en/cla-negotiations-swiss-calls-on-aeropers-to-present-the-full-facts-and-workable-solutions/"
+    },
+    {
       "date": "2026-12-22",
       "category": "航空整併",
       "source": "Volaris、Viva 聯合聲明",
@@ -210,6 +252,13 @@
       "source": "卡達航空",
       "title": "卡達航空貨運接收新造 777F，貨機機隊增至 31 架，採航空航太專用貨運產品彩繪",
       "url": "https://www.qatarairways.com/press-releases/en-WW/278731-qatar-airways-cargo-welcomes-new-boeing-777-freighter-unveils-dedicated-aerospace-product-livery-featuring-ge-aerospace-genx-1b-engine/"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "貨機訂單",
+      "source": "波音",
+      "title": "UPS正式訂購20架波音貨機，包含8架777F及12架777-8F，另有8架777-8F選購權",
+      "url": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters"
     },
     {
       "date": "2026-12-21",
