@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:01:29+08:00",
+  "updated_at": "2026-12-24T02:06:42+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -261,6 +261,13 @@
       "url": "https://newsroom.hyatt.com/Unscripted_by_Hyatt_Brand_to_Debut_in_Japan_with_Hotels_in_Tokyo_and_Osaka"
     },
     {
+      "date": "2026-12-23",
+      "category": "飯店優惠",
+      "source": "Newegg（官網）",
+      "title": "Newegg Hotels.com美版500美元電子禮卡輸入DWF2472折55美元，實付445美元（89折），每人限5張，限美國站合資格預付訂房",
+      "url": "https://www.newegg.com/hotels-com-500-00/p/N82E16832869006?Item=N82E16832869006"
+    },
+    {
       "date": "2026-12-22",
       "category": "哩程優惠",
       "source": "One Mile at a Time（媒體實測）",
@@ -406,6 +413,13 @@
       "source": "AeroRoutes（班表）",
       "title": "歐羅巴航空2027年夏季馬德里－哈瓦那全季改為每週6班，原訂3/28至10/14每日1班，787-9執飛",
       "url": "https://www.aeroroutes.com/eng/261223-uxns27cu"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線包機",
+      "source": "AeroRoutes（班表）",
+      "title": "瑞士Edelweiss Air規劃2027/7/8、7/20及9/8以A350-900執飛蘇黎世－格陵蘭Kangerlussuaq往返包機，非一般定期航班",
+      "url": "https://www.aeroroutes.com/eng/261223-wk3q27gl"
     }
   ]
 }
