@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:03:02+08:00",
+  "updated_at": "2026-12-23T10:32:32+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -84,6 +84,41 @@
       "source": "長榮航空",
       "title": "長榮航空12/22至2027/1/8買哩程最高65折，5萬哩起適用，每次兌換購買哩程最多占50%",
       "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "機票優惠",
+      "source": "長榮航空",
+      "title": "長榮航空歲末精選航線 81 折起，12/25 截止，部分亞洲航線適用 D 艙商務艙",
+      "url": "https://flights.evaair.com/zh-tw/online-travel-fair"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "機票優惠",
+      "source": "星宇航空",
+      "title": "星宇航空台灣始發精選航線 88 折起，12/25 截止，指定豪經艙及經濟艙適用",
+      "url": "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/2026_promotion"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "哩程優惠",
+      "source": "新加坡航空",
+      "title": "新航 2027 年 1 月新加坡飛台北 SQ876、SQ878 經濟艙單程 10,850 哩另加稅費，12/31 前限量兌換",
+      "url": "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/krisflyer-spontaneous-escapes/"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "航空會籍",
+      "source": "美國航空",
+      "title": "美國航空 2027 年 3 月 1 日調高白金以上會籍門檻，5 月 4 日新增 Silverbird 會籍",
+      "url": "https://news.aa.com/news/news-details/2026/American-Airlines-launches-AAdvantage-Silverbird-tier-creating-an-easy-path-to-status-and-rewards-AADV-12/default.aspx"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "貴賓室",
+      "source": "達美航空條款",
+      "title": "達美金卡以上會員搭法航、荷航純申根區行程不再享會籍貴賓室待遇，同日合資格非申根航段除外",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/international-partner-skyteam-benefits"
     }
   ]
 }
