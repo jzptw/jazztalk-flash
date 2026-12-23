@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:05:25+08:00",
+  "updated_at": "2026-12-23T13:04:39+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -37,6 +37,13 @@
       "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
     },
     {
+      "date": "2026-12-23",
+      "category": "國內航班",
+      "source": "經濟日報（引述民航局）",
+      "title": "2027年228連假離島機票12/28 09:00開賣，澎湖、金門、馬祖共79,638席，尖峰票退票費最高10%至30%",
+      "url": "https://money.udn.com/money/story/122328/9957287"
+    },
+    {
       "date": "2026-12-21",
       "category": "轉點異動",
       "source": "國泰世華銀行",
@@ -58,6 +65,13 @@
       "url": "https://www.dansdeals.com/points-travel/milespoints/atmos-rewards-at-least-11-fewer-routes-alaska-responds-to-award-blocking-accusations/"
     },
     {
+      "date": "2026-12-19",
+      "category": "哩程購買",
+      "source": "Mainly Miles（媒體核對價目）",
+      "title": "英航 Avios Balance Boost 12/1調漲，美元帳戶3倍加購每點由1.20升至1.258美分，漲幅約4.8%",
+      "url": "https://mainlymiles.com/2026/12/19/british-airways-devalues-avios-balance-boost-now-from-1-64-cents/"
+    },
+    {
       "date": "2026-12-21",
       "category": "會員公告",
       "source": "國泰航空",
@@ -77,6 +91,20 @@
       "source": "英國航空",
       "title": "英航與南航擴大會員合作：英航會員搭南航中英直飛可累積 Tier Points，南航合資格高卡可使用英航指定貴賓室",
       "url": "https://www.britishairways.com/content/the-british-airways-club/about-tier-points/flights"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "航空營運",
+      "source": "TOKI AIR",
+      "title": "日本 TOKI AIR 12/15申請民事再生，官方宣布新潟往札幌丘珠、名古屋中部及神戶航線照常營運，已購機票仍有效",
+      "url": "https://tokiair.com/news/7459/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "航線異動",
+      "source": "Air Tahiti Nui",
+      "title": "Air Tahiti Nui 成田至大溪地改季節性營運，2027/7/6成田末班、11/2復飛，2028年預計擴大停飛期",
+      "url": "https://www.airtahitinui.com/en/news/corporate/air-tahiti-nui-moves-its-japan-route-seasonal-service"
     },
     {
       "date": "2026-12-22",
@@ -213,10 +241,24 @@
     },
     {
       "date": "2026-12-22",
+      "category": "航空整併",
+      "source": "Volaris、Viva 聯合聲明",
+      "title": "墨西哥有條件批准 Volaris 與 Viva 合併，兩品牌與營運許可維持獨立，預計2027年初完成交易",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426198/0/en/viva-and-volaris-receive-approval-from-mexico-s-national-antitrust-commission-to-form-new-airline-group.html"
+    },
+    {
+      "date": "2026-12-22",
       "category": "貨機交付",
       "source": "卡達航空",
       "title": "卡達航空貨運接收新造 777F，貨機機隊增至 31 架，採航空航太專用貨運產品彩繪",
       "url": "https://www.qatarairways.com/press-releases/en-WW/278731-qatar-airways-cargo-welcomes-new-boeing-777-freighter-unveils-dedicated-aerospace-product-livery-featuring-ge-aerospace-genx-1b-engine/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "航空整併",
+      "source": "RTP Açores（引述 SATA）",
+      "title": "Azores Airlines 民營化收到四組具約束力收購提案，擬出售至少75%股權，尚未選定買家",
+      "url": "https://acores.rtp.pt/radio/sata-revela-nome-dos-4-candidatos-a-privatizacao-da-azores-airlines/"
     },
     {
       "date": "2026-12-21",
