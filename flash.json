@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:02:33+08:00",
+  "updated_at": "2026-12-23T18:02:07+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -72,6 +72,13 @@
       "url": "https://www.aerotime.aero/articles/jal-changes-turbulence-rules-for-cabin-crew-after-a-flight-attendant-breaks-foot"
     },
     {
+      "date": "2026-12-22",
+      "category": "飛航安全",
+      "source": "歐洲航空安全總署 EASA",
+      "title": "EASA發布2027年歐洲航空安全計畫，列出10項最高優先風險，包括GNSS干擾、鋰電池機上起火及跑道入侵，非新增旅客禁令",
+      "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and"
+    },
+    {
       "date": "2026-12-23",
       "category": "航線異動",
       "source": "AeroRoutes（班表）",
@@ -98,6 +105,13 @@
       "source": "阿拉斯加航空",
       "title": "Atmos限美加合資格聯合、達美及西南會員1/31前申請六個月會籍匹配，4／8／20合資格航段保級至2029/1/31",
       "url": "https://news.alaskaair.com/loyalty/ready-to-make-a-move-atmos-rewards-will-match-members-status/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "哩程累積",
+      "source": "Business Traveller（卡達航空合作條款後續）",
+      "title": "卡達航空與IndiGo哩程合作細節：6E自營航班每合資格美元累積3 Avios、銀卡以上4點，暫不互相兌換",
+      "url": "https://www.businesstraveller.com/news/qatar-airways-indigo-partnership/"
     },
     {
       "date": "2026-12-21",
@@ -206,6 +220,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "哩程優惠",
+      "source": "英國航空官方條款",
+      "title": "英航限英國居民機加酒／租車方案Avios折抵所需點數減25%，英國出發、2027年旅遊，台北時間12/30 07:59截止",
+      "url": "https://www.britishairways.com/content/offers/sale"
+    },
+    {
+      "date": "2026-12-22",
       "category": "機隊取證",
       "source": "Aerospace Global News（媒體）",
       "title": "波音777-9引擎改良驗證失敗，阿聯酋航空及漢莎已不預期2027年投入營運，波音尚未正式更改交付目標",
@@ -273,6 +294,13 @@
       "source": "AIP Capital 官方新聞稿",
       "title": "JetSMART取得US$8,800萬新機預付款融資，2026年底目標62架空巴客機、2030年超過100架",
       "url": "https://www.prnewswire.com/news-releases/aip-capital-and-jetsmart-complete-financing-agreement-to-support-fleet-expansion-302972616.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航線異動",
+      "source": "倫敦蓋威克機場",
+      "title": "蓋威克機場確認奈及利亞Enugu Air倫敦－拉哥斯航線現已營運，每週5班",
+      "url": "https://www.mediacentre.gatwickairport.com/news/new-direct-flights-to-lagos-give-london-gatwick-passengers-even-more-choice-across-africa-ef787-40f32.html"
     },
     {
       "date": "2026-12-21",
