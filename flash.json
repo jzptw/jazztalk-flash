@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:05:00+08:00",
+  "updated_at": "2026-12-24T04:02:20+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -255,6 +255,20 @@
     },
     {
       "date": "2026-12-22",
+      "category": "信用卡權益",
+      "source": "Doctor of Credit（核對Amex官網）",
+      "title": "美國Amex商業白金及商業金卡每年300美元ChatGPT Business回饋，條款明定單筆至少購買2席、須登錄，生效通知日期有差異",
+      "url": "https://www.doctorofcredit.com/amex-chatgpt-business-credit-now-requires-2-seat-purchase-no-longer-free/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "轉點異動",
+      "source": "The Flight Club（媒體）",
+      "title": "媒體報導Revolut RevPoints新增越南航空Lotusmiles轉點夥伴，比例1:1，適用帳戶地區及官方個別夥伴條款待確認",
+      "url": "https://www.theflightclub.it/en/2026/12/vietnam-airlines-revpoints/"
+    },
+    {
+      "date": "2026-12-22",
       "category": "轉點異動",
       "source": "Doctor of Credit（媒體）",
       "title": "U.S. Bank 新增 JetBlue TrueBlue 轉點夥伴，1,000點兌換833點，銀行公開公告尚待確認",
@@ -280,6 +294,13 @@
       "source": "Newegg（官網）",
       "title": "Newegg Hotels.com美版500美元電子禮卡輸入DWF2472折55美元，實付445美元（89折），每人限5張，限美國站合資格預付訂房",
       "url": "https://www.newegg.com/hotels-com-500-00/p/N82E16832869006?Item=N82E16832869006"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "交通優惠",
+      "source": "Doctor of Credit（指定帳戶優惠）",
+      "title": "PayPal指定帳戶叫車及交通消費回饋20%，上限2,000點（20美元），須先儲存優惠，至2027/2/28",
+      "url": "https://www.doctorofcredit.com/targeted-paypal-20-back-on-rideshare-transit-purchases-up-to-20/"
     },
     {
       "date": "2026-12-22",
@@ -357,6 +378,13 @@
       "source": "Volaris、Viva 聯合聲明",
       "title": "墨西哥有條件批准 Volaris 與 Viva 合併，兩品牌與營運許可維持獨立，預計2027年初完成交易",
       "url": "https://www.globenewswire.com/news-release/2026/12/22/3426198/0/en/viva-and-volaris-receive-approval-from-mexico-s-national-antitrust-commission-to-form-new-airline-group.html"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空營運",
+      "source": "Paddle Your Own Kanoo（引述美國交通部決定）",
+      "title": "美國交通部12/21解除達美旗下Endeavor Air機隊規模限制，達美擬增加CRJ-900，數量未公開（12/23媒體報導）",
+      "url": "https://www.paddleyourownkanoo.com/2026/12/23/delta-air-lines-regional-carrier-will-be-allowed-to-expand-without-federal-oversight-for-the-first-time-in-18-years/"
     },
     {
       "date": "2026-12-22",
