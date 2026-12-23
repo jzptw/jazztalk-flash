@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:06:42+08:00",
+  "updated_at": "2026-12-24T03:05:00+08:00",
   "items": [
     {
       "date": "2026-12-22",
@@ -31,10 +31,24 @@
     },
     {
       "date": "2026-12-23",
+      "category": "機隊採購",
+      "source": "中央社（引述長榮航空重大訊息）",
+      "title": "長榮航空董事會通過增購16架787-9、累計4具GEnx備用發動機，交易上限合計69.96億美元，新機交期未公開",
+      "url": "https://www.cna.com.tw/news/afe/202612230361.aspx"
+    },
+    {
+      "date": "2026-12-23",
       "category": "燃油附加費",
       "source": "國泰航空",
       "title": "國泰航空2027/1/1起再降燃油附加費約18%，香港往返歐美等長程每段1,191降至975港元、其他航線257降至210港元（中港航線不變）",
       "url": "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/fuel-surcharge-updates.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "哩程兌換",
+      "source": "Turning Left For Less（媒體查價）",
+      "title": "Flying Blue巴黎往返香港商務艙獎勵票媒體查價自付額約1,050至1,250英鎊，另需17萬至21萬哩，非全航網統一費率",
+      "url": "https://www.turningleftforless.com/news-offers-flying-blue-redemption-cash-rises-marriott-up-to-35k-bonus-sas-20-extra-on-gift-cards-and-the-heathrow-bears-are-back/"
     },
     {
       "date": "2026-12-23",
