@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:07:22+08:00",
+  "updated_at": "2026-12-24T14:06:01+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -16,11 +16,11 @@
       "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "category": "航班異動",
-      "source": "Outlook India（引述航司及機場公告、Flightradar24）",
-      "title": "德里機場12/23濃霧擾亂航班，印度媒體截至當地11:57報導逾150班延誤、逾20班取消，出發前宜查航班",
-      "url": "https://www.outlookindia.com/national/dense-fog-disrupts-delhi-flights-more-than-150-delayed-and-over-20-cancelled"
+      "source": "The Economic Times（引述印度民航部及航司）",
+      "title": "德里機場濃霧12/24持續：印度民航部當地08:30通報當日70班國內線取消，印度航空及IndiGo提供合資格旅客免費改期或全額退款",
+      "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-air-india-delhi-flight-status-today-fog-in-ncr-delhi-weather-today-advisory-indira-gandhi-international-airport/articleshow/137000117.cms"
     },
     {
       "date": "2026-12-23",
@@ -205,6 +205,20 @@
       "url": "https://www.aerotime.aero/articles/air-tahiti-nui-cuts-papeete-tokyo-to-seasonal-service-amid-spiraling-fuel-cost"
     },
     {
+      "date": "2026-12-24",
+      "category": "航空營運",
+      "source": "AirlineRatings、澳洲ABC（引述Vietjet Australia及CASA）",
+      "title": "Vietjet Australia首架737 MAX 8（VH-T8A）12/24抵達布里斯本，目標2027年開航澳洲國內線，尚待CASA核發營運許可",
+      "url": "https://www.airlineratings.com/articles/vietjet-australia-name-confirmed-as-first-737-aircraft-arrives-confirming-its-vietjet-livery-and-name"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航空政策",
+      "source": "Reuters（獨家報導，政府尚未定案）",
+      "title": "印度研議放寬新航空公司門檻：機師離職預告縮至60天、鬆綁國際線20架機隊要求及區域航線義務，尚未定案",
+      "url": "https://www.reuters.com/world/india/india-weighs-easing-pilot-fleet-rules-new-airlines-sources-say-2026-12-24/"
+    },
+    {
       "date": "2026-12-23",
       "category": "航空營運",
       "source": "TOKI AIR",
@@ -329,13 +343,6 @@
       "source": "AeroRoutes（初步班表）",
       "title": "阿拉斯加航空規劃2027/5/13至9/29波特蘭－加拿大維多利亞季節航線，Horizon Air E175每日1班",
       "url": "https://www.aeroroutes.com/eng/261223-asns27pdxyvr"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "航空財務",
-      "source": "臺灣證券交易所",
-      "title": "星宇航空現金增資公開申購12/24截止，承銷價每股15.5元、公開申購25,504張，每人申購2張，12/29抽籤",
-      "url": "https://www.twse.com.tw/announcement/publicForm?response=html&yy=2026"
     },
     {
       "date": "2026-12-22",
