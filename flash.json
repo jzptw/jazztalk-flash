@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T12:01:35+08:00",
+  "updated_at": "2026-12-24T13:07:22+08:00",
   "items": [
     {
       "date": "2026-12-24",
       "category": "航班異動",
-      "source": "紐澤西州政府、NJ Transit、先前美聯社報導",
-      "title": "美國聖誕風暴更新：紐澤西全州21郡進入緊急狀態，台北時間12/24 11:00生效，紐華克機場聯外交通恐受影響",
-      "url": "https://nj.gov/governor/news/2026/approved/20261223a.shtml"
+      "source": "美聯社、紐澤西州政府",
+      "title": "美國聖誕風暴更新：12/23晚全美逾萬班延誤、逾400班取消，12/24東部仍有暴雨及強風風險，紐澤西全州進入緊急狀態",
+      "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
     },
     {
       "date": "2026-12-23",
@@ -366,6 +366,13 @@
       "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-acquires-plum-guide-expanding-guest-choice-intro-premium-and-luxury-homestays"
     },
     {
+      "date": "2026-12-23",
+      "category": "飯店會籍",
+      "source": "LoyaltyLobby（作者社群摘要）、The Travel Signal",
+      "title": "媒體報導雅高ALL向部分已連結澳航帳戶的會員延長會籍12個月，並非全面延長；雙方跨計畫累積合作2027/3/16終止",
+      "url": "https://thetravelsignal.com/now/hotel-promotions/accor"
+    },
+    {
       "date": "2026-12-22",
       "category": "飯店加盟",
       "source": "Hyatt",
@@ -394,11 +401,11 @@
       "url": "https://www.doctorofcredit.com/targeted-paypal-20-back-on-rideshare-transit-purchases-up-to-20/"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "哩程優惠",
-      "source": "One Mile at a Time（媒體實測）",
-      "title": "Miles & More 指定帳戶 Bundle&Go 買哩程最高加贈60%，美國帳戶24萬哩US$3,160，限量且未公布統一截止日",
-      "url": "https://onemileatatime.com/deals/buy-lufthansa-miles/"
+      "source": "meilenoptimieren、The Flight Club（媒體核對條款）",
+      "title": "Miles & More指定聯名卡持卡人Bundle&Go最高加贈60%至12/31，24萬哩最低2,650歐元；部分大額方案另含100或150 Points，實際資格依帳戶",
+      "url": "https://meilenoptimieren.com/miles-and-more-meilen-kaufen/"
     },
     {
       "date": "2026-12-22",
@@ -560,6 +567,13 @@
       "source": "AeroRoutes（班表）",
       "title": "瑞士Edelweiss Air規劃2027/7/8、7/20及9/8以A350-900執飛蘇黎世－格陵蘭Kangerlussuaq往返包機，非一般定期航班",
       "url": "https://www.aeroroutes.com/eng/261223-wk3q27gl"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "飯店加盟",
+      "source": "IHG",
+      "title": "IHG簽約沙烏地阿拉伯麥地那兩間既有飯店，預計2028年完成翻修及轉牌為Garner與voco，共520間客房",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-signs-voco-madinah-north-and-garner-hotel-madinah-north-bringing-the-first-garner-hotel-to-the-kingdom-of-saudi-arabia"
     }
   ]
 }
