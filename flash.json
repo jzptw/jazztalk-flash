@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:03:08+08:00",
+  "updated_at": "2026-12-24T19:04:09+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -75,7 +75,7 @@
       "date": "2026-12-23",
       "category": "燃油附加費",
       "source": "國泰航空",
-      "title": "國泰航空2027/1/1起再降燃油附加費約18%，香港往返歐美等長程每段1,191降至975港元、其他航線257降至210港元（中港航線不變）",
+      "title": "國泰航空2027/1/1起發券燃油附加費再降約18%：香港往返歐美等長程每段1,191→975港元、南亞及哈薩克441→361港元、其他航線257→210港元；中港航線不變",
       "url": "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/fuel-surcharge-updates.html"
     },
     {
@@ -203,6 +203,13 @@
       "source": "阿拉斯加航空",
       "title": "Atmos限美加合資格聯合、達美及西南會員1/31前申請六個月會籍匹配，4／8／20合資格航段保級至2029/1/31",
       "url": "https://news.alaskaair.com/loyalty/ready-to-make-a-move-atmos-rewards-will-match-members-status/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航權異動",
+      "source": "澳洲國際航空服務委員會 IASC、Karryon",
+      "title": "澳洲維珍獲增7班每週卡達航權，2027年6月底布里斯本及伯斯－多哈恢復每日1班、雪梨維持每日2班，由卡達航空濕租執飛",
+      "url": "https://www.iasc.gov.au/cases/2026-nov/qatar-2-november-2026"
     },
     {
       "date": "2026-12-23",
@@ -343,6 +350,13 @@
       "source": "One Mile at a Time（媒體）、卡達航空",
       "title": "媒體報導卡達航空逾180架廣體機完成Starlink安裝，涵蓋777、A350及787全系列；官網列會員全程免費、非會員45分鐘",
       "url": "https://onemileatatime.com/news/qatar-airways-free-starlink-wi-fi/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航權異動",
+      "source": "澳洲國際航空服務委員會 IASC",
+      "title": "澳航取得南非每週3班新增航權，支持2027/10/19雪梨－開普敦季節性直飛計畫，236席787-9執飛，12/21核准、12/22公告",
+      "url": "https://www.iasc.gov.au/cases/2026-nov/south-africa-23-november-2026"
     },
     {
       "date": "2026-12-23",
@@ -609,6 +623,13 @@
       "source": "AeroRoutes（班表）",
       "title": "達美航空2027/7/9至7/18紐約JFK－愛丁堡由每週7班增至10班，新增航班以767-400ER執飛",
       "url": "https://www.aeroroutes.com/eng/261223-dljul27jfkedi"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線異動",
+      "source": "AeroRoutes（初步班表）",
+      "title": "烏茲別克航空2027/3/28起塔什干－廣州787-8由每週2班增至3班，3/29起北京大興A321neo維持每週3班，烏魯木齊暫列每週2班",
+      "url": "https://www.aeroroutes.com/eng/261224-hyns27cn"
     },
     {
       "date": "2026-12-23",
