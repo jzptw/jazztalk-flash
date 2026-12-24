@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:05:00+08:00",
+  "updated_at": "2026-12-24T09:02:42+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -88,9 +88,9 @@
     {
       "date": "2026-12-23",
       "category": "航空聯營",
-      "source": "View from the Wing（引述DOT申請文件）、阿拉斯加航空",
-      "title": "阿拉斯加航空申請加入跨大西洋聯營，擬新增最多4條歐洲航線；媒體引述文件指若未獲反壟斷豁免，現有希斯洛時刻租約將終止",
-      "url": "https://viewfromthewing.com/alaska-airlines-will-lose-its-london-heathrow-slots-if-its-american-airlines-joint-venture-gets-blocked/"
+      "source": "View from the Wing（引述DOT申請文件）",
+      "title": "阿拉斯加航空申請加入跨大西洋聯營，擬新增最多4條歐洲航線、擴大獎勵票供應及高卡貴賓室權益；現行倫敦航線限制英航Avios兌換，聯營仍待核准",
+      "url": "https://viewfromthewing.com/alaska-airlines-admits-members-get-fewer-award-seats-to-europe-and-blocks-its-own-london-flight-from-avios/"
     },
     {
       "date": "2026-12-23",
@@ -133,6 +133,13 @@
       "source": "DansDeals（引述阿拉斯加航空）",
       "title": "阿拉斯加航空確認 Atmos 特定市場兌換受限，媒體實測至少 11 組美航往返航線無獎勵位",
       "url": "https://www.dansdeals.com/points-travel/milespoints/atmos-rewards-at-least-11-fewer-routes-alaska-responds-to-award-blocking-accusations/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "哩程兌換",
+      "source": "InsideFlyer（轉述Frequent Miler實測）",
+      "title": "印度航空Maharaja Club兌換聯合航空美國國內線出現錯誤，媒體實測3,500哩起獎勵票無法完成預訂，官方未宣布取消合作",
+      "url": "https://www.insideflyer.com/posts/air-india-searches-fail-for-united-domestic-awards/"
     },
     {
       "date": "2026-12-23",
@@ -336,6 +343,13 @@
       "source": "Newegg（官網）",
       "title": "Newegg Hotels.com美版500美元電子禮卡輸入DWF2472折55美元，實付445美元（89折），每人限5張，限美國站合資格預付訂房",
       "url": "https://www.newegg.com/hotels-com-500-00/p/N82E16832869006?Item=N82E16832869006"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "飯店優惠",
+      "source": "萬豪官方活動頁、Turning Left For Less",
+      "title": "萬豪指定歐洲度假村連住至少3晚每晚加贈5,000點、最高35,000點，2027/2/28前訂房、5/17至8/31入住，代碼S449",
+      "url": "https://www.marriott.com/offers/european-rewarding-resort-retreats-off-262380"
     },
     {
       "date": "2026-12-23",
