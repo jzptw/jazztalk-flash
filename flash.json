@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:08:49+08:00",
+  "updated_at": "2026-12-25T01:08:45+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -42,6 +42,13 @@
       "source": "Reuters（引述印度證券監管機關）",
       "title": "SpiceJet 全部定期航班停飛至12/31，印度證券監管機關另調查審計師辭任，股票交易仍暫停",
       "url": "https://www.reuters.com/legal/government/india-markets-regulator-probe-spicejet-auditors-resignation-chairman-says-2026-12-22/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "旅遊規定",
+      "source": "SunOnline（引述馬富士島議會公告及宗教事務部通函）",
+      "title": "馬爾地夫馬富士島12/24宣布禁止聖誕活動及裝飾，12/21政府通函亦涵蓋度假村；各度假村實際執行情況待確認",
+      "url": "https://english.sun.mv/111587"
     },
     {
       "date": "2026-12-24",
@@ -98,6 +105,13 @@
       "source": "Aviation Wire（引述成田機場12/23公告）",
       "title": "成田機場2027年度末自助行李託運機74增至210台，2028年度末Face Express人臉辨識閘門76增至277台，擴及T1及T2與轉機旅客",
       "url": "https://www.aviationwire.jp/archives/357237"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "飛航安全",
+      "source": "ANTARA（引述印尼交通部、機場及航空公司）",
+      "title": "印尼Pelita Air IP213泗水飛雅加達12/24因客艙冒煙返航，全體旅客安全；初步指向行李架內含鋰電池裝置，原因仍調查中",
+      "url": "https://en.antaranews.com/amp/news/451325/pelita-air-flight-returns-to-juanda-after-cabin-smoke"
     },
     {
       "date": "2026-12-23",
@@ -294,6 +308,13 @@
       "source": "One Mile at a Time（媒體）、卡達航空",
       "title": "媒體報導卡達航空逾180架廣體機完成Starlink安裝，涵蓋777、A350及787全系列；官網列會員全程免費、非會員45分鐘",
       "url": "https://onemileatatime.com/news/qatar-airways-free-starlink-wi-fi/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線新增",
+      "source": "富士夢幻航空（官方新聞稿）",
+      "title": "日本富士夢幻航空FDA擬2027/7/3首開靜岡－那霸定期航線，每日一班E170或E175，待主管機關核准，時刻與票價未公布",
+      "url": "https://prtimes.com/main/html/rd/p/000000985.000046341.html"
     },
     {
       "date": "2026-12-23",
