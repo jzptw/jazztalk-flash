@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:07:07+08:00",
+  "updated_at": "2026-12-24T18:03:08+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -42,6 +42,13 @@
       "source": "Reuters（引述印度證券監管機關）",
       "title": "SpiceJet 全部定期航班停飛至12/31，印度證券監管機關另調查審計師辭任，股票交易仍暫停",
       "url": "https://www.reuters.com/legal/government/india-markets-regulator-probe-spicejet-auditors-resignation-chairman-says-2026-12-22/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線異動",
+      "source": "AeroRoutes（班表）、利雅德航空",
+      "title": "利雅德航空曼谷2027/1/5復飛、馬德里及曼徹斯特3/5復飛，吉隆坡官網與班表日期不一（1/5或1/11），米蘭首航最早4/2",
+      "url": "https://www.aeroroutes.com/eng/261224-rxnw26"
     },
     {
       "date": "2026-12-24",
@@ -91,6 +98,13 @@
       "source": "成田機場、TRAICY",
       "title": "成田機場2027/4/1起發券及搭乘的國際線PSFC調漲約26%，T1／T2成人出境2,460→3,100日圓、T3為1,370→1,730日圓；轉機費同步調漲",
       "url": "https://www.narita-airport.jp/en/news/psfc_revision/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "機場設施",
+      "source": "Aviation Wire（引述成田機場12/23公告）",
+      "title": "成田機場2027年度末自助行李託運機74增至210台，2028年度末Face Express人臉辨識閘門76增至277台，擴及T1及T2與轉機旅客",
+      "url": "https://www.aviationwire.jp/archives/357237"
     },
     {
       "date": "2026-12-23",
@@ -464,6 +478,13 @@
       "url": "https://meilenoptimieren.com/miles-and-more-meilen-kaufen/"
     },
     {
+      "date": "2026-12-24",
+      "category": "機票優惠",
+      "source": "TOKI AIR",
+      "title": "日本TOKI AIR新潟往返札幌丘珠、名古屋中部、神戶指定航班單程3,333日圓，台北時間12/28 22:59截止，2027/1/4至3/19搭乘，另可能收PSFC；公司正進行民事再生",
+      "url": "https://tokiair.com/news/7481/"
+    },
+    {
       "date": "2026-12-22",
       "category": "哩程優惠",
       "source": "英國航空官方條款",
@@ -483,6 +504,13 @@
       "source": "Aerospace Global News（媒體）",
       "title": "波音777-9引擎改良驗證失敗，阿聯酋航空及漢莎已不預期2027年投入營運，波音尚未正式更改交付目標",
       "url": "https://aerospaceglobalnews.com/news/boeing-777x-engine-setback-emirates-2027/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "機隊交付",
+      "source": "Aviation Wire（引述日航）",
+      "title": "日航國內線最後一架A350-900（JA19XJ）12/24投入羽田－那霸JL905，恢復至原計畫18架機隊，391席含12席頭等及56席Class J",
+      "url": "https://www.aviationwire.jp/archives/357172"
     },
     {
       "date": "2026-12-22",
