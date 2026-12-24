@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:08:28+08:00",
+  "updated_at": "2026-12-24T22:07:36+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -49,6 +49,13 @@
       "source": "AeroRoutes（班表）、利雅德航空",
       "title": "利雅德航空曼谷2027/1/5復飛、馬德里及曼徹斯特3/5復飛，吉隆坡官網與班表日期不一（1/5或1/11），米蘭首航最早4/2",
       "url": "https://www.aeroroutes.com/eng/261224-rxnw26"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "旅運",
+      "source": "民航局",
+      "title": "行憲紀念日疏運至12/28國內線預計8.3萬席、離島管制航線7.7萬席，民航局提醒天候異動及限制票種須起飛前取消訂位",
+      "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2616&sed=2026%2F12%2F24&ssd=2025%2F12%2F24&title="
     },
     {
       "date": "2026-12-24",
@@ -123,9 +130,9 @@
     {
       "date": "2026-12-23",
       "category": "航空聯營",
-      "source": "View from the Wing（引述DOT申請文件）",
-      "title": "阿拉斯加航空12/23申請跨大西洋聯營，擬新增最多4條歐洲航線；媒體引述申請文件，若未獲准將失去美航出租的希斯洛時刻，尚未宣布停航",
-      "url": "https://viewfromthewing.com/alaska-airlines-will-lose-its-london-heathrow-slots-if-its-american-airlines-joint-venture-gets-blocked/"
+      "source": "Upgraded Points",
+      "title": "阿拉斯加航空12/23申請跨大西洋聯營，擬新增最多4條歐洲航線、改善Atmos獎勵位並開放Platinum會員使用英航Concorde Room；若未獲准將失去美航出租希斯洛時刻，尚未定案（媒體引述申請文件）",
+      "url": "https://upgradedpoints.com/news/alaska-airlines-join-atlantic-joint-business-partnership/"
     },
     {
       "date": "2026-12-23",
@@ -147,6 +154,13 @@
       "source": "歐洲航空安全總署 EASA",
       "title": "EASA發布2027年歐洲航空安全計畫，列出10項最高優先風險，包括GNSS干擾、鋰電池機上起火及跑道入侵，非新增旅客禁令",
       "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線",
+      "source": "AeroRoutes",
+      "title": "泰越捷清邁直飛台灣三地最新包機班表：2027/2/2桃園每週3班、2/3台中及2/5高雄每4至5天1班，均737 MAX 8；與原1月開航宣傳有差異",
+      "url": "https://www.aeroroutes.com/eng/261224-vz1q27tw"
     },
     {
       "date": "2026-12-23",
@@ -254,6 +268,13 @@
       "url": "https://corporate.ryanair.com/news/ryanair-cuts-all-oslo-gardermoen-flights-from-march-2027-due-to-surging-airport-charges/"
     },
     {
+      "date": "2026-12-24",
+      "category": "權益",
+      "source": "Aviation Jeta",
+      "title": "印度政府重申非自願降艙退款不得強制改發代金券，既有規則國內線退75%、國際線依距離30%至75%，外籍航司另視適用規範（媒體引述國會答覆）",
+      "url": "https://aviationjeta.com/airline-downgrade-refunds-passenger-consent/"
+    },
+    {
       "date": "2026-12-22",
       "category": "航線異動",
       "source": "AeroTime（12/22報導）、大溪地航空（12/21公告）",
@@ -266,6 +287,13 @@
       "source": "AirlineRatings、澳洲ABC（引述Vietjet Australia及CASA）",
       "title": "Vietjet Australia首架737 MAX 8（VH-T8A）12/24抵達布里斯本，目標2027年開航澳洲國內線，尚待CASA核發營運許可",
       "url": "https://www.airlineratings.com/articles/vietjet-australia-name-confirmed-as-first-737-aircraft-arrives-confirming-its-vietjet-livery-and-name"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航空",
+      "source": "Air Data News",
+      "title": "印度民航部向國會揭露100架737 MAX可能涉及自動飛行導引軟體異常，Air India Express 53架、Akasa Air 47架，修正進度及營運限制未公布（媒體報導）",
+      "url": "https://www.airdatanews.com/software-glitch-affects-virtually-indias-entire-boeing-737-max-fleet/"
     },
     {
       "date": "2026-12-24",
@@ -549,6 +577,13 @@
     },
     {
       "date": "2026-12-24",
+      "category": "機隊",
+      "source": "One Mile at a Time",
+      "title": "越捷首架A330-900於12/21交付，12/24媒體揭露389席高密度客艙：59席Business Lite採2-3-2、330席經濟艙採3-3-3，前者非舊款斜躺商務座椅",
+      "url": "https://onemileatatime.com/news/vietjet-air-airbus-a330neo-business-lite-cabin/"
+    },
+    {
+      "date": "2026-12-24",
       "category": "機隊交付",
       "source": "Aviation Wire（引述日航）",
       "title": "日航國內線最後一架A350-900（JA19XJ）12/24投入羽田－那霸JL905，恢復至原計畫18架機隊，391席含12席頭等及56席Class J",
@@ -639,6 +674,13 @@
       "url": "https://www.mediacentre.gatwickairport.com/news/new-direct-flights-to-lagos-give-london-gatwick-passengers-even-more-choice-across-africa-ef787-40f32.html"
     },
     {
+      "date": "2026-12-22",
+      "category": "航線",
+      "source": "Gulf Air",
+      "title": "海灣航空宣布2027/7/4開航巴林－普吉島GF114／115，每週二、六、日3班787-9，12/24班表確認航班號",
+      "url": "https://www.gulfair.com/en/about-gulf-air/media-center/Gulf-Air-Announces-New-Direct-Flights-to-Phuket-Starting-Summer-2027"
+    },
+    {
       "date": "2026-12-24",
       "category": "航線異動",
       "source": "AeroRoutes（初步班表）",
@@ -721,6 +763,13 @@
       "source": "IHG",
       "title": "IHG簽約沙烏地阿拉伯麥地那兩間既有飯店，預計2028年完成翻修及轉牌為Garner與voco，共520間客房",
       "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-signs-voco-madinah-north-and-garner-hotel-madinah-north-bringing-the-first-garner-hotel-to-the-kingdom-of-saudi-arabia"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線",
+      "source": "AeroRoutes",
+      "title": "孟加拉US-Bangla航空2027/1/11起達卡－清奈由每週5班增為每日1班，737-800執飛BS205／206（班表）",
+      "url": "https://www.aeroroutes.com/eng/261224-bs1q27maa"
     },
     {
       "date": "2026-12-24",
