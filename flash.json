@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T02:06:12+08:00",
+  "updated_at": "2026-12-25T03:02:00+08:00",
   "items": [
     {
       "date": "2026-12-25",
       "category": "航班異動",
-      "source": "Business Insider（引述FlightAware及FAA）、達美航空官方最新豁免",
-      "title": "美國聖誕風暴：12/25台北01:20逾3,000班延誤、470班取消，JFK及EWR仍有平均1.5至3.5小時地面延誤；達美東北及中大西洋豁免涵蓋12/23至25搭乘，改期最晚12/28",
-      "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
+      "source": "華盛頓郵報",
+      "title": "美國聖誕風暴：12/24美東逾3,600班延誤、500班取消，JFK及EWR地面延誤平均逾3小時；達美指定航班可改期至12/28",
+      "url": "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
     },
     {
       "date": "2026-12-24",
@@ -14,6 +14,13 @@
       "source": "讀賣新聞（引述京成電鐵）",
       "title": "京成押上線12/23脫軌後仍停駛，京成12/24晚稱目標12/25或26復駛，成田Skyliner及Access特急仍可能延誤或停班",
       "url": "https://news.livedoor.com/article/detail/33147702/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航空",
+      "source": "全日空",
+      "title": "日本12/25至27降雪恐影響日本海側航班，全日空合資格國內線可免手續費改票或退款；日航12/25亦警示函館、仙台等機場",
+      "url": "https://www.ana.co.jp/fs/dom/jp/"
     },
     {
       "date": "2026-12-24",
@@ -273,6 +280,13 @@
       "source": "Reuters（引述航空公司）",
       "title": "波羅的海航空 airBaltic 收到第二筆1.25億歐元重整融資，累計3億歐元，目標2027年中完成重整",
       "url": "https://www.reuters.com/legal/litigation/latvias-airbaltic-receives-second-tranche-rescue-funding-worth-134-million-2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空",
+      "source": "Travelweek",
+      "title": "加拿大WestJet Encore空服員99.4%支持罷工授權，最早2027/2/14可依法罷工，尚未宣布罷工日期",
+      "url": "https://www.travelweek.ca/news/airlines/westjet-encore-cabin-crew-vote-99-4-in-favour-of-strike-if-necessary/"
     },
     {
       "date": "2026-12-23",
