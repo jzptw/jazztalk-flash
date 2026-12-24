@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:02:42+08:00",
+  "updated_at": "2026-12-24T10:03:20+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -234,6 +234,13 @@
     },
     {
       "date": "2026-12-23",
+      "category": "客艙產品",
+      "source": "印度航空",
+      "title": "印度航空2027/1/9起孟買至紐約JFK及紐瓦克全數每週10班改用新造787-9，296席含30席獨立艙門商務艙與28席豪經艙",
+      "url": "https://www.airindia.com/in/en/newsroom/press-release/air-india-to-introduce-brand-new-b787-9-aircraft-on-all-mumbai-new-york-flights.html"
+    },
+    {
+      "date": "2026-12-23",
       "category": "機上網路",
       "source": "One Mile at a Time（媒體）、卡達航空",
       "title": "媒體報導卡達航空逾180架廣體機完成Starlink安裝，涵蓋777、A350及787全系列；官網列會員全程免費、非會員45分鐘",
@@ -245,6 +252,13 @@
       "source": "福岡縣政府",
       "title": "大韓航空2027/2/1首開仁川至北九州定期客運航線每日一班，2/1至3/1連同真航空暫增至每日3班",
       "url": "https://www.pref.fukuoka.lg.jp/press-release/kkj-ke-icn.html"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航線新增",
+      "source": "sky-budget、廣島機場（官方班表）",
+      "title": "大韓航空12/23開航仁川－廣島每日1班A321neo，KE2183／2184，機場現行班表確認至2027/1/31",
+      "url": "https://sky-budget.com/2026/12/23/korean-air-launch-hij-icn-23dec2026/"
     },
     {
       "date": "2026-12-23",
@@ -434,6 +448,13 @@
       "source": "Volaris、Viva 聯合聲明",
       "title": "墨西哥有條件批准 Volaris 與 Viva 合併，兩品牌與營運許可維持獨立，預計2027年初完成交易",
       "url": "https://www.globenewswire.com/news-release/2026/12/22/3426198/0/en/viva-and-volaris-receive-approval-from-mexico-s-national-antitrust-commission-to-form-new-airline-group.html"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空營運",
+      "source": "Aviation Week、IATA官方會員名錄",
+      "title": "美國廉航Allegiant加入IATA，媒體報導目標2028年開闢首批國際航線，具體航點未公布",
+      "url": "https://aviationweek.com/air-transport/airlines-lessors/allegiant-joins-iata-targets-first-international-routes-2028"
     },
     {
       "date": "2026-12-23",
