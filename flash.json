@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T20:00:38+08:00",
+  "updated_at": "2026-12-24T21:08:28+08:00",
   "items": [
     {
       "date": "2026-12-24",
       "category": "機場交通",
-      "source": "京成電鐵、FNN（12/24報導）",
-      "title": "東京京成押上線12/23脫軌後12/24仍停駛押上至青砥，成田Skyliner及Access特急恐延誤或停班，與淺草線、京急線直通暫停",
-      "url": "https://www.fnn.jp/articles/-/1177860"
+      "source": "讀賣新聞（引述京成電鐵）",
+      "title": "京成押上線12/23脫軌後仍停駛，京成12/24晚稱目標12/25或26復駛，成田Skyliner及Access特急仍可能延誤或停班",
+      "url": "https://news.livedoor.com/article/detail/33147702/"
     },
     {
       "date": "2026-12-24",
@@ -284,9 +284,9 @@
     {
       "date": "2026-12-24",
       "category": "航網策略",
-      "source": "印度航空",
-      "title": "印度航空宣布擴建孟買國際樞紐，2027年預計新增12架廣體機，航點及班次將分階段公布",
-      "url": "https://www.airindia.com/in/en/newsroom/press-release/air-india-to-undertake-major-expansion-of-international-operations-from-mumbai.html"
+      "source": "Times of India（引述馬哈拉施特拉邦首席部長辦公室消息）",
+      "title": "印度航空擴建孟買樞紐：媒體引述地方政府消息，擬2027/4/10前增14航點含香港、巴黎及墨爾本，每週增129班出發航班，待核准及交機",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/air-india-to-add-14-new-destinations-from-mumbai-by-april-10-including-paris-amsterdam-melbourne-and-hong-kong-with-129-additional-weekly-departures-as-airline-steps-up-its-expansion/articleshow/137006789.cms"
     },
     {
       "date": "2026-12-23",
@@ -366,11 +366,25 @@
       "url": "https://www.iasc.gov.au/cases/2026-nov/south-africa-23-november-2026"
     },
     {
+      "date": "2026-12-22",
+      "category": "航線新增",
+      "source": "TTR Weekly（引述菲律賓航空）",
+      "title": "菲律賓航空2027/3/28開航馬尼拉－沖繩PR416／415，3/30至5/29開航馬尼拉－富國島PR577／578，均A321ceo每週3班",
+      "url": "https://www.ttrweekly.com/site/2026/12/pal-schedules-flights-to-two-asian-islands/"
+    },
+    {
       "date": "2026-12-23",
       "category": "航線新增",
       "source": "福岡縣政府",
       "title": "大韓航空2027/2/1首開仁川至北九州定期客運航線每日一班，2/1至3/1連同真航空暫增至每日3班",
       "url": "https://www.pref.fukuoka.lg.jp/press-release/kkj-ke-icn.html"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線新增",
+      "source": "Alliance Aviation Services（澳洲證交所公告）",
+      "title": "澳洲Alliance Airlines與外交貿易部達成原則協議，擬2027年7月以E190開辦布里斯本連接諾魯、吉里巴斯、馬紹爾群島、密克羅尼西亞及帛琉航班",
+      "url": "https://company-announcements.afr.com/asx/aqz/8f18d722-ff36-11f1-a197-a209c13c29bb.pdf"
     },
     {
       "date": "2026-12-23",
@@ -520,6 +534,13 @@
       "url": "https://www.forbes.com/sites/tedreed/2026/12/22/american-airlines-pilots-will-vote-on-whether-to-join-alpa/"
     },
     {
+      "date": "2026-12-23",
+      "category": "機隊採購",
+      "source": "Forbes Middle East（引述執行長訪談）",
+      "title": "阿爾及利亞航空擬2027年1月初招標採購56架客機，目標2035年前完成交付，尚未選定製造商或簽訂訂單",
+      "url": "https://www.forbesmiddleeast.com/industry/aviation/air-algerie-reportedly-plans-tender-for-56-aircraft"
+    },
+    {
       "date": "2026-12-22",
       "category": "機隊取證",
       "source": "Aerospace Global News（媒體）",
@@ -616,6 +637,13 @@
       "source": "倫敦蓋威克機場",
       "title": "蓋威克機場確認奈及利亞Enugu Air倫敦－拉哥斯航線現已營運，每週5班",
       "url": "https://www.mediacentre.gatwickairport.com/news/new-direct-flights-to-lagos-give-london-gatwick-passengers-even-more-choice-across-africa-ef787-40f32.html"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線異動",
+      "source": "AeroRoutes（初步班表）",
+      "title": "孟加拉航空2027/3/28至6/20暫不提供達卡－成田航班，6/21起規劃787-9每週一1班，後續仍可能變更",
+      "url": "https://www.aeroroutes.com/eng/261224-bgns27nrt"
     },
     {
       "date": "2026-12-23",
