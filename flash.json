@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:08:30+08:00",
+  "updated_at": "2026-12-24T16:05:22+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -247,6 +247,13 @@
       "url": "https://tokiair.com/news/7479/"
     },
     {
+      "date": "2026-12-24",
+      "category": "航網策略",
+      "source": "印度航空",
+      "title": "印度航空宣布擴建孟買國際樞紐，2027年預計新增12架廣體機，航點及班次將分階段公布",
+      "url": "https://www.airindia.com/in/en/newsroom/press-release/air-india-to-undertake-major-expansion-of-international-operations-from-mumbai.html"
+    },
+    {
       "date": "2026-12-23",
       "category": "航空財務",
       "source": "Reuters（引述航空公司）",
@@ -289,11 +296,25 @@
       "url": "https://www.executivetraveller.com/news/qatar-airways-a321lr-business-class-qsuite"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "category": "客艙產品",
-      "source": "印度航空",
-      "title": "印度航空2027/1/9起孟買至紐約JFK及紐瓦克全數每週10班改用新造787-9，296席含30席獨立艙門商務艙與28席豪經艙",
+      "source": "印度航空（官方公告）、AeroRoutes（12/24班表）",
+      "title": "印度航空官方稱2027/1/9孟買至JFK及紐瓦克每週10班改用296席787-9，12/24媒體班表卻列A350-900；實際機型待核對",
       "url": "https://www.airindia.com/in/en/newsroom/press-release/air-india-to-introduce-brand-new-b787-9-aircraft-on-all-mumbai-new-york-flights.html"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "機型異動",
+      "source": "AeroRoutes（班表）",
+      "title": "印度航空2027/1/1起德里－多倫多AI187／188每日一班規劃由787-9改A350-900，其他每週3班維持原換機計畫",
+      "url": "https://www.aeroroutes.com/eng/261224-aijan27na"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "機型異動",
+      "source": "AeroRoutes（班表）",
+      "title": "印度航空孟買－模里西斯AI2241／2242每日航班由A321neo換787-8計畫延至2027/2/1",
+      "url": "https://www.aeroroutes.com/eng/261224-ai1q27mru"
     },
     {
       "date": "2026-12-23",
@@ -602,6 +623,13 @@
       "source": "IHG",
       "title": "IHG簽約沙烏地阿拉伯麥地那兩間既有飯店，預計2028年完成翻修及轉牌為Garner與voco，共520間客房",
       "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-signs-voco-madinah-north-and-garner-hotel-madinah-north-bringing-the-first-garner-hotel-to-the-kingdom-of-saudi-arabia"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線增班",
+      "source": "AeroRoutes（班表）",
+      "title": "大溪地航空Air Tahiti 2027/7/5至8/9帕皮提－拉羅湯加增至每週3班，新增週一ATR72航班",
+      "url": "https://www.aeroroutes.com/eng/261224-vt3q27ck"
     }
   ]
 }
