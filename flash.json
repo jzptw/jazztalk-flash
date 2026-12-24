@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:05:22+08:00",
+  "updated_at": "2026-12-24T17:07:07+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -14,6 +14,13 @@
       "source": "美聯社、紐澤西州政府",
       "title": "美國聖誕風暴更新：12/23晚全美逾萬班延誤、逾400班取消，12/24東部仍有暴雨及強風風險，紐澤西全州進入緊急狀態",
       "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航班異動",
+      "source": "Condé Nast Traveller Middle East、12/23 NOTAM、Etihad官方",
+      "title": "中東旅運更新：巴林與沙烏地東部12/24安全警報已解除，沙烏地吉贊、奈季蘭機場延長關閉至12/31當地18:00，阿提哈德利雅德與達曼航班取消至12/31",
+      "url": "https://www.cntravellerme.com/story/dubai-and-middle-east-flight-disruption-bahrain-and-saudi-arabia-issue-security-alerts"
     },
     {
       "date": "2026-12-23",
@@ -539,6 +546,13 @@
       "source": "Paddle Your Own Kanoo（引述美國交通部決定）",
       "title": "美國交通部12/21解除達美旗下Endeavor Air機隊規模限制，達美擬增加CRJ-900，數量未公開（12/23媒體報導）",
       "url": "https://www.paddleyourownkanoo.com/2026/12/23/delta-air-lines-regional-carrier-will-be-allowed-to-expand-without-federal-oversight-for-the-first-time-in-18-years/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "航空勞資",
+      "source": "美國空服員工會AFA（12/22公告）、New Haven Register（12/24報導）",
+      "title": "美國廉航Avelo空服員以93%贊成票通過首份三年勞動契約，媒體報導約250名空服員適用、加薪12%",
+      "url": "https://afacwa.org/avelo-contract/"
     },
     {
       "date": "2026-12-22",
