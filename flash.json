@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25T01:08:45+08:00",
+  "updated_at": "2026-12-25T02:06:12+08:00",
   "items": [
+    {
+      "date": "2026-12-25",
+      "category": "航班異動",
+      "source": "Business Insider（引述FlightAware及FAA）、達美航空",
+      "title": "美國聖誕風暴更新：12/25台北01:20逾3,000班延誤、470班取消，紐約三大機場地面停飛管制解除，JFK及EWR仍有平均1.5至3.5小時地面延誤",
+      "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
+    },
     {
       "date": "2026-12-24",
       "category": "機場交通",
       "source": "讀賣新聞（引述京成電鐵）",
       "title": "京成押上線12/23脫軌後仍停駛，京成12/24晚稱目標12/25或26復駛，成田Skyliner及Access特急仍可能延誤或停班",
       "url": "https://news.livedoor.com/article/detail/33147702/"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "航班異動",
-      "source": "Business Insider（引述FlightAware及FAA）、達美航空",
-      "title": "美國聖誕風暴：12/24美東10:40近2,200班延誤、400班取消，紐約三大機場曾實施地面停飛管制，多家航空提供合資格旅客免費改期",
-      "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
     },
     {
       "date": "2026-12-24",
@@ -336,6 +336,13 @@
       "source": "sky-budget、廣島機場（官方班表）",
       "title": "大韓航空12/23開航仁川－廣島每日1班A321neo，KE2183／2184，機場現行班表確認至2027/1/31",
       "url": "https://sky-budget.com/2026/12/23/korean-air-launch-hij-icn-23dec2026/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航線新增",
+      "source": "AeroRoutes（班表）",
+      "title": "海灣航空2027/7/4起規劃巴林－普吉島直飛每週3班，787-9執飛GF114／115",
+      "url": "https://www.aeroroutes.com/eng/261224-gfns27hkt"
     },
     {
       "date": "2026-12-24",
