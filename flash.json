@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:04:01+08:00",
+  "updated_at": "2026-12-24T08:05:00+08:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -67,9 +67,9 @@
     {
       "date": "2026-12-23",
       "category": "機場費用",
-      "source": "TRAICY（引述成田機場）",
-      "title": "成田機場2027/4/1起發券及搭乘的國際線PSFC調漲約26%，T1／T2成人出境2,460→3,100日圓、T3為1,370→1,730日圓，保安費700日圓不變",
-      "url": "https://www.traicy.com/posts/20261223400505/"
+      "source": "成田機場、TRAICY",
+      "title": "成田機場2027/4/1起發券及搭乘的國際線PSFC調漲約26%，T1／T2成人出境2,460→3,100日圓、T3為1,370→1,730日圓；轉機費同步調漲",
+      "url": "https://www.narita-airport.jp/en/news/psfc_revision/"
     },
     {
       "date": "2026-12-23",
@@ -95,9 +95,9 @@
     {
       "date": "2026-12-23",
       "category": "國內航班",
-      "source": "經濟日報（引述民航局）",
+      "source": "交通部民用航空局",
       "title": "2027年228連假離島機票12/28 09:00開賣，澎湖、金門、馬祖共79,638席，尖峰票退票費最高10%至30%",
-      "url": "https://money.udn.com/money/story/122328/9957287"
+      "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2615&sed=2026%2F12%2F23&ssd=2025%2F12%2F23&title="
     },
     {
       "date": "2026-12-22",
@@ -133,6 +133,13 @@
       "source": "DansDeals（引述阿拉斯加航空）",
       "title": "阿拉斯加航空確認 Atmos 特定市場兌換受限，媒體實測至少 11 組美航往返航線無獎勵位",
       "url": "https://www.dansdeals.com/points-travel/milespoints/atmos-rewards-at-least-11-fewer-routes-alaska-responds-to-award-blocking-accusations/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空會籍",
+      "source": "Iberia（官方條款）、Highend Rewards（12/23報導）",
+      "title": "伊比利航空12/22起新購票適用新版額外Elite Points，長程商務艙每段200／300／500點、拉美另計，基本每合資格歐元1點不變",
+      "url": "https://www.iberia.com/us/iberia-club/earn-elite-points/"
     },
     {
       "date": "2026-12-22",
@@ -292,7 +299,7 @@
       "date": "2026-12-22",
       "category": "信用卡權益",
       "source": "Doctor of Credit（核對Amex官網）",
-      "title": "美國Amex商業白金及商業金卡每年300美元ChatGPT Business回饋，條款明定單筆至少購買2席、須登錄，生效通知日期有差異",
+      "title": "美國Amex商業白金及商業金卡每年300美元ChatGPT Business回饋須登錄、單筆至少2席；媒體更新部分通知2027/2/17生效，其他通知未列統一日期",
       "url": "https://www.doctorofcredit.com/amex-chatgpt-business-credit-now-requires-2-seat-purchase-no-longer-free/"
     },
     {
