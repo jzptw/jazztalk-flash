@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24T14:06:01+08:00",
+  "updated_at": "2026-12-24T15:08:30+08:00",
   "items": [
+    {
+      "date": "2026-12-24",
+      "category": "機場交通",
+      "source": "京成電鐵、FNN（12/24報導）",
+      "title": "東京京成押上線12/23脫軌後12/24仍停駛押上至青砥，成田Skyliner及Access特急恐延誤或停班，與淺草線、京急線直通暫停",
+      "url": "https://www.fnn.jp/articles/-/1177860"
+    },
     {
       "date": "2026-12-24",
       "category": "航班異動",
@@ -28,6 +35,13 @@
       "source": "Reuters（引述印度證券監管機關）",
       "title": "SpiceJet 全部定期航班停飛至12/31，印度證券監管機關另調查審計師辭任，股票交易仍暫停",
       "url": "https://www.reuters.com/legal/government/india-markets-regulator-probe-spicejet-auditors-resignation-chairman-says-2026-12-22/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "會員資安",
+      "source": "ANA X公告、TRAICY",
+      "title": "ANA海外套裝旅遊系統外洩約24,800人資料，含護照號碼及14,800名會員加密電話服務密碼，已重設、12/28前通知，既有旅程不受影響",
+      "url": "https://www.traicy.com/posts/20261224401677/"
     },
     {
       "date": "2026-12-23",
@@ -89,8 +103,8 @@
       "date": "2026-12-23",
       "category": "航空聯營",
       "source": "View from the Wing（引述DOT申請文件）",
-      "title": "阿拉斯加航空申請加入跨大西洋聯營，擬新增最多4條歐洲航線、擴大獎勵票供應及高卡貴賓室權益；現行倫敦航線限制英航Avios兌換，聯營仍待核准",
-      "url": "https://viewfromthewing.com/alaska-airlines-admits-members-get-fewer-award-seats-to-europe-and-blocks-its-own-london-flight-from-avios/"
+      "title": "阿拉斯加航空12/23申請跨大西洋聯營，擬新增最多4條歐洲航線；媒體引述申請文件，若未獲准將失去美航出租的希斯洛時刻，尚未宣布停航",
+      "url": "https://viewfromthewing.com/alaska-airlines-will-lose-its-london-heathrow-slots-if-its-american-airlines-joint-venture-gets-blocked/"
     },
     {
       "date": "2026-12-23",
@@ -112,6 +126,13 @@
       "source": "歐洲航空安全總署 EASA",
       "title": "EASA發布2027年歐洲航空安全計畫，列出10項最高優先風險，包括GNSS干擾、鋰電池機上起火及跑道入侵，非新增旅客禁令",
       "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航班異動",
+      "source": "星宇航空",
+      "title": "星宇台北－布拉格2027/1/1至31每週一、三、五出發由21:15改為22:25，次日06:50抵達，回程時刻不變",
+      "url": "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/TPEPRG_timetable"
     },
     {
       "date": "2026-12-23",
