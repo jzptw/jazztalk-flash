@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:07:00+08:00",
+  "updated_at": "2026-12-25T19:02:56+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -18,9 +18,9 @@
     {
       "date": "2026-12-25",
       "category": "機場交通",
-      "source": "東京都荒川區",
-      "title": "京成押上線12/25日本時間13:34仍停駛，與都營淺草線及京急直通暫停；京成本線及成田Sky Access延誤或停駛，Skyliner照常運行（當時通報）",
-      "url": "https://bosai.city.arakawa.tokyo.jp/koukyou/koukyou-jouhou.html"
+      "source": "京成電鐵",
+      "title": "京成押上線12/25確定全日停駛，12/26首班車亦無法復駛，目標26日內恢復；確切時間待公布",
+      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/izfd0zPl.pdf"
     },
     {
       "date": "2026-12-24",
@@ -30,11 +30,11 @@
       "url": "https://www.ana.co.jp/fs/dom/jp/"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "category": "航班異動",
-      "source": "The National、PTI（引述IndiGo）、12/23 NOTAM",
-      "title": "中東旅運更新：IndiGo利雅德停飛延至2027/1/15、達曼預計1/7復飛；阿提哈德利雅德及達曼仍停飛至12/31，沙烏地吉贊及奈季蘭機場關閉至12/31",
-      "url": "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/"
+      "source": "Etihad Airways",
+      "title": "阿提哈德航空阿布達比往返利雅德及達曼全部客貨運航班停飛由12/31延至2027/1/20，其他沙烏地航線按表營運",
+      "url": "https://www.etihad.com/en/manage/flight-status"
     },
     {
       "date": "2026-12-25",
@@ -245,6 +245,13 @@
       "source": "AeroRoutes（班表）",
       "title": "阿聯酋航空2027/5/1起杜拜－吉隆坡EK346／347規劃由777-300ER改A380，全航線維持每日3班",
       "url": "https://www.aeroroutes.com/eng/261224-ekns27kul"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航線異動",
+      "source": "AeroRoutes",
+      "title": "香港快運2027/3/28至6/30香港－石垣島班表由每日1班減至每週4班，A320neo執飛UO858／879",
+      "url": "https://www.aeroroutes.com/eng/261225-uo2q27isg"
     },
     {
       "date": "2026-12-24",
