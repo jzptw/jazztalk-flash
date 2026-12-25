@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:10:09+08:00",
+  "updated_at": "2026-12-25T18:07:00+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -37,11 +37,11 @@
       "url": "https://www.thenationalnews.com/travel/2026/12/24/saudi-arabia-flight-cancellations-riyadh-dammam/"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "category": "航班異動",
-      "source": "NewsWire（引述澳洲航空）",
-      "title": "澳航 QantasLink A220 機師勞資行動至 12/27，12/23 媒體統計約 30 班取消，合資格旅客可全額退款",
-      "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
+      "source": "The Australian",
+      "title": "澳航QantasLink A220勞資行動至12/27；12/25媒體報導墨爾本10班、布里斯本14班出發航班取消，澳航加開18班，指定班號可免費改期或全額退款",
+      "url": "https://www.theaustralian.com.au/nation/more-qantas-flights-scrapped-across-melbourne-and-brisbane-as-pilot-industrial-action-continues/news-story/188d7c77e8fd8926e60cbbf77342ce62"
     },
     {
       "date": "2026-12-24",
@@ -49,6 +49,13 @@
       "source": "The Economic Times（引述印度民航部及航司）",
       "title": "德里機場濃霧12/24持續：印度民航部當地08:30通報當日70班國內線取消，印度航空及IndiGo提供合資格旅客免費改期或全額退款",
       "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-air-india-delhi-flight-status-today-fog-in-ncr-delhi-weather-today-advisory-indira-gandhi-international-airport/articleshow/137000117.cms"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航線異動",
+      "source": "AeroCorner",
+      "title": "馬漢航空泰國定期航班仍停飛，12/24普吉島返德黑蘭臨時航班亦取消，據媒體引述機場及航空公司公告，12/25曼谷臨時航班是否執飛待確認",
+      "url": "https://aerocorner.com/news/mahan-air-phuket-stranded-passengers-thailand-ban/"
     },
     {
       "date": "2026-12-23",
@@ -320,7 +327,7 @@
       "date": "2026-12-24",
       "category": "航網策略",
       "source": "印度航空（官方）、Reuters",
-      "title": "印度航空確認分階段擴大孟買國際樞紐，集團董事長稱2027年4月起長程服務7增至16、短程14增至27，預計再引進12架廣體機，航點及時刻待公布",
+      "title": "印度航空擬2027年4月起擴建孟買國際樞紐，據12/24媒體引述規劃新增18航點、倫敦每週14增至21班及紐瓦克3增至7班，整體班次各媒體數字不一，待官方逐步公布",
       "url": "https://www.airindia.com/in/en/newsroom/press-release/air-india-to-undertake-major-expansion-of-international-operations-from-mumbai.html"
     },
     {
@@ -420,13 +427,6 @@
       "source": "AeroRoutes（班表）",
       "title": "土耳其航空2027/8/10起伊斯坦堡－馬爾地夫馬列由每週6班增至7班，A330-300執飛TK734／735",
       "url": "https://www.aeroroutes.com/eng/261224-tkns27mv"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "航線異動",
-      "source": "AeroRoutes（班表）",
-      "title": "伊朗馬漢航空東亞班表：德黑蘭－曼谷及普吉島已於12/14及15停飛，河內自12/24增至每週2班，上海維持每週5班",
-      "url": "https://www.aeroroutes.com/eng/261224-w5nw26ea"
     },
     {
       "date": "2026-12-23",
@@ -532,13 +532,6 @@
       "source": "LoyaltyLobby（作者社群摘要）、The Travel Signal",
       "title": "媒體報導雅高ALL向部分已連結澳航帳戶的會員延長會籍12個月，並非全面延長；雙方跨計畫累積合作2027/3/16終止",
       "url": "https://thetravelsignal.com/now/hotel-promotions/accor"
-    },
-    {
-      "date": "2026-12-23",
-      "category": "飯店優惠",
-      "source": "Newegg（官網）",
-      "title": "Newegg Hotels.com美版500美元電子禮卡輸入DWF2472折55美元，實付445美元（89折），每人限5張，限美國站合資格預付訂房",
-      "url": "https://www.newegg.com/hotels-com-500-00/p/N82E16832869006?Item=N82E16832869006"
     },
     {
       "date": "2026-12-23",
