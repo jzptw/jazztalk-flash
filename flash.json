@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:11:57+08:00",
+  "updated_at": "2026-12-25T17:10:09+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -240,6 +240,13 @@
       "url": "https://www.aeroroutes.com/eng/261224-ekns27kul"
     },
     {
+      "date": "2026-12-24",
+      "category": "航權異動",
+      "source": "澳洲國際航空服務委員會（IASC）",
+      "title": "澳洲擬增配印尼航權：澳航集團每週959席、維珍4,186席；伯斯雅加達每週3班、西雪梨峇里島每日1班、維珍伯斯峇里島每日2班，草案至2027/1/15徵詢意見",
+      "url": "https://www.iasc.gov.au/cases/2026-oct/indonesia-2-october-2026"
+    },
+    {
       "date": "2026-12-23",
       "category": "航權異動",
       "source": "澳洲國際航空服務委員會 IASC、Karryon",
@@ -366,6 +373,13 @@
       "url": "https://onemileatatime.com/news/qatar-airways-free-starlink-wi-fi/"
     },
     {
+      "date": "2026-12-23",
+      "category": "貴賓室",
+      "source": "Point Hacks（12/23設計更新）、The MileLion（12/21引述新航）",
+      "title": "新航墨爾本新銀刃貴賓室延至2027年第1季開幕，12/23媒體公布設計更新：792平方公尺、較現有空間大30%，舊貴賓室繼續開放",
+      "url": "https://www.pointhacks.com.au/news/preview-singapore-airlines-melbourne-silverkris-lounge/"
+    },
+    {
       "date": "2026-12-24",
       "category": "航線新增",
       "source": "富士夢幻航空（官方新聞稿）",
@@ -483,6 +497,13 @@
       "source": "AeroRoutes（初步班表）",
       "title": "阿拉斯加航空規劃2027/5/13至9/29波特蘭－加拿大維多利亞季節航線，Horizon Air E175每日1班",
       "url": "https://www.aeroroutes.com/eng/261223-asns27pdxyvr"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航線新增",
+      "source": "AeroRoutes（班表）",
+      "title": "聯合航空2027/4/29起規劃恢復舊金山－愛達荷瀑布市每日1班，SkyWest E175執飛UA5596／5695，2012年11月後首度復飛",
+      "url": "https://www.aeroroutes.com/eng/261224-ua2q27ida"
     },
     {
       "date": "2026-12-23",
