@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:06:29+08:00",
+  "updated_at": "2026-12-26T03:07:26+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -16,11 +16,11 @@
       "url": "https://ticotimes.net/2026/12/25/us-christmas-storm-costa-rica-flights"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "機場交通",
       "source": "京成電鐵",
-      "title": "京成押上線12/25確定全日停駛，12/26首班車亦無法復駛，目標26日內恢復；確切時間待公布",
-      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/izfd0zPl.pdf"
+      "title": "京成押上線12/26第三報：兩節出軌車廂已撤除、架線復原中，全線仍停駛，26日內復駛目標及確切時間待確認",
+      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/2IWrAqsY.pdf"
     },
     {
       "date": "2026-12-25",
@@ -56,6 +56,13 @@
       "source": "AeroCorner",
       "title": "馬漢航空泰國定期航班仍停飛，12/24普吉島返德黑蘭臨時航班亦取消，據媒體引述機場及航空公司公告，12/25曼谷臨時航班是否執飛待確認",
       "url": "https://aerocorner.com/news/mahan-air-phuket-stranded-passengers-thailand-ban/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航空",
+      "source": "Hindustan Times",
+      "title": "印度SpiceJet停飛至12/31，12/25媒體引述印度機場管理局官員稱已要求部分機場辦公室撤離，另有6架租賃737遭申請註銷，復飛仍待確認",
+      "url": "https://www.hindustantimes.com/india-news/aai-orders-spicejet-to-vacate-offices-from-its-airports-amid-financial-crisis-101798166206592-amp.html"
     },
     {
       "date": "2026-12-24",
@@ -483,6 +490,20 @@
       "source": "AeroRoutes",
       "title": "土耳其AJet 2027/3/29起至5月底調減安卡拉往阿拉木圖、安曼、阿斯塔納及比什凱克班次（班表，阿拉木圖至5/26）",
       "url": "https://www.aeroroutes.com/eng/261225-vf2q27as2"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航線",
+      "source": "AeroRoutes",
+      "title": "土耳其AJet安卡拉－貝魯特2027/1/5至6/1暫停，巴格達及艾比爾復飛由3/29延至6/2及6/4（班表）",
+      "url": "https://www.aeroroutes.com/eng/261225-vf1h27me"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航線",
+      "source": "AeroRoutes",
+      "title": "奈及利亞Air Peace規劃2027/2/2開航卡諾－吉達每週3班，訂位系統列737 MAX 8但實際機型待確認（班表）",
+      "url": "https://www.aeroroutes.com/eng/261225-p4feb27jed"
     }
   ]
 }
