@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:11:36+08:00",
+  "updated_at": "2026-12-25T16:11:57+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -18,9 +18,9 @@
     {
       "date": "2026-12-25",
       "category": "機場交通",
-      "source": "京成電鐵（官方）",
-      "title": "京成押上線12/25日本時間07:00仍全線停駛，脫軌車輛正在拆解搬離，原目標12/25或26復駛，具體時間未定",
-      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/676uiPqY.pdf"
+      "source": "東京都荒川區",
+      "title": "京成押上線12/25日本時間13:34仍停駛，與都營淺草線及京急直通暫停；京成本線及成田Sky Access延誤或停駛，Skyliner照常運行（當時通報）",
+      "url": "https://bosai.city.arakawa.tokyo.jp/koukyou/koukyou-jouhou.html"
     },
     {
       "date": "2026-12-24",
@@ -224,6 +224,13 @@
       "source": "卡達航空",
       "title": "卡達航空多哈－香港2027/3/4由每週14班增至16班、6/15增至21班（每日3班），新增QR814／819採A350-900並提供Starlink",
       "url": "https://www.qatarairways.com/press-releases/en-WW/278756-qatar-airways-to-increase-hong-kong-flights-to-21-weekly-services-in-2027/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "哩程",
+      "source": "Mainly Miles",
+      "title": "斐濟航空新加坡－楠迪2027/3/28起每週2增至3班；12/25媒體查得芬蘭航空Avios商務艙單程70,000點，亞洲萬里通2027/1/5起93,000→100,000哩（增班原於10月公布）",
+      "url": "https://mainlymiles.com/2026/12/25/fiji-airways-hikes-singapore-flights-business-class-from-70000-avios/"
     },
     {
       "date": "2026-12-25",
@@ -434,6 +441,13 @@
       "source": "Reuters（引述利比亞政府）",
       "title": "利比亞的黎波里國際機場12/24結束逾12年關閉、宣布恢復商業營運，第一航廈已可接待旅客，實際航班安排待公布",
       "url": "https://www.reuters.com/world/africa/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure-2026-12-24/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航空",
+      "source": "越南民航局",
+      "title": "越南金甌機場12/24完成擴建重啟，越南航空胡志明市－金甌2027/1/1起每日2班（A321及ATR72各1班），初期含稅單程85萬越南盾起",
+      "url": "https://caa.gov.vn/theo-canh-bay/tang-cuong-ket-noi-hang-khong-toi-ca-mau-tao-dong-luc-phat-trien-kinh-te-vung-cuc-nam-20261224135507327.htm"
     },
     {
       "date": "2026-12-23",
