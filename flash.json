@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:03:17+08:00",
+  "updated_at": "2026-12-25T21:07:29+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -23,10 +23,10 @@
       "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/izfd0zPl.pdf"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "category": "航空",
       "source": "全日空",
-      "title": "日本12/25至27降雪恐影響日本海側航班，全日空合資格國內線可免手續費改票或退款；日航12/25亦警示函館、仙台等機場",
+      "title": "日本降雪更新：ANA確認部分國內線已取消，12/25至27北日本至西日本受影響；日航12/26警示新千歲、函館、青森、新潟、小松等16座機場",
       "url": "https://www.ana.co.jp/fs/dom/jp/"
     },
     {
@@ -325,6 +325,13 @@
     },
     {
       "date": "2026-12-24",
+      "category": "飛安",
+      "source": "Press Trust of India",
+      "title": "印度AAIB公布IndiGo A321neo擦尾事件最終報告，建議DGCA稽核防止擦尾措施成效，233人無傷（媒體引述報告）",
+      "url": "https://www.ptinews.com/story/business/dgca-may-check-effectiveness-of-indigo-s-measures-to-prevent-a321-neo-plane-tail-strikes-aaib-report/4392098"
+    },
+    {
+      "date": "2026-12-24",
       "category": "航空營運",
       "source": "AirlineRatings、澳洲ABC（引述Vietjet Australia及CASA）",
       "title": "Vietjet Australia首架737 MAX 8（VH-T8A）12/24抵達布里斯本，目標2027年開航澳洲國內線，尚待CASA核發營運許可",
@@ -590,6 +597,13 @@
       "url": "https://tokiair.com/news/7481/"
     },
     {
+      "date": "2026-12-24",
+      "category": "機隊",
+      "source": "OnlineKhabar",
+      "title": "尼泊爾航空代理總經理透露擬租賃7架A320（5架長期乾租、2架短期濕租），預計每年引進2架，尚未簽約",
+      "url": "https://english.onlinekhabar.com/nepal-airlines-lease-seven-airbus.html"
+    },
+    {
       "date": "2026-12-23",
       "category": "機隊採購",
       "source": "Forbes Middle East（引述執行長訪談）",
@@ -721,6 +735,13 @@
       "source": "AeroRoutes",
       "title": "孟加拉US-Bangla航空2027/1/11起達卡－清奈由每週5班增為每日1班，737-800執飛BS205／206（班表）",
       "url": "https://www.aeroroutes.com/eng/261224-bs1q27maa"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航線",
+      "source": "AeroRoutes",
+      "title": "喀里多尼亞航空2027/2/15至3/22努美阿－大溪地每週1班由A330-900改A320neo，改為週一往返（班表）",
+      "url": "https://www.aeroroutes.com/eng/261225-sb1q27ppt"
     },
     {
       "date": "2026-12-24",
