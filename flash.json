@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:10:32+08:00",
+  "updated_at": "2026-12-25T23:09:09+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -11,9 +11,9 @@
     {
       "date": "2026-12-25",
       "category": "航班異動",
-      "source": "The Indian Express（引述FlightAware）",
-      "title": "美國聖誕風暴更新：美東12/24晚間逾1,287班取消、7,199班延誤，航空公司提供合資格旅客改票，赴美旅客留意後續航班",
-      "url": "https://indianexpress.com/article/world/us-flight-cancellations-christmas-storm-latest-updates-11020387/"
+      "source": "The Tico Times",
+      "title": "美國聖誕風暴持續：據媒體引述FlightAware，美東12/24有1,301班取消、7,338班延誤；12/25截至04:30另有596班取消，各航司改票資格依公告",
+      "url": "https://ticotimes.net/2026/12/25/us-christmas-storm-costa-rica-flights"
     },
     {
       "date": "2026-12-25",
@@ -368,9 +368,16 @@
     {
       "date": "2026-12-25",
       "category": "航空",
-      "source": "The Nation",
-      "title": "泰航董事會據泰國媒體報導同意由Varangkana Luerojvong出任首位正式女性執行長，預計2027/1/1就任，交易所公告待確認",
-      "url": "https://www.nationthailand.com/business/corporate/40075068"
+      "source": "Reuters",
+      "title": "泰航確認任命首位正式女性執行長Varangkana Luerojvong，2027/1/1至31代理、2/1正式就任（媒體引述公司聲明）",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/thai-airways-appoints-first-female-ceo-2026-12-25/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "航空政策",
+      "source": "Airways",
+      "title": "美國聯邦上訴法院12/22撤銷華盛頓雷根機場2024年10個新增起降時刻豁免分配，交通部須重審，涉及5組每日來回航班；現有航班未被立即勒令停飛（12/23報導）",
+      "url": "https://www.airwaysmag.com/new-post/frontier-reagan-national-slot-exemptions"
     },
     {
       "date": "2026-12-24",
@@ -777,6 +784,13 @@
       "source": "AeroRoutes（12/25班表報導）",
       "title": "伊拉克FlyErbil本月開通敘利亞航線：12/2起艾比爾－大馬士革每週4班、12/15起阿勒坡每週1班，A320執飛",
       "url": "https://www.aeroroutes.com/eng/261225-bbdec26sy"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航線新增",
+      "source": "AeroRoutes",
+      "title": "伊拉克FlyErbil航空11/30開航艾比爾－伊斯坦堡，每週一、四各1班A320執飛（12/25班表報導）",
+      "url": "https://www.aeroroutes.com/eng/261225-bbnw26ist"
     }
   ]
 }
