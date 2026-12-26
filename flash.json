@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T18:13:45+08:00",
+  "updated_at": "2026-12-26T19:07:13+08:00",
   "items": [
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "HTB北海道電視台、STV（引述北海道機場公司）、北海道運輸局",
+      "title": "北海道大雪：新千歲12/26台北14:55至19:00限制抵達航班，已在空中或航司備有接駁交通者例外；15:00已取消81班、JR快速Airport停駛102班，19:00後安排尚待確認",
+      "url": "https://www.htb.co.jp/news/archives_41118.html"
+    },
     {
       "date": "2026-12-26",
       "category": "航班異動",
@@ -28,13 +35,6 @@
       "source": "PTI",
       "title": "印度斯利那加機場12/26因持續降雪取消全部40班航班，連續第二日停航；機場持續除雪，復飛時間未定（媒體引述機場）",
       "url": "https://infra.economictimes.indiatimes.com/news/aviation/snowfall-disrupts-srinagar-airport-operations-for-second-day-40-flights-cancelled/137055464"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "旅運",
-      "source": "HBC北海道放送",
-      "title": "北海道大雪：12/26台北14:30新千歲逾60班取消或確定取消，北海道中央巴士機場接駁全線停駛；JR快速Airport取消71班但仍有列車運行",
-      "url": "https://newsdig.tbs.co.jp/articles/hbc/3186501?display=1"
     },
     {
       "date": "2026-12-26",
@@ -112,6 +112,20 @@
       "source": "AeroRoutes（班表）",
       "title": "土耳其航空伊斯坦堡－葉里溫2027/3/28起由每週17班增至24班，5/1起增至28班（每日4班），737系列及A321neo執飛",
       "url": "https://www.aeroroutes.com/eng/261225-tkns27evn"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "飛航安全",
+      "source": "WCVB（引述聯合航空、丹佛機場及航管通話）",
+      "title": "聯合航空UA800波士頓－丹佛12/23副機師飛行中突發身體不適，空服員進駕駛艙協助，副機師其後返回駕駛艙，航班安全降落；12/24美東時間媒體披露",
+      "url": "https://www.wcvb.com/article/co-pilot-becomes-incapacitated-in-flight-from-boston-to-denver/74791319"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "飛航安全",
+      "source": "美國FAA、MPR News（引述達美航空）",
+      "title": "達美DL868明尼阿波利斯－西雅圖12/24於降雪期間滑行偏離鋪面，190名旅客與6名組員未傳受傷，FAA將調查（台北12/25媒體報導）",
+      "url": "https://www.mprnews.org/story/2026/12/24/delta-plane-goes-off-taxiway-amid-snowy-conditions-at-msp-airport"
     },
     {
       "date": "2026-12-25",
