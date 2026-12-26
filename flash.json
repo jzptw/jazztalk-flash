@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:01:00+08:00",
+  "updated_at": "2026-12-26T15:01:45+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -18,8 +18,8 @@
     {
       "date": "2026-12-26",
       "category": "機場交通",
-      "source": "京成電鐵、TBS NEWS DIG",
-      "title": "京成押上線12/26日本時間11:30完成橋梁線路補修，待安全確認後全線復駛；12:52官方仍列押上－八廣停駛、成田SKY ACCESS及京成本線延誤與停駛",
+      "source": "京成電鐵、共同通信",
+      "title": "京成押上線12/26台北約14:00全線復駛但減班，14:39官方稱都營淺草線及京急線當日停止直通，京成本線及成田SKY ACCESS仍延誤、部分停駛；Skyliner按時運行",
       "url": "https://www.keisei.co.jp/traininfo/index.php"
     },
     {
@@ -32,9 +32,9 @@
     {
       "date": "2026-12-26",
       "category": "航班異動",
-      "source": "台視新聞、中天新聞",
-      "title": "台灣虎航高雄－濟州IT670於12/25因天候未達落地標準折返，媒體稱12/26安排上午10時重新起飛，實際抵達時間尚待確認",
-      "url": "https://news.ttv.com.tw/news/11512260000200W"
+      "source": "TVBS（引述台灣虎航）、AirNav Radar",
+      "title": "台灣虎航高雄－濟州IT670於12/25因側風超限折返，影響180名旅客；航司稱12/26改安排10:30起飛，實際抵達仍待確認",
+      "url": "https://news.tvbs.com.tw/politics/4070842"
     },
     {
       "date": "2026-12-26",
@@ -42,6 +42,13 @@
       "source": "日本航空（12/26日本時間14:45運航資訊及13:00退改公告）",
       "title": "日本降雪：日航12/26日本時間14:45列21座機場受影響，13:00退改公告列16座當日免費退改；12/27但馬及隱岐全日、出雲上午亦適用免費退改",
       "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "飛航安全",
+      "source": "公視新聞（引述華信航空）",
+      "title": "華信松山－金門AE1273於12/24因客艙加壓異常返航，航司12/26稱軟體設定重置後正常；民航局尚未回應",
+      "url": "https://news.pts.org.tw/article/841757"
     },
     {
       "date": "2026-12-25",
@@ -91,13 +98,6 @@
       "source": "Hindustan Times",
       "title": "印度SpiceJet停飛至12/31，12/25媒體引述印度機場管理局官員稱已要求部分機場辦公室撤離，另有6架租賃737遭申請註銷，復飛仍待確認",
       "url": "https://www.hindustantimes.com/india-news/aai-orders-spicejet-to-vacate-offices-from-its-airports-amid-financial-crisis-101798166206592-amp.html"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "飯店優惠",
-      "source": "Doctor of Credit（帳戶實測）",
-      "title": "美版Uber及Uber Eats推出Uber、Hotels.com等禮卡85折，最低面額50美元、最多3筆優惠，12/25 23:00截止（時區及資格依App顯示）",
-      "url": "https://www.doctorofcredit.com/uber-now-sells-third-party-gift-cards-plus-15-off-uber-hotels-com-more/"
     },
     {
       "date": "2026-12-24",
@@ -164,6 +164,13 @@
     },
     {
       "date": "2026-12-24",
+      "category": "航空會籍",
+      "source": "日本航空、SBI證券（聯合公告）",
+      "title": "日航2027/1/1起合資格SBI NISA帳戶透過JAL仲介每月基金成交滿1萬日圓贈1 LSP，含兒童NISA；舊開戶一次贈1 LSP至3/31",
+      "url": "https://press.jal.co.jp/ja/release/202612/009884.html"
+    },
+    {
+      "date": "2026-12-24",
       "category": "航空聯營",
       "source": "Travel Weekly（12/24報導）、阿拉斯加航空官方",
       "title": "阿拉斯加航空美東時間12/23正式申請加入跨大西洋聯營，六家既有成員支持；仍待美國交通部核准，Atmos權益暫無變更",
@@ -203,6 +210,13 @@
       "source": "ANTARA（引述印尼交通部、機場及航空公司）",
       "title": "印尼Pelita Air IP213泗水飛雅加達12/24因客艙冒煙返航，全體旅客安全；初步指向行李架內含鋰電池裝置，原因仍調查中",
       "url": "https://en.antaranews.com/amp/news/451325/pelita-air-flight-returns-to-juanda-after-cabin-smoke"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "飛航安全",
+      "source": "紐西蘭1News、Global News（引述兩航司及機場）",
+      "title": "加航AC860於12/23在溫哥華後推時碰觸停泊的紐航NZ23，兩航班旅客下機且未通報受傷，紐航確認NZ23取消並安排改訂",
+      "url": "https://www.1news.co.nz/2026/12/25/air-nz-plane-struck-by-aircraft-at-vancouver-airport/"
     },
     {
       "date": "2026-12-24",
