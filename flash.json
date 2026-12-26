@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-27T01:11:26+08:00",
+  "updated_at": "2026-12-27T02:08:09+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "San Francisco Chronicle（引述FAA）、美聯社",
+      "title": "美國風暴更新：舊金山機場12/26上午因強風及人力不足實施地面延誤措施，部分航班延誤逾1小時；美東12/28恐再受風暴影響（台北12/27媒體報導）",
+      "url": "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航線增班",
+      "source": "sky-budget、AeroRoutes、航班追蹤資料",
+      "title": "日本捷星12/26起成田－桃園由每週14增至18班，每日最多3班，新增GK15／16每週一、二、四、六以A320執飛；8月已公布，26日正式實施",
+      "url": "https://sky-budget.com/2026/12/26/jetstar-japan-increase-nrt-tpe-dec2026/"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "Nine、7NEWS（引述捷星航空）",
+      "title": "澳洲捷星JQ419於12/25因天候與緊急救援活動延誤，未及取得雪梨宵禁豁免而轉降布里斯本；約180人受影響，航司安排12/26改搭航班",
+      "url": "https://www.nine.com.au/travel/australia/jetstar-flight-forced-to-turn-back-on-christmas-day-amid-sydney-curfew-20261226-p61oue.html"
+    },
     {
       "date": "2026-12-26",
       "category": "航班異動",
@@ -126,13 +147,6 @@
       "source": "ChosunBiz",
       "title": "韓國真航空、釜山航空及首爾航空預計2027年3月整併，韓媒12/26統計三家合計60架客機、今年前11月載客1,913萬人次，整併後擬以短程航線為主",
       "url": "https://biz.chosun.com/industry/company/2026/12/26/OF4LAXQN5ZG3ZH7GPLPNZ7EFTU/"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "航班異動",
-      "source": "TIME（引述FlightAware）、美國國家氣象局",
-      "title": "美國聖誕風暴更新：台北12/26凌晨報導美當地25日逾2,000班延誤、約400班取消；美西部分地區26日仍有冬季風暴警報，媒體航班統計口徑不一",
-      "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
     },
     {
       "date": "2026-12-26",
