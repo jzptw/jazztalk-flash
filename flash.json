@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:09:42+08:00",
+  "updated_at": "2026-12-26T13:11:13+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -31,9 +31,16 @@
     },
     {
       "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "台視新聞、中天新聞",
+      "title": "台灣虎航高雄－濟州IT670於12/25因天候未達落地標準折返，媒體稱12/26安排上午10時重新起飛，實際抵達時間尚待確認",
+      "url": "https://news.ttv.com.tw/news/11512260000200W"
+    },
+    {
+      "date": "2026-12-26",
       "category": "航空",
-      "source": "日本航空、全日空（官方公告）",
-      "title": "日本降雪12/26日航警示範圍增至21座機場，另列16座機場當日航班免手續費退改；ANA新千歲等指定航班亦可免手續費退改",
+      "source": "日本航空（12/26日本時間13:00官方更新）",
+      "title": "日本降雪：日航12/26列20座機場受影響、16座當日免費退改；12/27但馬及隱岐全日、出雲上午亦適用免費退改",
       "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
     },
     {
@@ -158,9 +165,9 @@
     {
       "date": "2026-12-25",
       "category": "機上網路",
-      "source": "全日空（官方新聞稿）",
-      "title": "全日空2028年起在國內及國際線787-8／9／10逐步導入Starlink，全艙等免費，已公布導入Viasat的長程國際線787-9除外",
-      "url": "https://www.ana.co.jp/group/en/pr/202612/20261225-1.pdf"
+      "source": "全日空（12/25兩份官方新聞稿）、Runway Girl Network",
+      "title": "全日空2028年起擴大免費機上網路：787-8／9／10逐步導入Starlink（長程國際線Viasat版787-9除外），新交付E190-E2採SES低軌及地球同步衛星，全艙等免費",
+      "url": "https://runwaygirlnetwork.com/2026/12/all-nippon-airways-goes-multi-source-for-next-gen-wi-fi-with-starlink-ses/"
     },
     {
       "date": "2026-12-24",
@@ -399,6 +406,13 @@
       "source": "AeroRoutes（班表）",
       "title": "聯合航空2027/4/29起規劃恢復舊金山－愛達荷瀑布市每日1班，SkyWest E175執飛UA5596／5695，2012年11月後首度復飛",
       "url": "https://www.aeroroutes.com/eng/261224-ua2q27ida"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "機上服務",
+      "source": "全日空（官方新聞稿）",
+      "title": "全日空2027年1月號起恢復國內線全航班全艙等座位放置紙本機內雜誌《翼之王國》，國際線已於2026年7月恢復，數位版繼續提供",
+      "url": "https://www.ana.co.jp/group/pr/202612/20261225-3.pdf"
     },
     {
       "date": "2026-12-24",
