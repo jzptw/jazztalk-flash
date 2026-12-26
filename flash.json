@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-26T22:03:45+08:00",
+  "updated_at": "2026-12-26T23:07:35+08:00",
   "items": [
+    {
+      "date": "2026-12-26",
+      "category": "票務異動",
+      "source": "國泰航空（官方公告）",
+      "title": "國泰12/26 14:52公布札幌大雪彈性改票：160票號、12/26或之前開票且原定12/26搭乘者適用，免改期及改道費、差價另計，須於2027/1/31前完成旅程；官網改票截止文字有疑義",
+      "url": "https://www.cathaypacific.com/cx/en_IN/latest-news/flight-disruptions/flexible-ticket-conditions-for-sapporo.html"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "會員資安",
+      "source": "Euronews、EFE（引述伊比利航空）",
+      "title": "伊比利航空遺失行李管理系統遭未授權存取，12/24起通知受影響旅客；姓名、聯絡資料、票號、航線及行李配送地址可能外洩，暫未發現密碼及支付卡資料受影響，確切人數未公布（台北12/26媒體報導）",
+      "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "哩程優惠",
+      "source": "CardUp官方條款、The MileLion 12/26報導",
+      "title": "新加坡CardUp與HeyMax優惠延至2027/6/30 18:00，限PayNow指定帳單，5.85%手續費每新幣1元贈4 Max Miles（每哩成本約1.46新加坡分），兩級優惠共用1萬哩上限且未重置",
+      "url": "https://www.cardup.co/personal/terms/heymax"
+    },
     {
       "date": "2026-12-26",
       "category": "航班異動",
