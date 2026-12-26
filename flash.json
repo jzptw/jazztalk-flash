@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:08:30+08:00",
+  "updated_at": "2026-12-26T10:03:36+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -25,9 +25,9 @@
     {
       "date": "2026-12-26",
       "category": "航班異動",
-      "source": "韓國News1（引述韓國機場公社）、Financial News",
-      "title": "濟州機場12/26截至韓國時間07:00已取消57班（另一媒體統計58班），昨日最終131班取消、104班延誤；台北出發首班LJ942已抵達，仍有強風",
-      "url": "https://www.news1.kr/local/jeju/6398927"
+      "source": "韓聯社、韓國News1",
+      "title": "濟州12/26截至韓國時間09:30取消60班，多為前日異動預先取消；跑道正常、多數航班已可起降，主要山區道路及多數往本島船班仍受阻",
+      "url": "https://www.yna.co.kr/view/AKR20261226023400056"
     },
     {
       "date": "2026-12-26",
@@ -133,6 +133,13 @@
       "source": "View from the Wing（實測及引述航司回覆）、Travel on Points",
       "title": "Atmos限制至少11組美航直飛航線兌換，部分受限航段仍可作為聯程兌換；航司確認特定市場調整，12/25媒體補充聯程實測",
       "url": "https://viewfromthewing.com/alaska-airlines-refuses-to-let-you-use-points-on-11-american-airlines-routes-even-when-award-seats-are-available/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航空聯營",
+      "source": "Travel Weekly（12/24報導）、阿拉斯加航空官方",
+      "title": "阿拉斯加航空美東時間12/23正式申請加入跨大西洋聯營，六家既有成員支持；仍待美國交通部核准，Atmos權益暫無變更",
+      "url": "https://www.travelweekly.com/Travel-News/Airline-News/alaska-airlines-applies-to-join-oneworld-joint-venture"
     },
     {
       "date": "2026-12-24",
