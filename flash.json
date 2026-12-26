@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:11:13+08:00",
+  "updated_at": "2026-12-26T14:01:00+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -39,9 +39,16 @@
     {
       "date": "2026-12-26",
       "category": "航空",
-      "source": "日本航空（12/26日本時間13:00官方更新）",
-      "title": "日本降雪：日航12/26列20座機場受影響、16座當日免費退改；12/27但馬及隱岐全日、出雲上午亦適用免費退改",
+      "source": "日本航空（12/26日本時間14:45運航資訊及13:00退改公告）",
+      "title": "日本降雪：日航12/26日本時間14:45列21座機場受影響，13:00退改公告列16座當日免費退改；12/27但馬及隱岐全日、出雲上午亦適用免費退改",
       "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "旅運",
+      "source": "公視新聞（引述桃園機場及可樂旅遊）、中天新聞",
+      "title": "桃園機場2026年前10月行李綁帶、保護套等異物造成系統異常逾900件，呼籲避免使用行李束帶但未全面禁用；可樂旅遊2027/1/1起出發團體全面停送",
+      "url": "https://news.pts.org.tw/article/841695"
     },
     {
       "date": "2026-12-25",
@@ -56,6 +63,13 @@
       "source": "news.com.au、澳航官方旅運公告",
       "title": "澳航QantasLink A220勞資行動至12/27，12/26媒體稱取消情況較前幾日緩和，部分航班仍取消或換機；指定班號提供改期彈性",
       "url": "https://www.news.com.au/travel/travel-updates/qantaslink-cancellations-appear-to-ease-for-boxing-day-as-pilot-strike-nears-end/news-story/cc57d0aa3ea53e7e45a22f840694049e"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "美國聯邦航空總署（FAA）",
+      "title": "FAA延長邁阿密等南佛州機場部分航班強制改道至台北12/27 10:00，並非機場關閉；官方未指明特殊作業內容",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=19"
     },
     {
       "date": "2026-12-24",
