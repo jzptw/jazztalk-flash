@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:03:12+08:00",
+  "updated_at": "2026-12-26T09:08:30+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -18,23 +18,23 @@
     {
       "date": "2026-12-26",
       "category": "機場交通",
-      "source": "京成電鐵",
-      "title": "京成押上線12/26第三報：兩節出軌車廂已撤除、架線復原中，全線仍停駛，26日內復駛目標及確切時間待確認",
-      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/2IWrAqsY.pdf"
+      "source": "京成電鐵、TBS NEWS DIG",
+      "title": "京成押上線12/26日本時間07:00八廣－青砥部分復駛，押上－八廣仍停駛；09:56官方確認京成本線及成田SKY ACCESS仍有延誤與停駛",
+      "url": "https://www.keisei.co.jp/traininfo/index.php"
     },
     {
       "date": "2026-12-26",
       "category": "航班異動",
-      "source": "SBS（12/26更新）、朝鮮日報（引述機場統計）",
-      "title": "濟州機場強風：12/25取消126班（國際線13班）、約90班延誤，12/26清晨往金浦等國內航班仍有預先取消",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910177"
+      "source": "韓國News1（引述韓國機場公社）、Financial News",
+      "title": "濟州機場12/26截至韓國時間07:00已取消57班（另一媒體統計58班），昨日最終131班取消、104班延誤；台北出發首班LJ942已抵達，仍有強風",
+      "url": "https://www.news1.kr/local/jeju/6398927"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "航空",
-      "source": "全日空",
-      "title": "日本降雪更新：ANA確認部分國內線已取消，12/25至27北日本至西日本受影響；日航12/26警示新千歲、函館、青森、新潟、小松等16座機場",
-      "url": "https://www.ana.co.jp/fs/dom/jp/"
+      "source": "日本航空、全日空（官方公告）",
+      "title": "日本降雪12/26日航警示範圍增至21座機場，另列16座機場當日航班免手續費退改；ANA新千歲等指定航班亦可免手續費退改",
+      "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
     },
     {
       "date": "2026-12-25",
