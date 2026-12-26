@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:08:09+08:00",
+  "updated_at": "2026-12-27T03:05:23+08:00",
   "items": [
     {
       "date": "2026-12-27",
@@ -7,6 +7,13 @@
       "source": "San Francisco Chronicle（引述FAA）、美聯社",
       "title": "美國風暴更新：舊金山機場12/26上午因強風及人力不足實施地面延誤措施，部分航班延誤逾1小時；美東12/28恐再受風暴影響（台北12/27媒體報導）",
       "url": "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "Paddle Your Own Kanoo、One Mile at a Time（旅客說法）、航班追蹤",
+      "title": "聯合航空UA869舊金山－香港12/25航班延誤約7至8小時，旅客稱因強逆風增油後超過滑行重量限制及組員執勤時間而需換組員；航空公司尚未證實原因，實際抵達狀態待確認",
+      "url": "https://www.paddleyourownkanoo.com/2026/12/26/united-airlines-flight-from-sfo-to-hong-kong-delayed-by-8-hours-after-they-put-too-much-fuel-in-the-tanks/"
     },
     {
       "date": "2026-12-26",
