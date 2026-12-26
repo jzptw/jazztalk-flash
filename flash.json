@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-26T21:08:14+08:00",
+  "updated_at": "2026-12-26T22:03:45+08:00",
   "items": [
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "中央社（引述台灣四家航空公司）、HTB、STV",
+      "title": "北海道大雪更新：星宇12/26函館－台北JX861延至12/27，去程JX860延誤約3小時；華航、長榮札幌航班亦受影響，新千歲先前管制至台北19:00，後續措施待確認",
+      "url": "https://www.cna.com.tw/news/ahel/202612260165.aspx"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "機隊交付",
+      "source": "Air Data News（媒體自行統計）、Airbus年度財測",
+      "title": "空巴2026年交付目標約870架，媒體12/26估截至聖誕節已交付797架、12月88架，尚差73架；並非官方12月交付統計",
+      "url": "https://www.airdatanews.com/airbus-nears-year-end-with-more-than-70-aircraft-deliveries-still-needed-to-hit-2026-target/"
+    },
     {
       "date": "2026-12-26",
       "category": "旅遊規定",
@@ -21,13 +35,6 @@
       "source": "讀賣新聞（航司統計）、日本航空12/26 18:00官方更新",
       "title": "日本大雪：12/26台北14:00日航與全日空共取消117班、逾8,700人受影響；日航18:00更新12/27利尻、函館、奧尻、秋田、但馬、隱岐全日及出雲上午有降雪異動風險",
       "url": "https://news.livedoor.com/article/detail/33160072/"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "航班異動",
-      "source": "HTB北海道電視台、STV（引述北海道機場公司）、北海道運輸局",
-      "title": "北海道大雪：新千歲12/26台北14:55至19:00限制抵達航班，已在空中或航司備有接駁交通者例外；15:00已取消81班、JR快速Airport停駛102班，19:00後安排尚待確認",
-      "url": "https://www.htb.co.jp/news/archives_41118.html"
     },
     {
       "date": "2026-12-26",
