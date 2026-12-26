@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:06:17+08:00",
+  "updated_at": "2026-12-26T17:10:24+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -35,6 +35,13 @@
       "source": "韓聯社、韓國News1",
       "title": "濟州12/26截至韓國時間09:30取消60班，多為前日異動預先取消；跑道正常、多數航班已可起降，主要山區道路及多數往本島船班仍受阻",
       "url": "https://www.yna.co.kr/view/AKR20261226023400056"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航班異動",
+      "source": "濟州航空（官方公告）",
+      "title": "濟州航空發布12/25至28韓國多座機場天候警示：仁川、金浦27至28日仍有降雪風險，濟州、清州、光州至27日，航班可能延誤或取消",
+      "url": "https://www.jejuair.net/ko/customerServiceCenter/noticeDetail.do?billboardNo=0000000030&pageNum=1"
     },
     {
       "date": "2026-12-26",
@@ -315,6 +322,13 @@
       "source": "Press Trust of India",
       "title": "印度AAIB公布IndiGo A321neo擦尾事件最終報告，建議DGCA稽核防止擦尾措施成效，233人無傷（媒體引述報告）",
       "url": "https://www.ptinews.com/story/business/dgca-may-check-effectiveness-of-indigo-s-measures-to-prevent-a321-neo-plane-tail-strikes-aaib-report/4392098"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "航空營運",
+      "source": "日本國土交通省東京航空局",
+      "title": "日本HondaBJ於12/24獲航空運送及航空機使用事業許可，擬2027年3月以1架HondaJet在羽田、大分兩基地開辦國內人員輸送及飛行訓練",
+      "url": "https://www.cab.mlit.go.jp/tcab/news/2026/12/post_724.html"
     },
     {
       "date": "2026-12-24",
