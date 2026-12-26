@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T06:08:00+08:00",
+  "updated_at": "2026-12-27T07:09:10+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "1News（引述機場、紐西蘭航空及民航局）、AIRLIVE",
+      "title": "奧克蘭機場12/27因紐航NZ519機上維安事件一度暫停抵達航班約2小時，部分航班轉降，機場確認已恢復營運但仍可能延誤",
+      "url": "https://www.1news.co.nz/2026/12/27/security-incident-auckland-airport-delays-as-passenger-taken-off-flight/"
+    },
     {
       "date": "2026-12-27",
       "category": "機場交通",
@@ -21,6 +28,13 @@
       "source": "San Francisco Chronicle（引述FAA）、美聯社",
       "title": "美國風暴更新：舊金山機場12/26上午因強風及人力不足實施地面延誤措施，部分航班延誤逾1小時；美東12/28恐再受風暴影響（台北12/27媒體報導）",
       "url": "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "資安",
+      "source": "Air Journal、NL Times（引述荷蘭皇家航空）",
+      "title": "荷蘭皇家航空制服供應商系統遭入侵，12/24起要求約3萬名員工重設密碼，12/26媒體追蹤指荷蘭Transavia員工亦受影響；實際外洩人數未知，KLM稱內部系統未受影響",
+      "url": "https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html"
     },
     {
       "date": "2026-12-26",
