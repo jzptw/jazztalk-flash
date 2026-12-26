@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:05:23+08:00",
+  "updated_at": "2026-12-27T04:06:30+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "機場交通",
+      "source": "京成電鐵官方運行資訊",
+      "title": "京成電鐵12/27日本時間04:58（台北03:58）公告全線正常運行，12/23脫線後押上線已於12/26全線復駛",
+      "url": "https://www.keisei.co.jp/traininfo/index.php"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "Reuters、The National",
+      "title": "貝魯特機場12/26因示威道路受阻至少6小時，中東航空取消當晚飛多哈航班，其他晚間航班仍列於班表；道路恢復時間待確認（台北12/27媒體報導）",
+      "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+    },
     {
       "date": "2026-12-27",
       "category": "航班異動",
@@ -136,13 +150,6 @@
     },
     {
       "date": "2026-12-26",
-      "category": "機場交通",
-      "source": "京成電鐵、共同通信",
-      "title": "京成押上線12/26台北約14:00全線復駛但減班，14:39官方稱都營淺草線及京急線當日停止直通，京成本線及成田SKY ACCESS仍延誤、部分停駛；Skyliner按時運行",
-      "url": "https://www.keisei.co.jp/traininfo/index.php"
-    },
-    {
-      "date": "2026-12-26",
       "category": "航班異動",
       "source": "news.com.au、澳航官方旅運公告",
       "title": "澳航QantasLink A220勞資行動至12/27，12/26媒體稱取消情況較前幾日緩和，部分航班仍取消或換機；指定班號提供改期彈性",
@@ -182,6 +189,13 @@
       "source": "AeroRoutes（班表）",
       "title": "土耳其航空伊斯坦堡－葉里溫2027/3/28起由每週17班增至24班，5/1起增至28班（每日4班），737系列及A321neo執飛",
       "url": "https://www.aeroroutes.com/eng/261225-tkns27evn"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "飯店會籍",
+      "source": "La Revue des Hôtels、雅高官網、FlyerTalk（會員通知轉述）",
+      "title": "馬德里Hyatt Regency Hesperia轉入雅高，雅高官網已上架，12/25媒體實測2027/1/11起可訂；會員轉述凱悅通知稱1/12退出，既有訂單與會籍待遇仍須個別確認",
+      "url": "https://larevuedeshotels.com/en/hyatt-regency-hesperia-madrid-moves-to-accor"
     },
     {
       "date": "2026-12-25",
