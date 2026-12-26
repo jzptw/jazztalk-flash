@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:01:45+08:00",
+  "updated_at": "2026-12-26T16:06:17+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -7,6 +7,13 @@
       "source": "長榮航空（官網）、中央社12/25報導",
       "title": "長榮2027/1/1起禁攜超過100Wh行動電源，仍限每人2個；100Wh以下備用電池另計最多18個，超額需核准",
       "url": "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "旅運",
+      "source": "HBC北海道放送",
+      "title": "北海道大雪：12/26台北14:30新千歲逾60班取消或確定取消，北海道中央巴士機場接駁全線停駛；JR快速Airport取消71班但仍有列車運行",
+      "url": "https://newsdig.tbs.co.jp/articles/hbc/3186501?display=1"
     },
     {
       "date": "2026-12-26",
@@ -217,6 +224,13 @@
       "source": "紐西蘭1News、Global News（引述兩航司及機場）",
       "title": "加航AC860於12/23在溫哥華後推時碰觸停泊的紐航NZ23，兩航班旅客下機且未通報受傷，紐航確認NZ23取消並安排改訂",
       "url": "https://www.1news.co.nz/2026/12/25/air-nz-plane-struck-by-aircraft-at-vancouver-airport/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航空",
+      "source": "Mothership",
+      "title": "新航SQ406 A380於12/24因起落架艙門異常返航，456名旅客及27名組員安全下機；替代客機艙門凹痕經檢查後放行（媒體引述航司）",
+      "url": "https://mothership.sg/2026/12/sia-flight-delhi-technical-issues/"
     },
     {
       "date": "2026-12-24",
