@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:02:35+08:00",
+  "updated_at": "2026-12-26T08:03:12+08:00",
   "items": [
     {
       "date": "2026-12-25",
@@ -23,11 +23,11 @@
       "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/2IWrAqsY.pdf"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "航班異動",
-      "source": "韓聯社（引述濟州機場及地方政府）",
-      "title": "濟州機場12/25強風及風切：截至韓國時間21:00取消126班（國際線13班）、約90班延誤；大韓航空當日16:45後航班全數取消，12/26航班須另查",
-      "url": "https://en.yna.co.kr/view/AEN20261225003900315"
+      "source": "SBS（12/26更新）、朝鮮日報（引述機場統計）",
+      "title": "濟州機場強風：12/25取消126班（國際線13班）、約90班延誤，12/26清晨往金浦等國內航班仍有預先取消",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910177"
     },
     {
       "date": "2026-12-25",
@@ -44,11 +44,11 @@
       "url": "https://www.etihad.com/en/manage/flight-status"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "航班異動",
-      "source": "The Australian",
-      "title": "澳航QantasLink A220勞資行動至12/27；12/25媒體報導墨爾本10班、布里斯本14班出發航班取消，澳航加開18班，指定班號可免費改期或全額退款",
-      "url": "https://www.theaustralian.com.au/nation/more-qantas-flights-scrapped-across-melbourne-and-brisbane-as-pilot-industrial-action-continues/news-story/188d7c77e8fd8926e60cbbf77342ce62"
+      "source": "news.com.au、澳航官方旅運公告",
+      "title": "澳航QantasLink A220勞資行動至12/27，12/26媒體稱取消情況較前幾日緩和，部分航班仍取消或換機；指定班號提供改期彈性",
+      "url": "https://www.news.com.au/travel/travel-updates/qantaslink-cancellations-appear-to-ease-for-boxing-day-as-pilot-strike-nears-end/news-story/cc57d0aa3ea53e7e45a22f840694049e"
     },
     {
       "date": "2026-12-24",
@@ -117,7 +117,7 @@
       "date": "2026-12-25",
       "category": "飯店會籍",
       "source": "ANA官方條款、IHG、12/25媒體追蹤",
-      "title": "ANA與IHG合作2027/1/19起分階段上線；一般會員贈5個等級房晚，居住日本境外者達申請上限後可能停止發放，名額未公布",
+      "title": "ANA與IHG合作2027/1/19起分階段上線，一般會員贈5個等級房晚，海外無會籍會員達申請上限後可能停止發放；舊日本IHG優惠最晚2027/2/28預訂、10/31入住",
       "url": "https://www.ana.co.jp/ja/jp/promotion/amc/ihg/"
     },
     {
@@ -145,8 +145,8 @@
       "date": "2026-12-25",
       "category": "機上網路",
       "source": "全日空（官方新聞稿）",
-      "title": "全日空2028年起在國內及國際線787-8／9／10逐步導入Starlink，全艙等免費，已規劃Viasat的長程787-9等機材除外",
-      "url": "https://www.ana.co.jp/group/pr/202612/20261225-1.pdf"
+      "title": "全日空2028年起在國內及國際線787-8／9／10逐步導入Starlink，全艙等免費，已公布導入Viasat的長程國際線787-9除外",
+      "url": "https://www.ana.co.jp/group/en/pr/202612/20261225-1.pdf"
     },
     {
       "date": "2026-12-24",
