@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:18:19+08:00",
+  "updated_at": "2026-12-27T23:01:27+08:00",
   "items": [
     {
       "date": "2026-12-27",
@@ -77,6 +77,27 @@
       "source": "San Francisco Chronicle（引述FAA）、美聯社",
       "title": "美國風暴更新：舊金山機場12/26上午因強風及人力不足實施地面延誤措施，部分航班延誤逾1小時；美東12/28恐再受風暴影響（台北12/27媒體報導）",
       "url": "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "FlightStats、Flightradar24、Pushback（航班紀錄）",
+      "title": "達美12/24西雅圖飛桃園DL69及12/26桃園飛西雅圖DL68取消；12/22的DL68亦取消，維修原因尚未獲航司證實",
+      "url": "https://www.flightradar24.com/data/flights/dl68"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "飛航安全",
+      "source": "AIRLIVE（航管通話報導）",
+      "title": "法航AF91於12/24邁阿密飛巴黎前因多次未回應塔台遭撤銷起飛許可並重新排序，最終安全抵達；12/26媒體報導，原因尚未獲航司證實",
+      "url": "https://airlive.net/news/2026/12/26/miami-tower-canceled-air-france-boeing-777s-takeoff-clearance-after-crew-missed-ten-calls/"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "機場營運",
+      "source": "杜塞道夫機場（官方公告）",
+      "title": "杜塞道夫機場12/26行李安檢系統故障於當地11:30確認排除，未及隨原班出發的行李將完成安檢後補運",
+      "url": "https://www.dus.com/de-de/news-de/wichtiger-hinweis"
     },
     {
       "date": "2026-12-26",
