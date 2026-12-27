@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T12:08:31+08:00",
+  "updated_at": "2026-12-27T13:01:24+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "Kashmir Life（引述機場最新營運通報）、PTI",
+      "title": "印度斯利那加機場12/27持續降雪，作業區積雪近30公分，除雪仍在進行、正常營運恢復時間待確認；12/26已取消40班，今日取消班數尚未公布",
+      "url": "https://kashmirlife.net/nearly-one-foot-of-snow-covers-srinagar-airport-flight-operations-affected-467308/"
+    },
     {
       "date": "2026-12-27",
       "category": "票務異動",
@@ -168,13 +175,6 @@
       "source": "Malay Mail",
       "title": "馬來西亞12/26移民通關系統故障約2小時，波及幾乎全國114座關卡（含28座機場關卡及吉隆坡T1、T2）；約11:40恢復，部分陸路關卡其後仍須疏導人潮",
       "url": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-back-up-after-nationwide-glitch-causes-massive-queues-at-checkpoints/248561"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "航空",
-      "source": "PTI",
-      "title": "印度斯利那加機場12/26因持續降雪取消全部40班航班，連續第二日停航；機場持續除雪，復飛時間未定（媒體引述機場）",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/snowfall-disrupts-srinagar-airport-operations-for-second-day-40-flights-cancelled/137055464"
     },
     {
       "date": "2026-12-26",
