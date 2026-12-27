@@ -1,12 +1,19 @@
 {
-  "updated_at": "2026-12-27T13:01:24+08:00",
+  "updated_at": "2026-12-27T14:07:37+08:00",
   "items": [
     {
       "date": "2026-12-27",
       "category": "航班異動",
-      "source": "Kashmir Life（引述機場最新營運通報）、PTI",
-      "title": "印度斯利那加機場12/27持續降雪，作業區積雪近30公分，除雪仍在進行、正常營運恢復時間待確認；12/26已取消40班，今日取消班數尚未公布",
-      "url": "https://kashmirlife.net/nearly-one-foot-of-snow-covers-srinagar-airport-flight-operations-affected-467308/"
+      "source": "The Tribune（引述斯利那加機場營運通報）",
+      "title": "印度斯利那加機場12/27更新：當地11:00前航班全取消、共16班（德里14班、孟買2班），17:00後航班暫緩待評估；12/26已取消40班，積雪近30公分",
+      "url": "https://www.tribuneindia.com/news/j-k/fresh-snowfall-hampers-runway-clearance-at-srinagar-airport-16-flights-cancelled/"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "HTB、STV（引述JR北海道）、北海道運輸局、中央社",
+      "title": "北海道大雪12/27更新：新千歲機場昨日取消156班，今日札幌及機場快速列車已復駛，仍有運休與延誤；JR截至日本10:30公布今日217班列車運休（含16班快速Airport），國籍航空個別航班仍須確認",
+      "url": "https://www.htb.co.jp/news/archives_41120.html"
     },
     {
       "date": "2026-12-27",
@@ -42,6 +49,13 @@
       "source": "San Francisco Chronicle（引述FAA）、美聯社",
       "title": "美國風暴更新：舊金山機場12/26上午因強風及人力不足實施地面延誤措施，部分航班延誤逾1小時；美東12/28恐再受風暴影響（台北12/27媒體報導）",
       "url": "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "航班異動",
+      "source": "Air Journal、葡萄牙勞動主管機關、Ryanair官方公告",
+      "title": "葡萄牙跨年罷工：Ryanair地勤12/27至28罷工，航司確認取消少量航班；easyJet空服員12/30至2027/1/3罷工，政府要求最低服務118班，媒體取消班數有出入",
+      "url": "https://www.air-journal.fr/en/2026-12-26-strikes-in-portugal-175-easyjet-flights-already-cancelled-for-new-years-eve-ryanair-affected-from-27-december-5285244.html"
     },
     {
       "date": "2026-12-26",
@@ -133,13 +147,6 @@
       "source": "Euronews、EFE（引述伊比利航空）",
       "title": "伊比利航空遺失行李管理系統遭未授權存取，12/24起通知受影響旅客；姓名、聯絡資料、票號、航線及行李配送地址可能外洩，暫未發現密碼及支付卡資料受影響，確切人數未公布（台北12/26媒體報導）",
       "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "航班異動",
-      "source": "中央社（引述台灣四家航空公司）、HTB、STV",
-      "title": "北海道大雪更新：星宇12/26函館－台北JX861延至12/27，去程JX860延誤約3小時；華航、長榮札幌航班亦受影響，新千歲先前管制至台北19:00，後續措施待確認",
-      "url": "https://www.cna.com.tw/news/ahel/202612260165.aspx"
     },
     {
       "date": "2026-12-26",
