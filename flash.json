@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-27T19:06:56+08:00",
+  "updated_at": "2026-12-27T21:07:08+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航空",
+      "source": "Gulf News（引述杜拜航空）、The National",
+      "title": "貝魯特機場12/27恢復營運，至少53班取消；阿聯酋航空12/27至28取消8班、阿提哈德12/27取消2班，杜拜航空另確認取消FZ8239／8240",
+      "url": "https://gulfnews.com/business/aviation/flydubai-cancels-evening-flights-to-and-from-beirut-amid-regional-tensions-1.500797333"
+    },
     {
       "date": "2026-12-27",
       "category": "航班異動",
       "source": "日本航空",
       "title": "日航12/27台北18:00大雪更新：今日函館及小松仍有航班取消或延誤；12/28利尻、根室中標津、釧路、函館、奧尻、三澤、秋田、但馬、隱岐及出雲共10座機場可能受影響；新千歲今日暫停國內線候補及當日升等",
       "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航空",
-      "source": "The National",
-      "title": "貝魯特機場12/27恢復航班，媒體統計至少53班取消；阿聯酋航空取消12/27至28杜拜往返貝魯特共8班，阿提哈德取消12/27 EY581／582",
-      "url": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-resumes-operations-after-protests-force-at-least-53-flight-cancellations/"
     },
     {
       "date": "2026-12-27",
