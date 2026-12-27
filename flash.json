@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-27T09:09:02+08:00",
+  "updated_at": "2026-12-27T10:04:34+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "紐西蘭警方（官方公告）、1News",
+      "title": "奧克蘭機場12/27紐航NZ519維安事件：警方拘捕1人，擬依民航相關罪名起訴；檢查未發現可疑物品，初步判定公眾無風險，數百名旅客受航班取消、轉降及延誤影響",
+      "url": "https://www.police.govt.nz/news/release/arrest-made-airport-safety-threat"
+    },
     {
       "date": "2026-12-27",
       "category": "航班異動",
       "source": "黎巴嫩民航及機場管理當局（AFP、WAM轉述）、貝魯特機場官方班表",
       "title": "貝魯特機場12/27當地06:00至12:00（台北12:00至18:00）暫停所有定期起降航班，因聯外道路封鎖影響人員到勤；中東航空宣布取消36班往返航班，復航情況待確認",
       "url": "https://www.arabnews.pk/middle-east/beirut-airport-suspends-sunday-morning-flights-as-hezbollah-supporters-blockade-roads-3011158"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航班異動",
-      "source": "1News（引述機場、紐西蘭航空及民航局）、AIRLIVE",
-      "title": "奧克蘭機場12/27因紐航NZ519機上維安事件一度暫停抵達航班約2小時，部分航班轉降，機場確認已恢復營運但仍可能延誤",
-      "url": "https://www.1news.co.nz/2026/12/27/security-incident-auckland-airport-delays-as-passenger-taken-off-flight/"
     },
     {
       "date": "2026-12-27",
@@ -175,13 +175,6 @@
       "source": "公視新聞（引述華信航空）",
       "title": "華信松山－金門AE1273於12/24因客艙加壓異常返航，航司12/26稱軟體設定重置後正常；民航局尚未回應",
       "url": "https://news.pts.org.tw/article/841757"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "航班異動",
-      "source": "美國聯邦航空總署（FAA）",
-      "title": "FAA延長邁阿密等南佛州機場部分航班強制改道至台北12/27 10:00，並非機場關閉；官方未指明特殊作業內容",
-      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=19"
     },
     {
       "date": "2026-12-26",
