@@ -1,11 +1,25 @@
 {
-  "updated_at": "2026-12-27T17:06:01+08:00",
+  "updated_at": "2026-12-27T18:08:53+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航空",
+      "source": "The National",
+      "title": "貝魯特機場12/27恢復航班，媒體統計至少53班取消；阿聯酋航空取消12/27至28杜拜往返貝魯特共8班，阿提哈德取消12/27 EY581／582",
+      "url": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-resumes-operations-after-protests-force-at-least-53-flight-cancellations/"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "飛安",
+      "source": "Reuters",
+      "title": "尼泊爾Simrik Air直升機12/27於多拉卡縣執行水力發電工程運輸任務時墜毀，機上4人全數罹難，事故原因待調查",
+      "url": "https://www.reuters.com/world/asia-pacific/four-killed-nepal-helicopter-crash-2026-12-27/"
+    },
     {
       "date": "2026-12-27",
       "category": "航班異動",
       "source": "日本航空官方公告、Aviation Wire",
-      "title": "日本大雪12/27台北15:00更新：日航利尻、函館、秋田、新潟、小松、但馬及出雲7座機場仍有部分航班取消或延誤；12/26日航與全日空合計取消204班",
+      "title": "日本大雪12/27台北15:00日航公告：函館、秋田、小松及但馬4座機場仍有部分航班取消或延誤；新千歲出發國內線今日暫停候補及當日升等",
       "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
     },
     {
@@ -21,13 +35,6 @@
       "source": "Kashmir Observer、KIMS Kashmir（引述斯利那加機場通報）",
       "title": "印度斯利那加機場12/27更新：航空公司確認今日所有起降航班取消，連續第三天停飛；12/26已取消40班，復航時間待確認",
       "url": "https://kashmirobserver.net/2026/12/27/all-flights-to-from-srinagar-airport-cancelled-today-amid-heavy-snowfall-sgr-airport/"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航班異動",
-      "source": "Al Jazeera、AFP（引述真主黨聲明及機場當局）",
-      "title": "貝魯特機場12/27更新：真主黨宣布暫停封路抗議；原定停航至台北18:00，中東航空已宣布取消36班，實際復航仍待確認",
-      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
     },
     {
       "date": "2026-12-27",
