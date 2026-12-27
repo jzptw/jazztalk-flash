@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T18:08:53+08:00",
+  "updated_at": "2026-12-27T19:06:56+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "日本航空",
+      "title": "日航12/27台北18:00大雪更新：今日函館及小松仍有航班取消或延誤；12/28利尻、根室中標津、釧路、函館、奧尻、三澤、秋田、但馬、隱岐及出雲共10座機場可能受影響；新千歲今日暫停國內線候補及當日升等",
+      "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+    },
     {
       "date": "2026-12-27",
       "category": "航空",
@@ -14,13 +21,6 @@
       "source": "Reuters",
       "title": "尼泊爾Simrik Air直升機12/27於多拉卡縣執行水力發電工程運輸任務時墜毀，機上4人全數罹難，事故原因待調查",
       "url": "https://www.reuters.com/world/asia-pacific/four-killed-nepal-helicopter-crash-2026-12-27/"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航班異動",
-      "source": "日本航空官方公告、Aviation Wire",
-      "title": "日本大雪12/27台北15:00日航公告：函館、秋田、小松及但馬4座機場仍有部分航班取消或延誤；新千歲出發國內線今日暫停候補及當日升等",
-      "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
     },
     {
       "date": "2026-12-27",
