@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:09:10+08:00",
+  "updated_at": "2026-12-27T08:04:25+08:00",
   "items": [
     {
       "date": "2026-12-27",
@@ -28,6 +28,13 @@
       "source": "San Francisco Chronicle（引述FAA）、美聯社",
       "title": "美國風暴更新：舊金山機場12/26上午因強風及人力不足實施地面延誤措施，部分航班延誤逾1小時；美東12/28恐再受風暴影響（台北12/27媒體報導）",
       "url": "https://www.sfchronicle.com/weather/article/storm-travel-sfo-sierra-22598103.php"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "旅遊資安",
+      "source": "公開資訊觀測站重大訊息（非凡新聞轉載）、中央社",
+      "title": "雄獅旅遊12/26公告部分系統於12/24遭異常存取，已通報主管機關並更新防護，目前產品及服務正常；尚未公布旅客資料是否外洩",
+      "url": "https://news.ustv.com.tw/companynews/278459"
     },
     {
       "date": "2026-12-26",
