@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T08:04:25+08:00",
+  "updated_at": "2026-12-27T09:09:02+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "黎巴嫩民航及機場管理當局（AFP、WAM轉述）、貝魯特機場官方班表",
+      "title": "貝魯特機場12/27當地06:00至12:00（台北12:00至18:00）暫停所有定期起降航班，因聯外道路封鎖影響人員到勤；中東航空宣布取消36班往返航班，復航情況待確認",
+      "url": "https://www.arabnews.pk/middle-east/beirut-airport-suspends-sunday-morning-flights-as-hezbollah-supporters-blockade-roads-3011158"
+    },
     {
       "date": "2026-12-27",
       "category": "航班異動",
@@ -14,13 +21,6 @@
       "source": "京成電鐵官方運行資訊",
       "title": "京成電鐵12/27日本時間04:58（台北03:58）公告全線正常運行，12/23脫線後押上線已於12/26全線復駛",
       "url": "https://www.keisei.co.jp/traininfo/index.php"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航班異動",
-      "source": "Reuters、The National",
-      "title": "貝魯特機場12/26因示威道路受阻至少6小時，中東航空取消當晚飛多哈航班，其他晚間航班仍列於班表；道路恢復時間待確認（台北12/27媒體報導）",
-      "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
     },
     {
       "date": "2026-12-27",
@@ -112,13 +112,6 @@
       "source": "Euronews、EFE（引述伊比利航空）",
       "title": "伊比利航空遺失行李管理系統遭未授權存取，12/24起通知受影響旅客；姓名、聯絡資料、票號、航線及行李配送地址可能外洩，暫未發現密碼及支付卡資料受影響，確切人數未公布（台北12/26媒體報導）",
       "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "哩程優惠",
-      "source": "CardUp官方條款、The MileLion 12/26報導",
-      "title": "新加坡CardUp與HeyMax優惠延至2027/6/30 18:00，限PayNow指定帳單，5.85%手續費每新幣1元贈4 Max Miles（每哩成本約1.46新加坡分），兩級優惠共用1萬哩上限且未重置",
-      "url": "https://www.cardup.co/personal/terms/heymax"
     },
     {
       "date": "2026-12-26",
@@ -231,6 +224,13 @@
       "source": "AeroRoutes（班表）",
       "title": "土耳其航空伊斯坦堡－葉里溫2027/3/28起由每週17班增至24班，5/1起增至28班（每日4班），737系列及A321neo執飛",
       "url": "https://www.aeroroutes.com/eng/261225-tkns27evn"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "航空營運",
+      "source": "衣索比亞航空官方公告、莫三比克政府、Club of Mozambique",
+      "title": "衣索比亞航空12/25正式公布接管莫三比克國營航空LAM管理業務，12/8已簽約；莫國交通部長稱合約為期10年、不移轉國有股權",
+      "url": "https://corporate.ethiopianairlines.com/Press-release-open-page/ethiopian-airlines-to-manage-mozambique-s-national-airline"
     },
     {
       "date": "2026-12-25",
