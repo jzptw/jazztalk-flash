@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T15:03:20+08:00",
+  "updated_at": "2026-12-27T16:09:27+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "日本航空官方公告、Aviation Wire",
+      "title": "日本大雪12/27台北15:00更新：日航利尻、函館、秋田、新潟、小松、但馬及出雲7座機場仍有部分航班取消或延誤；12/26日航與全日空合計取消204班",
+      "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "TVP INFO（引述波蘭飛航服務局）",
+      "title": "波蘭熱舒夫機場因鄰近烏克蘭戰事及無人機侵犯領空於12/26晚間暫停民航起降，其後已恢復營運（12/27媒體報導）",
+      "url": "https://www.tvp.info/97237641/lotnisko-rzeszow-jasionka-wznowilo-loty-rosyjski-dron-naruszyl-polska-przestrzen-powietrzna"
+    },
     {
       "date": "2026-12-27",
       "category": "航班異動",
@@ -119,13 +133,6 @@
       "source": "Nine、7NEWS（引述捷星航空）",
       "title": "澳洲捷星JQ419於12/25因天候與緊急救援活動延誤，未及取得雪梨宵禁豁免而轉降布里斯本；約180人受影響，航司安排12/26改搭航班",
       "url": "https://www.nine.com.au/travel/australia/jetstar-flight-forced-to-turn-back-on-christmas-day-amid-sydney-curfew-20261226-p61oue.html"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "航班異動",
-      "source": "Aviation Wire、日本航空官方公告",
-      "title": "日本大雪更新：12/26日航109班、全日空95班國內線取消，合計204班、約2.4萬人受影響；12/27日航新增旭川、青森、小松降雪異動，全日空已確定取消3班",
-      "url": "https://www.aviationwire.jp/archives/357382"
     },
     {
       "date": "2026-12-26",
