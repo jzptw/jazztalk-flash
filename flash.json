@@ -1,12 +1,19 @@
 {
-  "updated_at": "2026-12-27T14:07:37+08:00",
+  "updated_at": "2026-12-27T15:03:20+08:00",
   "items": [
     {
       "date": "2026-12-27",
       "category": "航班異動",
-      "source": "The Tribune（引述斯利那加機場營運通報）",
-      "title": "印度斯利那加機場12/27更新：當地11:00前航班全取消、共16班（德里14班、孟買2班），17:00後航班暫緩待評估；12/26已取消40班，積雪近30公分",
-      "url": "https://www.tribuneindia.com/news/j-k/fresh-snowfall-hampers-runway-clearance-at-srinagar-airport-16-flights-cancelled/"
+      "source": "Kashmir Observer、KIMS Kashmir（引述斯利那加機場通報）",
+      "title": "印度斯利那加機場12/27更新：航空公司確認今日所有起降航班取消，連續第三天停飛；12/26已取消40班，復航時間待確認",
+      "url": "https://kashmirobserver.net/2026/12/27/all-flights-to-from-srinagar-airport-cancelled-today-amid-heavy-snowfall-sgr-airport/"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "航班異動",
+      "source": "Al Jazeera、AFP（引述真主黨聲明及機場當局）",
+      "title": "貝魯特機場12/27更新：真主黨宣布暫停封路抗議；原定停航至台北18:00，中東航空已宣布取消36班，實際復航仍待確認",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
     },
     {
       "date": "2026-12-27",
@@ -28,13 +35,6 @@
       "source": "紐西蘭警方（官方公告）、1News",
       "title": "奧克蘭機場12/27紐航NZ519維安事件：警方拘捕1人，擬依民航相關罪名起訴；檢查未發現可疑物品，初步判定公眾無風險，數百名旅客受航班取消、轉降及延誤影響",
       "url": "https://www.police.govt.nz/news/release/arrest-made-airport-safety-threat"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航班異動",
-      "source": "黎巴嫩民航及機場管理當局（AFP、WAM轉述）、貝魯特機場官方班表",
-      "title": "貝魯特機場12/27當地06:00至12:00（台北12:00至18:00）暫停所有定期起降航班，因聯外道路封鎖影響人員到勤；中東航空宣布取消36班往返航班，復航情況待確認",
-      "url": "https://www.arabnews.pk/middle-east/beirut-airport-suspends-sunday-morning-flights-as-hezbollah-supporters-blockade-roads-3011158"
     },
     {
       "date": "2026-12-27",
