@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-29T19:09:50+08:00",
+  "updated_at": "2026-12-29T20:11:33+08:00",
   "items": [
+    {
+      "date": "2026-12-29",
+      "category": "航網",
+      "source": "AeroRoutes",
+      "title": "Discover Airlines 班表：2027/5/3 起新增法蘭克福－埃及馬薩阿拉姆定期包機，每週一、四以 A320 執飛",
+      "url": "https://www.aeroroutes.com/eng/261229-4yns27rmf"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "營運",
+      "source": "AeroTime",
+      "title": "澳航 QF55 據報 12/29 首航雪梨－拉斯維加斯，為澳洲首條直飛拉斯維加斯定期航線，季節性每週 3 班",
+      "url": "https://www.aerotime.aero/articles/qantas-to-launch-first-nonstop-sydney-las-vegas-flights-unveils-nrl-partnership"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "飛安",
+      "source": "Times of India",
+      "title": "達美 DL2970 12/27 與商務機間隔不足事件：FAA 證實展開調查，達美 A220 依 TCAS 指示避讓後安全抵達達拉斯",
+      "url": "https://timesofindia.indiatimes.com/world/us/delta-flight-narrowly-averts-midair-collision-with-private-jet-over-kansas-faa-launches-probe/articleshow/137113231.cms"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "信用卡",
+      "source": "Mainly Miles",
+      "title": "新加坡 OCBC Rewards／90°N 新戶 22,000 哩開卡禮延至 2027/2/28，核卡 60 天內消費 S$800，官方活動條款已確認延期",
+      "url": "https://mainlymiles.com/2026/12/29/ocbc-extends-22000-miles-sign-up-bonus-rewards-90n/"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "營運",
+      "source": "One Mile at a Time",
+      "title": "美航一架 737-800 自 12/25 因故障滯留古巴聖克拉拉，旅客及機組已接回，原定 12/28 調機因空域限制取消（媒體引述航班追蹤）",
+      "url": "https://onemileatatime.com/news/american-airlines-boeing-737-stranded-cuba/"
+    },
     {
       "date": "2026-12-29",
       "category": "航線增班",
@@ -322,13 +357,6 @@
       "source": "AIRLIVE",
       "title": "加拿大航空 AC857 倫敦飛多倫多 12/27 因機上醫療緊急事件轉降紐芬蘭聖約翰斯",
       "url": "https://airlive.net/emergency/2026/12/27/air-canada-777-dumped-fuel-and-diverted-to-st-johns-after-serious-medical-emergency-over-the-atlantic/"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "飛安",
-      "source": "AIRLIVE（機組通報）",
-      "title": "達美 DL2970 明尼阿波利斯飛達拉斯 12/27 通報在堪薩斯州上空與商務機過度接近，航班安全落地，事件細節待查",
-      "url": "https://airlive.net/incident/2026/12/27/verified-near-miss-delta-a220-crew-reported-near-mid-air-collision-over-kansas/"
     },
     {
       "date": "2026-12-28",
