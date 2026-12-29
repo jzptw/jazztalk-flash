@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-29T16:15:01+08:00",
+  "updated_at": "2026-12-29T17:05:47+08:00",
   "items": [
+    {
+      "date": "2026-12-29",
+      "category": "機場維安",
+      "source": "One Mile at a Time、CBS Miami（引述警方及法航）",
+      "title": "法航 AF90 邁阿密維安事件後續：警方完成檢查解除警報，無人受傷；法航證實旅客接受安檢，媒體追蹤回程 AF91 延誤逾 4 小時出發",
+      "url": "https://onemileatatime.com/news/air-france-flight-miami-escorted-fighter-jets-security-incident/"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "航線新增",
+      "source": "AeroRoutes（班表）",
+      "title": "摩爾多瓦 Polaris Airlines 2027/3/28 起新增基希訥烏－倫敦史坦斯特及尼斯各每週 3 班 A320，法蘭克福及巴黎各增至每週 4 班",
+      "url": "https://www.aeroroutes.com/eng/261229-z9ns27"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "客艙安全",
+      "source": "Paddle Your Own Kanoo（引述聯合航空）、AeroCorner",
+      "title": "聯合航空 UA1029 丹佛－愛德蒙頓 12/27 因旅客失序返航，航司證實由執法人員帶離旅客，航班最終抵達延誤約 6 小時（台北 12/29 報導）",
+      "url": "https://www.paddleyourownkanoo.com/2026/12/28/united-airlines-downgrades-unruly-passenger-incident-after-fighter-jets-were-nearly-scrambled/"
+    },
     {
       "date": "2026-12-29",
       "category": "飛安追蹤",
@@ -63,13 +84,6 @@
       "source": "AeroRoutes 班表",
       "title": "皇家約旦航空安曼市區機場明年 3/29 起飛吉薩獅身人面像機場每週 3 班，夏季另加巴庫及巴統",
       "url": "https://www.aeroroutes.com/eng/261228-rjns27adj"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "機場維安",
-      "source": "AIRLIVE 引述機場及警方",
-      "title": "法航 AF90 巴黎飛邁阿密 12/28 落地後因潛在威脅接受安檢，FAA 暫停部分飛往邁阿密航班起飛 73 分鐘，17:58 解除",
-      "url": "https://airlive.net/incident/2026/12/29/potential-threat-on-air-france-flight-inbound-miami-triggers-ground-stop-by-faa/"
     },
     {
       "date": "2026-12-29",
@@ -185,6 +199,20 @@
     },
     {
       "date": "2026-12-28",
+      "category": "航空聯營",
+      "source": "阿提哈德航空（官方新聞稿）、中國民航網",
+      "title": "阿提哈德與東航擴大聯營，2027/3/23–24 納入廣州、杭州、深圳及成都，阿提哈德中國航網增至每週 35 班；首家外籍航司共掛 C919，上海航空航班已可累積及兌換 Etihad Guest 哩程",
+      "url": "https://www.etihad.com/en-us/news/etihad-airways-and-china-eastern-expand-joint-venture-to-new-gateways-in-china-and-africa"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "客艙安全",
+      "source": "1News（引述司法進展）、紐西蘭警方",
+      "title": "紐航 NZ519 12/27 奧克蘭維安事件後續：12/28 媒體報導 49 歲男子已被控傳達影響飛安的不實資訊，預定於 Manukau 地方法院出庭",
+      "url": "https://www.1news.co.nz/2026/12/28/man-49-due-in-court-over-auckland-airport-security-scare/"
+    },
+    {
+      "date": "2026-12-28",
       "category": "新航線",
       "source": "AeroRoutes 班表",
       "title": "柬埔寨航空明年 1/15 起金邊飛長沙每週 2 班，暹粒 3/6 起飛杭州每週 3 班、3/7 起飛無錫每週 4 班",
@@ -262,13 +290,6 @@
     },
     {
       "date": "2026-12-28",
-      "category": "機場罷工",
-      "source": "Essential Business 引述葡萄牙工會",
-      "title": "葡萄牙瑞安航空地勤 12/27–28 罷工，工會稱首日里斯本、波多及法魯參與率接近 100%，影響航班運作",
-      "url": "https://www.essential-business.pt/2026/12/28/ryanair-ground-handling-strike-disrupts-flights-at-portuguese-airports/"
-    },
-    {
-      "date": "2026-12-28",
       "category": "航班異常",
       "source": "AIRLIVE",
       "title": "加拿大航空 AC857 倫敦飛多倫多 12/27 因機上醫療緊急事件轉降紐芬蘭聖約翰斯",
@@ -343,13 +364,6 @@
       "source": "JetBlue（官方公告）",
       "title": "美國捷藍航空12/27台北02:00公布東北沿岸風暴退改票措施：12/28至29往返11座機場、12/26前訂票且由捷藍執飛者，原航班起飛前可免手續費及票價差額改訂至12/31",
       "url": "https://www.jetblue.com/travel-alerts"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "航班異動",
-      "source": "紐西蘭警方（官方公告）、1News",
-      "title": "奧克蘭機場12/27紐航NZ519維安事件：警方拘捕1人，擬依民航相關罪名起訴；檢查未發現可疑物品，初步判定公眾無風險，數百名旅客受航班取消、轉降及延誤影響",
-      "url": "https://www.police.govt.nz/news/release/arrest-made-airport-safety-threat"
     },
     {
       "date": "2026-12-27",
