@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-01T04:03:27+08:00",
+  "updated_at": "2027-01-01T05:10:07+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航空營運",
+      "source": "Reuters（引述交易所公告）",
+      "title": "印度 SpiceJet 再延財報：2026 年第二季財報改至 2027/1/30 前公布，定期航班仍停飛至 1/21，擬募資最高 550 億印度盧比",
+      "url": "https://www.reuters.com/world/india/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-2026-12-31/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航管",
+      "source": "Reuters、美國 FAA",
+      "title": "美國 FAA 與 Air Space Intelligence 簽訂航管科技協議，獲無須預付費用的認股權；媒體稱最高可取得 10% 股權，FMDS 預計 2027 年底可運作",
+      "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+    },
     {
       "date": "2027-01-01",
       "category": "航班異動",
@@ -21,6 +35,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "客艙安全",
+      "source": "Egypt Today、Ahram Online（引述埃及航空）",
+      "title": "埃及航空 MS985 12/30 開羅飛紐約 JFK 接獲不實炸彈通報，245 名旅客安全下機，美方檢查未發現危險物品",
+      "url": "https://www.egypttoday.com/Article/1/151401/EgyptAir-flight-lands-safely-in-New-York-after-false-bomb"
     },
     {
       "date": "2026-12-31",
