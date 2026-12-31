@@ -1,12 +1,47 @@
 {
-  "updated_at": "2027-01-01T03:02:27+08:00",
+  "updated_at": "2027-01-01T04:03:27+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "日本航空、JR北海道",
+      "title": "日本元旦降雪：日航1/1台北04:00公告北海道9座機場部分航班受影響；新千歲機場快速列車每小時減少1至2班、末班提前，指定日航國內線可免手續費退改",
+      "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "Primera Hora、Telemundo（引述機場營運商）",
+      "title": "波多黎各聖胡安機場跨年航班異動：12/31當地15:46統計20班受影響（18延誤、2取消）、3,004人；12/30晚曾達10,118人",
+      "url": "https://www.primerahora.com/noticias/puerto-rico/notas/a-horas-de-despedir-el-2026-retrasos-y-cancelaciones-de-vuelos-afectan-a-mas-de-3000-pasajeros/amp/"
+    },
     {
       "date": "2027-01-01",
       "category": "機隊",
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "信用卡",
+      "source": "The MileLion、渣打銀行官方條款",
+      "title": "新加坡渣打Beyond卡續卡禮8萬哩延至2027/12/31，年費S$1,635、次月月底資產至少S$200,000，活動期間限領一次",
+      "url": "https://milelion.com/2026/12/31/standard-chartered-beyond-card-adds-80000-miles-renewal-bonus/"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航空政策",
+      "source": "AirAsia 官方",
+      "title": "亞航2027年配合馬來西亞節慶補貼提供逾15萬席，西馬飛沙巴、砂拉越及納閩單程基本票價最高RM499，限馬國公民，1/1 10:00開賣",
+      "url": "https://newsroom.airasia.com/news/airasia-continues-to-support-affordable-festive-travel-through-governments-flight-subsidy-initiative-with-more-than-150000-fare-capped-seats-for-malaysians"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "票務異動",
+      "source": "Loganair 官方",
+      "title": "英國跨年冰雪：Loganair往返希斯洛等11座指定機場、當地12/31 16:00至1/1 15:00航班，可改搭原旅行日14天內航班免改票費及票差",
+      "url": "https://www.loganair.co.uk/news/weather-warning-yellow-weather-warning/"
     },
     {
       "date": "2026-12-31",
@@ -280,6 +315,13 @@
       "source": "AeroRoutes 班表",
       "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
       "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航空政策",
+      "source": "美國交通部",
+      "title": "美國12/30宣布超音速航空現代化法案簽署成法，FAA須於兩年內完成陸上民用超音速飛航噪音認證最終規則，另訂起降噪音標準",
+      "url": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-celebrates-president-trump-signing-bill"
     },
     {
       "date": "2026-12-30",
