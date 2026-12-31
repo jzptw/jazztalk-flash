@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-31T22:03:47+08:00",
+  "updated_at": "2026-12-31T23:06:10+08:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "category": "飛安",
+      "source": "美國交通部",
+      "title": "美國 ROTOR Act 已簽署成法，2031/12/31 前適用 ADS-B Out 的航空器須配備及使用 ADS-B In，大型航空器須採整合式系統",
+      "url": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-celebrates-president-trump-signing-rotor"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "Reuters（引述航空業提交文件）",
+      "title": "美國航司反對巴西製飛機擬課 10% 關稅，美航估至 2030 年將增加逾 1.2 億美元成本；尚未定案",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-airlines-urge-trump-not-impose-10-tariffs-imports-brazilian-airplanes-2026-12-31/"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "英航 BA CityFlyer 2027 夏季移除倫敦城市機場－馬德里、鹿特丹及斯普利特 3 條航線",
+      "url": "https://www.aeroroutes.com/eng/261230-bans27cj"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "克羅埃西亞航空 2027 夏季移除奧西耶克及里耶卡往慕尼黑各每週 2 班 ATR72 航線",
+      "url": "https://www.aeroroutes.com/eng/261230-ouns27muc"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "奧地利航空移除原訂 2027/3/28 起維也納－阿利坎特每週 2 班及巴勒摩每週 3 班",
+      "url": "https://www.aeroroutes.com/eng/261230-osns27eu"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航班異動",
+      "source": "Reuters、FAA、新華社",
+      "title": "古巴航班後續：巴拿馬航空 12/30 復飛哈瓦那，美航及西南航空預計 1/2 復飛；美國 FAA 古巴東部空域限制延至台北 1/2 03:00，EASA 避航建議至 1/4",
+      "url": "https://www.reuters.com/business/aerospace-defense/american-commercial-jets-fly-over-cuba-en-route-jamaica-first-since-military-2026-12-30/"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "客艙安全",
+      "source": "Cleveland 19（引述警方）",
+      "title": "Frontier 航空 12/25 克里夫蘭飛佛州邁爾斯堡旅客涉嫌攻擊同機乘客，遭機組約束及落地逮捕，警方稱面臨重罪及輕罪指控（台北 12/31 報導）",
+      "url": "https://www.cleveland19.com/2026/12/30/lorain-man-arrested-after-alleged-altercation-christmas-day-flight-florida/"
+    },
     {
       "date": "2026-12-31",
       "category": "機票優惠",
@@ -101,10 +150,10 @@
     },
     {
       "date": "2026-12-30",
-      "category": "航班異動",
-      "source": "Reuters",
-      "title": "古巴航班最新：Air Europa 停飛延至 2027/1/4，國航取消 12/30 北京經馬德里飛哈瓦那航班；美航停飛至 1/1",
-      "url": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/"
+      "category": "機隊",
+      "source": "Aviation Capital Group",
+      "title": "韓國 Trinity Airways（原 T'way Air）完成 ACG 為期 12 個月的 7 架 737-8 交付計畫，租賃商美國時間 12/29 公告",
+      "url": "https://www.aviationcapitalgroup.com/press/2026/12/29/aviation-capital-group-delivers-final-boeing-737-8-aircraft-to-trinity-airways/"
     },
     {
       "date": "2026-12-30",
