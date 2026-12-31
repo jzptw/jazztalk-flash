@@ -1,6 +1,48 @@
 {
-  "updated_at": "2027-01-01T01:06:17+08:00",
+  "updated_at": "2027-01-01T01:17:11+08:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "category": "安檢",
+      "source": "世界日報",
+      "title": "美國 TSA 推出 MyTSA PreCheck ID，符合資格者可於起飛前 24 小時內產生安檢 QR 碼，另有 65 座機場提供刷臉安檢",
+      "url": "https://udn.com/news/story/6813/9972939"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航網",
+      "source": "AeroRoutes",
+      "title": "班表顯示伏林航空 2027 年 6 月中旬起自伊比薩增飛巴勒摩及薩拉戈薩，兩線各每週 2 班 A320，飛至 9 月",
+      "url": "https://www.aeroroutes.com/eng/261230-vyns27ibz"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航網",
+      "source": "AeroRoutes",
+      "title": "Chalair 預排 2027/1/1 起每週一、五以 ATR 42 飛航安道爾－拉塞烏機場往返馬約卡島帕爾馬，班號 CE2033／2034",
+      "url": "https://www.aeroroutes.com/eng/261230-ce1q27leupmi"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航網",
+      "source": "AeroRoutes",
+      "title": "坦尚尼亞航空 2027/5/24 至 6/30 預排每週 3 班 787-8 自三蘭港直飛莫斯科，改為回程經停桑吉巴",
+      "url": "https://www.aeroroutes.com/eng/261230-tc2q27vko"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航網",
+      "source": "AeroRoutes",
+      "title": "Viva Aerobus 申報 2027 年 1 月自墨西哥城聖露西亞機場飛洛杉磯、芝加哥等 7 條美國航線，僅限指定日期，尚未開放訂位",
+      "url": "https://www.aeroroutes.com/eng/261230-vbjan27us"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航網",
+      "source": "AeroRoutes",
+      "title": "南非 Airlink 預排 2027/3/19 起開航德班－開普敦，每日 2 班 E190，班號 4Z681 至 684",
+      "url": "https://www.aeroroutes.com/eng/261230-4zns27durcpt"
+    },
     {
       "date": "2026-12-31",
       "category": "機場營運",
@@ -210,6 +252,27 @@
       "source": "AeroRoutes 班表",
       "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
       "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "飛安",
+      "source": "阿聯酋通訊社",
+      "title": "杜拜航空 9/30 劫機未遂案偵查終結，阿聯酋檢方 12/30 宣布以劫機、謀殺未遂等罪名將被告移送刑事審判",
+      "url": "https://www.wam.ae/en/article/c40ggyj-uae-attorney-general-refers-flydubai-hijacking"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "機隊",
+      "source": "Mainly Miles",
+      "title": "新航暫緩汰除 1 架 777-300ER，22 架全數續留；據機隊追蹤，9V-SCB 成為新航首架星空聯盟塗裝 787-10，已復飛",
+      "url": "https://mainlymiles.com/2026/12/30/singapore-airlines-fleet-december-2026/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "信用卡",
+      "source": "The MileLion",
+      "title": "新加坡渣打 Beyond 卡同行升等延至 2027/12/31，每年 2 次，須同購商務艙及最高票價豪經艙來回票，並有最低票價商務艙可訂，稅費差額自付",
+      "url": "https://milelion.com/2026/12/30/stanchart-beyond-card-extends-business-class-upgrade-perk/"
     },
     {
       "date": "2026-12-30",
