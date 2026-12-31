@@ -1,6 +1,27 @@
 {
-  "updated_at": "2027-01-01T01:17:11+08:00",
+  "updated_at": "2027-01-01T02:02:18+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "機隊",
+      "source": "Times of India（引述 IndiGo）",
+      "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "The Sun（引述 Wizz Air）",
+      "title": "Wizz Air 據報 2027 年取消倫敦魯頓出發 9 條航線（含先前公布 2 條），阿利坎特每週 3 班至 3 月；另已公布 3 條新航線",
+      "url": "https://www.thesun.co.uk/travel/41569821/wizz-air-axes-uk-flights/"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "資安",
+      "source": "Travel Weekly（引述 TUI Airways）",
+      "title": "TUI Airways 訂位外部供應商 12/6–11 遭未授權存取，旅客聯絡、訂位及部分付款或旅行證件資料可能外洩，已通知主管機關與受影響旅客，規模未公布",
+      "url": "https://travelweekly.co.uk/news/-tui-airline-passenger-data-accessed-in-cyber-attack"
+    },
     {
       "date": "2026-12-31",
       "category": "安檢",
