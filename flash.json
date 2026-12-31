@@ -1,12 +1,138 @@
 {
-  "updated_at": "2026-12-30T08:09:44+08:00",
+  "updated_at": "2026-12-31T21:32:40+08:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "山東航空預排 2027/1/27 起濟南經廈門飛河內，737-800 每日 1 班 SC8409／8410",
+      "url": "https://www.aeroroutes.com/eng/261231-sc1q27xmnhan"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "AeroRoutes 班表",
+      "title": "泰航 777-200ER 預排最後一日延至 2027/1/1，曼谷－桃園 TG632／633；後續暫無該機型班表",
+      "url": "https://www.aeroroutes.com/eng/261231-tgjan27772"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "Air Premia 預排 2027/3/31 起首爾仁川－塔什干每週 4 班 787-9，GDS 已可訂位、仍待核准",
+      "url": "https://www.aeroroutes.com/eng/261231-ypns27tas"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "阿拉斯加航空 2027 年夏季再取消 3 條美國國內季節航線，另有 5 條夏威夷航線第一季取消或不復航",
+      "url": "https://www.aeroroutes.com/eng/261230-asns27cxl"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "瑞士航空 2027 年夏季預排停飛日內瓦出發 7 條歐洲航線，含伊比薩、瓦倫西亞、聖托里尼及羅德島",
+      "url": "https://www.aeroroutes.com/eng/261230-lxns27gva"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "AerCap",
+      "title": "Air Europa 與 AerCap 成立 50:50 合資公司，融資最高 17 架 A350-900：原訂單 15 架及選擇納入 2028 年交付的 2 架，待監管核准",
+      "url": "https://www.aercap.com/news-media/press-releases/detail/653/aercap-and-air-europa-to-establish-joint-venture-to-finance"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機型",
+      "source": "AeroRoutes 班表",
+      "title": "印度航空德里－倫敦希斯洛 AI161／162 預排 A350-1000 每日飛航延至 2027/1/8",
+      "url": "https://www.aeroroutes.com/eng/261230-aijan27lhr"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
+      "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
     {
       "date": "2026-12-30",
       "category": "航班異動",
-      "source": "美聯社",
-      "title": "美國 FAA 29 日放寬古巴空域限制，古巴東部仍限制至台北 12/31 03:00；美航停飛至 1/1，哈瓦那 29 日取消近八成出港航班",
-      "url": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d"
+      "source": "Reuters",
+      "title": "古巴航班最新：Air Europa 停飛延至 2027/1/4，國航取消 12/30 北京經馬德里飛哈瓦那航班；美航停飛至 1/1",
+      "url": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "機隊",
+      "source": "冰島航空投資人公告",
+      "title": "冰島航空行使 4 架 A321XLR 購買權，確定訂單由 13 增至 17 架，首架 2029 年、增購機 2031–32 年交付",
+      "url": "https://www.lse.co.uk/rns/icelandair-group-icelandair-exercises-purchase-rights-for-four-additional-airbus-a321xlr-aircraft-2jlofxpe1ss9i2v.html"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航班異動",
+      "source": "Euronews",
+      "title": "易捷航空葡萄牙空服員自 12/30 罷工至 2027/1/3，已預先取消 280 班，預計保留原班表約 61%",
+      "url": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-cancels-280-flights"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "飛安",
+      "source": "CBS Chicago",
+      "title": "聯合航空 UA2496 芝加哥－多倫多 12/29 起飛前電子充電裝置起火，1 名旅客燒傷送醫、其餘 161 人換機續飛",
+      "url": "https://www.cbsnews.com/chicago/news/person-hurt-suffers-burns-electronic-device-united-flight/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航空",
+      "source": "交通部民航局",
+      "title": "2027 春節離島第二波加班機 1/5 18:00 開放訂位，共 13,054 席：澎湖 7,250、金門 5,804；尖峰票退票費最高 10%／20%／30%",
+      "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2618&sed=2026%2F12%2F30&ssd=2025%2F12%2F30&title="
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航線",
+      "source": "中華日報",
+      "title": "東航 12/30 睽違十年復飛武漢－台南，每週三、六各 1 班 737-800；首航台南出境載客率約 82%",
+      "url": "https://www.cdns.com.tw/articles/1513154"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "機場",
+      "source": "中央社",
+      "title": "台南市府啟動機場航廈擴建初步計畫，現有 7,320 平方公尺擬擴至 30,500 平方公尺，仍待中央支持",
+      "url": "https://www.cna.com.tw/news/ahel/202612300098.aspx"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "機隊",
+      "source": "烏茲別克航空",
+      "title": "烏茲別克航空接收中亞首架 A350-900，338 席含 32 席全平躺商務艙與 306 席經濟艙，長程航線部署尚未公布",
+      "url": "https://www.uzairways.com/en/press-center/news/uzbekistan-airways-becomes-first-airline-central-asia-take-delivery-airbus-a350"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "機隊",
+      "source": "One Mile at a Time",
+      "title": "波蘭航空據報 2027 年租入 4 架 787：前泰航 2 架 787-8（無豪經艙）、前維珍 2 架 787-9，3 月起見於班表",
+      "url": "https://onemileatatime.com/news/lot-polish-airlines-ex-thai-airways-virgin-atlantic-boeing-787/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "客艙",
+      "source": "One Mile at a Time",
+      "title": "印度航空據報已於 11 月取消 Vista Stream 機上串流娛樂，部分無 Wi-Fi 或椅背螢幕的 A320neo 亦受影響",
+      "url": "https://onemileatatime.com/news/air-india-cuts-streaming-entertainment/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "哩程",
+      "source": "Mainly Miles",
+      "title": "新加坡中國銀行 Elite Miles 卡自 12/24 起取消 KrisFlyer 轉點手續費 S$30.56，50,000 點換 10,000 哩，預計 7–10 個工作天入帳",
+      "url": "https://mainlymiles.com/2026/12/30/boc-elite-miles-card-scraps-its-krisflyer-transfer-fee/"
     },
     {
       "date": "2026-12-30",
@@ -35,6 +161,20 @@
       "source": "AeroRoutes 班表",
       "title": "冰島航空 757-200 最後預排 2027/1/6 哥本哈根往返，767-300ER 波士頓最後回程 1/6 抵達，兩型即將退役",
       "url": "https://www.aeroroutes.com/eng/261229-fijan27"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "機隊",
+      "source": "南方航空股東會決議公告",
+      "title": "南航股東會通過 137 架 A320neo 系列採購案：南航 102 架於 2028–32 年、廈航 35 架於 2029–32 年交付，另通過波音貨機採購案",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225750699.PDF"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "營運",
+      "source": "Reuters",
+      "title": "印度 SpiceJet 第三度延長全面停飛，從 12/31 延至 2027/1/21，自 12/5 起暫停定期航班",
+      "url": "https://www.reuters.com/world/india/indias-spicejet-extends-flight-suspension-until-least-january-20-sources-say-2026-12-29/"
     },
     {
       "date": "2026-12-29",
@@ -336,118 +476,6 @@
       "source": "AeroRoutes 班表",
       "title": "FlyArystan 12/29 起新增阿拉木圖飛普吉及烏打拋兩條泰國航線，均以 A320 每週飛 2 班",
       "url": "https://www.aeroroutes.com/eng/261228-fsdec26th"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "機上餐飲",
-      "source": "中華航空",
-      "title": "華航 2027/1/1 起攜手米其林一星欣葉・鐘菜，台灣出發越洋豪華商務艙、日本航線全艙供應聯名餐點（沖繩、鹿兒島除外）",
-      "url": "https://www.china-airlines.com/us/zh/about-china-airlines/media/news/20261228"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "勞資",
-      "source": "知新聞引述長榮企業工會及航司",
-      "title": "長榮企業工會稱今年平均年終 6 個月，2027 年非主管職調薪 NT$2,500",
-      "url": "https://www.knews.com.tw/news/BAD9308FC692363DE0B9C541D9092ED4"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "航空聯營",
-      "source": "阿提哈德航空（官方新聞稿）、中國民航網",
-      "title": "阿提哈德與東航擴大聯營，2027/3/23–24 納入廣州、杭州、深圳及成都，阿提哈德中國航網增至每週 35 班；首家外籍航司共掛 C919，上海航空航班已可累積及兌換 Etihad Guest 哩程",
-      "url": "https://www.etihad.com/en-us/news/etihad-airways-and-china-eastern-expand-joint-venture-to-new-gateways-in-china-and-africa"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "客艙安全",
-      "source": "1News（引述司法進展）、紐西蘭警方",
-      "title": "紐航 NZ519 12/27 奧克蘭維安事件後續：12/28 媒體報導 49 歲男子已被控傳達影響飛安的不實資訊，預定於 Manukau 地方法院出庭",
-      "url": "https://www.1news.co.nz/2026/12/28/man-49-due-in-court-over-auckland-airport-security-scare/"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "新航線",
-      "source": "AeroRoutes 班表",
-      "title": "柬埔寨航空明年 1/15 起金邊飛長沙每週 2 班，暹粒 3/6 起飛杭州每週 3 班、3/7 起飛無錫每週 4 班",
-      "url": "https://www.aeroroutes.com/eng/261228-kr1q27cn"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "飛安",
-      "source": "AIRLIVE",
-      "title": "美航 AA1700 達拉斯飛紐華克 12/28 起落架無法收回，起飛 38 分鐘後安全返航，該班取消",
-      "url": "https://airlive.net/emergency/2026/12/28/american-airlines-boeing-737-declares-emergency-and-returns-to-dallas-after-its-landing-gear-refuses-to-retract/"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "機場營運",
-      "source": "中央社引述台中航空站",
-      "title": "台中機場 12/28 跑道破損搶修影響 5 架次，15:52 恢復；星宇高松飛台中轉降桃園加油後飛回台中",
-      "url": "https://www.cna.com.tw/news/aloc/202612280254.aspx"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "新航線",
-      "source": "AeroRoutes 班表",
-      "title": "浙江長龍航空暫排 2027/2/6 起杭州－胡志明市每週 3 班，溫州－胡志明市 1/29 起每 4 至 5 天 1 班",
-      "url": "https://www.aeroroutes.com/eng/261228-gj1q27vn"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "勞資動態",
-      "source": "One Mile at a Time 引述 UFO 工會",
-      "title": "漢莎航空空服員表決 66.22% 反對新勞資協議，33.78% 支持，合約未通過",
-      "url": "https://onemileatatime.com/news/lufthansa-flight-attendants-reject-contract-company-threatens-payback/"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "機場餐飲",
-      "source": "中央社",
-      "title": "桃園、松山及高雄機場子葉咖啡推出 6 款台灣國際競標精品手沖，首批每款限量 500 杯",
-      "url": "https://www.cna.com.tw/news/ahel/202612280218.aspx"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "行李規定",
-      "source": "中央社引述新航公告",
-      "title": "新加坡航空、酷航 2027/1/1 起禁止攜帶超過 100 Wh 的行動電源登機，每人最多 2 個",
-      "url": "https://www.cna.com.tw/news/aopl/202612280114.aspx"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "桃園機場",
-      "source": "中央社引述桃園機場公司",
-      "title": "桃機一、二航廈 12/31–1/31 每日 06:00–10:00 試辦指定航班頭等、商務艙刷登機證走出境優先通道，航司貴賓待系統開通",
-      "url": "https://www.cna.com.tw/news/ahel/202612280046.aspx"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "客艙安全",
-      "source": "One Mile at a Time（旅客說法及英航回應）",
-      "title": "英航 BA85 因醫療事件轉降愛德蒙頓，回程 BA84 約 50 人據報因備用氧氣不足未能登機，英航證實協助改訂",
-      "url": "https://onemileatatime.com/news/british-airways-passengers-stranded-low-oxygen-reserves/"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "航班異常",
-      "source": "7NEWS 引述捷星",
-      "title": "捷星 JQ47 雪梨飛首爾仁川 12/27 起飛不到 1 小時因機械問題折返，旅客獲安排改搭翌日補班",
-      "url": "https://7news.com.au/travel/jetstar/jetstar-flight-from-sydney-to-seoul-forced-to-turn-back-shortly-after-takeoff-c-23345283.amp"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "航班異常",
-      "source": "AIRLIVE",
-      "title": "加拿大航空 AC857 倫敦飛多倫多 12/27 因機上醫療緊急事件轉降紐芬蘭聖約翰斯",
-      "url": "https://airlive.net/emergency/2026/12/27/air-canada-777-dumped-fuel-and-diverted-to-st-johns-after-serious-medical-emergency-over-the-atlantic/"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "飛安",
-      "source": "AIRLIVE",
-      "title": "達美 DL84  使用的 767-400ER（N827MH）12/27 進場巴黎戴高樂時通報後緣襟翼異常，宣布緊急狀態後安全降落",
-      "url": "https://airlive.net/emergency/2026/12/27/first-boeing-767-400er-ever-built-declares-emergency-on-approach-to-paris-after-flap-shutdown/"
     }
   ]
 }
