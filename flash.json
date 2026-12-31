@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:02:18+08:00",
+  "updated_at": "2027-01-01T03:02:27+08:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -7,6 +7,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "Khaleej Times（引述阿提哈德航空）",
+      "title": "阿提哈德12/31接收A350-1000，機隊達150架；2026年引進27架（12架廣體、14架窄體、1架貨機），第四季占20架，全年新增15個航點",
+      "url": "https://www.khaleejtimes.com/business/aviation/etihad-airways-fleet-2026-expansion-150-aircraft"
     },
     {
       "date": "2026-12-31",
@@ -276,6 +283,27 @@
     },
     {
       "date": "2026-12-30",
+      "category": "機隊",
+      "source": "Kursiv Uzbekistan（訪問航空公司主管）",
+      "title": "烏茲別克航空首架A350-900後續：338席（32席商務艙），將先飛烏爾根奇、布哈拉及撒馬爾罕等國內航點，再投入長程航線；人員準備估約2個月，確切首航日期未定",
+      "url": "https://uz.kursiv.media/2026-12-30/airbus-a350-uzbekistan-airways/"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航班異動",
+      "source": "香港電台（引述國泰航空）",
+      "title": "國泰CX584香港－札幌12/30因旅客需緊急醫療協助轉降桃園，旅客送醫後航班續飛札幌",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883406-20261230.htm"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航線",
+      "source": "TradeArabia（引述沙烏地航空）",
+      "title": "沙烏地航空2027/1/26恢復吉達－阿布加每週3班，已開放訂位；復航日期12/18已由沙國使館公布",
+      "url": "https://www.tradearabia.com/News/491980/Saudia-reintroduces-Abuja-to-international-network"
+    },
+    {
+      "date": "2026-12-30",
       "category": "飛安",
       "source": "阿聯酋通訊社",
       "title": "杜拜航空 9/30 劫機未遂案偵查終結，阿聯酋檢方 12/30 宣布以劫機、謀殺未遂等罪名將被告移送刑事審判",
@@ -378,13 +406,6 @@
       "source": "中央社",
       "title": "台南市府啟動機場航廈擴建初步計畫，現有 7,320 平方公尺擬擴至 30,500 平方公尺，仍待中央支持",
       "url": "https://www.cna.com.tw/news/ahel/202612300098.aspx"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "機隊",
-      "source": "烏茲別克航空",
-      "title": "烏茲別克航空接收中亞首架 A350-900，338 席含 32 席全平躺商務艙與 306 席經濟艙，長程航線部署尚未公布",
-      "url": "https://www.uzairways.com/en/press-center/news/uzbekistan-airways-becomes-first-airline-central-asia-take-delivery-airbus-a350"
     },
     {
       "date": "2026-12-30",
