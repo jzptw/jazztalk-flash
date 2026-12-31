@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-31T21:32:40+08:00",
+  "updated_at": "2026-12-31T22:03:47+08:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "category": "機票優惠",
+      "source": "長榮航空",
+      "title": "長榮跨年官網及 APP 購票優惠 81 折起至 2027/1/17，指定東南亞、中國、印度及港澳航線含 D 艙商務艙",
+      "url": "https://flights.evaair.com/zh-tw/online-travel-fair"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機場",
+      "source": "交通部民航局",
+      "title": "元旦連假疏運 12/31 已放大台東航線 1 班為 A321，民航局視天候及需求啟動加班或跨運具疏運",
+      "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2619"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "孟加拉航空 2027/4/7–6/20 達卡經錫爾赫特飛曼徹斯特恢復訂位，每週 2 減至 1 班 787-8",
+      "url": "https://www.aeroroutes.com/eng/261231-bg2q27man"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "孟加拉航空修正 2027/3/28–6/20 達卡－成田班表，原暫停改為每週一、四各 1 班 787-9／8，6/21 起每週 1 班",
+      "url": "https://www.aeroroutes.com/eng/261231-bg2q27nrt"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "荷蘭皇家航空",
+      "title": "荷航接收第 2 架 A350-900，命名為戴珍珠耳環的少女，2027/1/5 首次載客飛奈洛比",
+      "url": "https://news.klm.com/klm-welcomes-its-second-airbus-a350-girl-with-a-pearl-earring/"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "旅客權益",
+      "source": "View from the Wing、達美航空既有規則",
+      "title": "12/31 媒體披露達美改回程致去程付費升等亦被取消的案例；既有規則建議改未升等航段時請票務人員保留原升等",
+      "url": "https://viewfromthewing.com/delta-and-american-airlines-can-take-away-paid-upgrades-on-flights-you-didnt-even-change-heres-how-to-avoid-it/"
+    },
     {
       "date": "2026-12-31",
       "category": "航線",
