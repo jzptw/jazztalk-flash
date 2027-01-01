@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-01T09:05:20+08:00",
+  "updated_at": "2027-01-01T10:08:40+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "飛安",
+      "source": "WRAL",
+      "title": "Breeze 航空 MX1934 12/31 塔拉哈西－羅利達勒姆 A220-300 降落前駕駛艙冒煙，約100人安全下機、機場營運未受影響，原因未確認（台北1/1報導）",
+      "url": "https://www.wral.com/news/local/rdu-plane-emergency-landing-breeze-flight-tallahassee-december-2026/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航空",
+      "source": "The Advertiser",
+      "title": "紐航 NZ261 12/26 基督城－阿德雷德旅客涉嫌不理會組員警告及騷擾他人，澳洲聯邦警察證實逮捕後釋放候查，回程延誤約30分鐘（1/1媒體報導）",
+      "url": "https://www.adelaidenow.com.au/news/south-australia/man-arrested-marched-off-christchurch-flight-in-adelaide-after-crew-alert-federal-police/news-story/9f60a7a984af849b5eb875afaebdbd34"
+    },
     {
       "date": "2027-01-01",
       "category": "交通",
@@ -49,6 +63,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "信用卡",
+      "source": "The MileLion",
+      "title": "新加坡中國銀行12/24起免收哩程轉點及附卡年費，12/31媒體補充單次10萬哩上限取消、7–10工作天入帳；Elite Miles 50,000點換10,000 KrisFlyer哩",
+      "url": "https://milelion.com/2026/12/31/boc-elite-miles-card-now-offers-free-krisflyer-miles-conversions/"
     },
     {
       "date": "2026-12-31",
@@ -532,13 +553,6 @@
       "source": "One Mile at a Time",
       "title": "印度航空據報已於 11 月取消 Vista Stream 機上串流娛樂，部分無 Wi-Fi 或椅背螢幕的 A320neo 亦受影響",
       "url": "https://onemileatatime.com/news/air-india-cuts-streaming-entertainment/"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "哩程",
-      "source": "Mainly Miles",
-      "title": "新加坡中國銀行 Elite Miles 卡自 12/24 起取消 KrisFlyer 轉點手續費 S$30.56，50,000 點換 10,000 哩，預計 7–10 個工作天入帳",
-      "url": "https://mainlymiles.com/2026/12/30/boc-elite-miles-card-scraps-its-krisflyer-transfer-fee/"
     },
     {
       "date": "2026-12-30",
