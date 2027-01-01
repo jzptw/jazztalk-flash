@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T20:07:32+08:00",
+  "updated_at": "2027-01-01T21:08:25+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "太報",
+      "title": "國泰CX407桃園－香港元旦機務延誤：據Cirium已於18:27起飛，較表定晚10小時27分；旅客稱獲NT$900餐費補助",
+      "url": "https://www.taisounds.com/news/content/90/318578"
+    },
     {
       "date": "2027-01-01",
       "category": "航空",
@@ -35,13 +42,6 @@
       "source": "AeroRoutes",
       "title": "阿提哈德桃園－阿布達比2027/3/28–6/15預排由每週7減至5班，3/28–8/31全數改用787-9，取消原排787-10（最新班表）",
       "url": "https://www.aeroroutes.com/eng/270101-eyns27tpe"
-    },
-    {
-      "date": "2027-01-01",
-      "category": "航班異動",
-      "source": "NOWnews（引述國泰航空）、東森新聞（引述桃機）",
-      "title": "國泰CX407桃園－香港元旦因機務問題延誤約10小時，暫定18:30起飛；國泰確認維修檢查完成、正調配組員及協助改搭",
-      "url": "https://www.nownews.com/news/6905360"
     },
     {
       "date": "2027-01-01",
