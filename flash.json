@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:04:13+08:00",
+  "updated_at": "2027-01-01T23:03:50+08:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -74,8 +74,8 @@
     {
       "date": "2027-01-01",
       "category": "信用卡",
-      "source": "The MileLion",
-      "title": "新加坡Amex Platinum Card 2027年免費住宿名單由74減至44家，移除34家海外悅榕集團飯店；年度帳單折抵亦由S$800減至S$400",
+      "source": "The MileLion、Amex 官方條款",
+      "title": "新加坡Amex The Platinum Card 2027年免費住宿名單由74減至44家；取消S$400葡萄酒折抵，年度帳單折抵減至S$400，機票退票或取消可追回折抵",
       "url": "https://milelion.com/2027/01/01/american-express-drops-all-overseas-banyan-tree-hotels-from-plat-stay/"
     },
     {
@@ -154,6 +154,20 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "客艙",
+      "source": "長榮航空",
+      "title": "長榮12/31跨年活動確認桃園－峴港BR383／384自2027/3/15改用三艙787-9，每日1班，第四代豪經艙28席、42吋椅距",
+      "url": "https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/flight/dadplus.html"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "Air Data News（機隊紀錄）、Embraer",
+      "title": "LATAM巴西12/29接收第12架E195-E2，71天完成24架確定訂單的一半，另12架預計2027年交付、保有50架購買權",
+      "url": "https://www.airdatanews.com/embraer-delivered-12-e195-e2-jets-to-latam-in-just-71-days/"
     },
     {
       "date": "2026-12-31",
