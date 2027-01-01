@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T12:05:00+08:00",
+  "updated_at": "2027-01-01T13:05:01+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航空",
+      "source": "聯合報",
+      "title": "星宇第11架A330-900neo（B-58311）1/1自土魯斯直抵松山，配合航站單次備降實機技術驗測；高雄神戶、沖繩航線同日開航",
+      "url": "https://udn.com/news/story/7266/9974598"
+    },
     {
       "date": "2027-01-01",
       "category": "飛安",
@@ -63,6 +70,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航空",
+      "source": "Condé Nast Traveller Middle East",
+      "title": "阿提哈德延長阿布達比－利雅德、達曼客貨運停飛至2027/1/20，其他沙烏地航線維持營運（航司官方公告交叉確認）",
+      "url": "https://www.cntravellerme.com/story/dubai-and-middle-east-flight-disruption-saudi-arabia-intercepts-aerial-fire-as-dxb-gears-up-for-busy-new-year-period"
     },
     {
       "date": "2026-12-31",
