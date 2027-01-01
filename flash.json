@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-02T06:08:06+08:00",
+  "updated_at": "2027-01-02T07:00:26+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "飛安",
+      "source": "Fox News（引述機場）、WESH（引述FAA）",
+      "title": "捷藍航空客機美東1/1降落羅德岱堡機場時據初報鼻輪起落架塌陷，旅客已疏散；FAA暫停抵達航班，原訂台北1/2 07:15解除，傷亡及原因待確認",
+      "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing"
+    },
     {
       "date": "2027-01-01",
       "category": "航班異動",
