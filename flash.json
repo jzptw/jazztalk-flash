@@ -1,6 +1,27 @@
 {
-  "updated_at": "2027-01-01T13:05:01+08:00",
+  "updated_at": "2027-01-01T14:02:17+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航空",
+      "source": "AeroRoutes",
+      "title": "泰航777-200ER再延役至1月中旬，GDS最新班表新增成都、伊斯蘭馬巴德、峇里島、孟買及清奈航線，最後預排1/15清奈返回曼谷",
+      "url": "https://www.aeroroutes.com/eng/261231-tgjan27777"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "信用卡",
+      "source": "The MileLion",
+      "title": "新加坡Amex Platinum Card 2027年免費住宿名單由74減至44家，移除34家海外悅榕集團飯店；年度帳單折抵亦由S$800減至S$400",
+      "url": "https://milelion.com/2027/01/01/american-express-drops-all-overseas-banyan-tree-hotels-from-plat-stay/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "信用卡",
+      "source": "The MileLion",
+      "title": "新加坡Amex Platinum Credit Card 2027年取消S$200服飾餐飲折抵及區域高爾夫權益，據媒體向發卡方確認",
+      "url": "https://milelion.com/2027/01/01/amex-platinum-credit-card-axes-s200-fashion-dining-credit-and-golf-benefit/"
+    },
     {
       "date": "2027-01-01",
       "category": "航空",
@@ -357,13 +378,6 @@
       "source": "AeroRoutes 班表",
       "title": "山東航空預排 2027/1/27 起濟南經廈門飛河內，737-800 每日 1 班 SC8409／8410",
       "url": "https://www.aeroroutes.com/eng/261231-sc1q27xmnhan"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "機隊",
-      "source": "AeroRoutes 班表",
-      "title": "泰航 777-200ER 預排最後一日延至 2027/1/1，曼谷－桃園 TG632／633；後續暫無該機型班表",
-      "url": "https://www.aeroroutes.com/eng/261231-tgjan27772"
     },
     {
       "date": "2026-12-31",
