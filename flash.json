@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:01:00+08:00",
+  "updated_at": "2027-01-01T08:01:55+08:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -40,8 +40,8 @@
       "date": "2026-12-31",
       "category": "機場",
       "source": "聯合報",
-      "title": "桃園機場第二航廈C8、C9登機門間全家便利商店元旦營運，24小時開放、逾700款商品，為全台首間出境管制區便利商店",
-      "url": "https://udn.com/news/story/7270/9973711"
+      "title": "桃園機場第二航廈C8、C9登機門間全家便利商店12/31正式開幕，24小時營業、逾700款商品，為全台首間出境管制區便利商店",
+      "url": "https://travel.udn.com/travel/story/7934/9973711"
     },
     {
       "date": "2026-12-31",
@@ -88,9 +88,9 @@
     {
       "date": "2026-12-31",
       "category": "機隊",
-      "source": "Khaleej Times（引述阿提哈德航空）",
+      "source": "阿提哈德航空",
       "title": "阿提哈德12/31接收A350-1000，機隊達150架；2026年引進27架（12架廣體、14架窄體、1架貨機），第四季占20架，全年新增15個航點",
-      "url": "https://www.khaleejtimes.com/business/aviation/etihad-airways-fleet-2026-expansion-150-aircraft"
+      "url": "https://www.etihad.com/en-ae/news/etihad-airways-welcomes-a350-1000-marking-record-fleet-expansion-in-2026-growing-fleet-to-150-aircraft"
     },
     {
       "date": "2026-12-31",
@@ -357,6 +357,13 @@
       "source": "AeroRoutes 班表",
       "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
       "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "信用卡",
+      "source": "Doctor of Credit（讀者回報）",
+      "title": "Amex Delta 聯名卡據報12/30擴大指定無終身限制字樣開卡禮，個人卡最高12.5萬哩、商務卡最高15萬哩，須登入確認個人條款",
+      "url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/"
     },
     {
       "date": "2026-12-30",
