@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T17:05:18+08:00",
+  "updated_at": "2027-01-01T18:07:08+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航線",
+      "source": "AeroRoutes 班表",
+      "title": "大韓航空2027/4/17–5/29及9/4–10/30仁川－伊斯坦堡預排由每週7增至8班，新增週六KE953／954由787-9執飛",
+      "url": "https://www.aeroroutes.com/eng/270101-kens27ist"
+    },
     {
       "date": "2027-01-01",
       "category": "航空",
