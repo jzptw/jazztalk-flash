@@ -3,6 +3,13 @@
   "items": [
     {
       "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "Reuters、CBS News",
+      "title": "古巴航班異動：美航預計1/2恢復古巴航班，西南航空最新據報取消至1/4；Air Europa亦取消至1/4，部分飛越古巴空域的航班已恢復",
+      "url": "https://www.reuters.com/world/americas/airlines-suspend-flights-cuba-following-us-military-strikes-2026-12-30/"
+    },
+    {
+      "date": "2027-01-01",
       "category": "航空營運",
       "source": "Reuters（引述交易所公告）",
       "title": "印度 SpiceJet 再延財報：2026 年第二季財報改至 2027/1/30 前公布，定期航班仍停飛至 1/21，擬募資最高 550 億印度盧比",
@@ -245,13 +252,6 @@
       "source": "AeroRoutes 班表",
       "title": "奧地利航空移除原訂 2027/3/28 起維也納－阿利坎特每週 2 班及巴勒摩每週 3 班",
       "url": "https://www.aeroroutes.com/eng/261230-osns27eu"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "航班異動",
-      "source": "Reuters、FAA、新華社",
-      "title": "古巴航班後續：巴拿馬航空 12/30 復飛哈瓦那，美航及西南航空預計 1/2 復飛；美國 FAA 古巴東部空域限制延至台北 1/2 03:00，EASA 避航建議至 1/4",
-      "url": "https://www.reuters.com/business/aerospace-defense/american-commercial-jets-fly-over-cuba-en-route-jamaica-first-since-military-2026-12-30/"
     },
     {
       "date": "2026-12-31",
