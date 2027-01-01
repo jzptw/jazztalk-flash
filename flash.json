@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T08:01:55+08:00",
+  "updated_at": "2027-01-01T09:05:20+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "交通",
+      "source": "Southwest Airlines",
+      "title": "南加州元旦風雨：西南航空1/1往返洛杉磯等7座機場可於原旅行日14天內免票差改搭；聯合航空亦有12/30–1/1洪水豁免",
+      "url": "https://www.southwest.com/travel-advisory/"
+    },
     {
       "date": "2027-01-01",
       "category": "航班異動",
@@ -42,6 +49,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機場",
+      "source": "SabreTN",
+      "title": "Sabre 12/31轉知長榮、立榮、華信及廈航廈門轉場：2027/1/21起改用翔安國際機場，高崎機場同步關閉，XMN代碼不變（航空公司及機場公告交叉確認）",
+      "url": "https://sabretn.com.tw/news/FlightList_Airline"
     },
     {
       "date": "2026-12-31",
