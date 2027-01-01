@@ -1,6 +1,27 @@
 {
-  "updated_at": "2027-01-02T01:08:43+08:00",
+  "updated_at": "2027-01-02T02:08:03+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "Men's Journal（引述FlightAware）、ABC7、西南航空",
+      "title": "美國元旦截至美東09:32共810班延誤、147班取消（全原因）；南加州風雨影響LAX等機場，西南航空7座機場合資格旅客可於原旅行日14天內免票差改搭",
+      "url": "https://www.mensjournal.com/travel/more-than-800-u-s-flights-delayed-on-new-years-day-as-storms-hit-lax"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "中央社、Aviation Wire（引述航司）",
+      "title": "日本元旦大雪：日航55班、全日空69班國內線取消，合計124班、逾7,400人受影響；全日空1/2已預先取消10班，日航14座機場可能受影響",
+      "url": "https://www.cna.com.tw/news/aopl/202701010219.aspx"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "美聯社、Guernsey Press、Sortir à Paris",
+      "title": "風暴Éric元旦影響巴黎、南特、布雷斯特及雷恩航班，法國西北部部分鐵路停駛；根西島機場當地14:00重開，奧爾德尼機場全日關閉",
+      "url": "https://apnews.com/article/storm-eric-france-traveling-disruptions-82bd918d4b1ea3d48fbde3b9c8cbe663"
+    },
     {
       "date": "2027-01-01",
       "category": "美卡",
@@ -28,13 +49,6 @@
       "source": "One Mile at a Time（媒體報價）",
       "title": "Miles & More 1月Bundle&Go買哩再推最高60%加贈，美國帳戶US$3,160得24萬哩，每哩1.32美分，台北2/1 06:59截止",
       "url": "https://onemileatatime.com/deals/buy-lufthansa-miles/"
-    },
-    {
-      "date": "2027-01-01",
-      "category": "航空",
-      "source": "Sortir à Paris",
-      "title": "法國風暴Éric元旦造成巴黎戴高樂、奧利機場延誤及部分航班取消，法航往返布雷斯特、南特等航班受影響，兩座機場維持開放（媒體引述民航主管機關）",
-      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362786-tempete-eric-vols-annules-et-retards-a-roissy-et-orly-ce-vendredi-1er-janvier"
     },
     {
       "date": "2027-01-01",
@@ -143,13 +157,6 @@
     },
     {
       "date": "2027-01-01",
-      "category": "交通",
-      "source": "Southwest Airlines",
-      "title": "南加州元旦風雨：西南航空1/1往返洛杉磯等7座機場可於原旅行日14天內免票差改搭；聯合航空亦有12/30–1/1洪水豁免",
-      "url": "https://www.southwest.com/travel-advisory/"
-    },
-    {
-      "date": "2027-01-01",
       "category": "航班異動",
       "source": "Reuters／Copa Airlines（媒體引述）",
       "title": "古巴航班異動：Copa 12/30恢復巴拿馬－哈瓦那日間航班，美航預計1/2復航，西南航空官方確認取消至1/4、同日再更新，Air Europa亦取消至1/4",
@@ -168,13 +175,6 @@
       "source": "Reuters、美國 FAA",
       "title": "美國 FAA 與 Air Space Intelligence 簽訂航管科技協議，獲無須預付費用的認股權；媒體稱最高可取得 10% 股權，FMDS 預計 2027 年底可運作",
       "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
-    },
-    {
-      "date": "2027-01-01",
-      "category": "航班異動",
-      "source": "日本航空、JR北海道",
-      "title": "日本元旦降雪：日航1/1台北04:00公告北海道9座機場部分航班受影響；新千歲機場快速列車每小時減少1至2班、末班提前，指定日航國內線可免手續費退改",
-      "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
     },
     {
       "date": "2027-01-01",
