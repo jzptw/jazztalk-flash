@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T21:08:25+08:00",
+  "updated_at": "2027-01-01T22:04:13+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "View from the Wing（論壇實測）",
+      "title": "星宇透過Atmos Rewards兌換的部分獎勵機票據報誤入可兌換點數，可能涉及票號資料傳輸；官方規則不給可兌換點數，已有人工更正案例",
+      "url": "https://viewfromthewing.com/alaska-airlines-flyers-are-earning-miles-on-tickets-booked-with-points-because-the-airline-thinks-they-paid-cash/"
+    },
     {
       "date": "2027-01-01",
       "category": "航班異動",
@@ -147,6 +154,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "土耳其航空 KAP 重大訊息",
+      "title": "土耳其航空台北12/31公告將25架A350-900確定訂單改為A350-1000，另將10架購買權轉為A350F確定訂單，兩型累計訂購40及15架",
+      "url": "https://www.kap.org.tr/tr/Bildirim/1719744"
     },
     {
       "date": "2026-12-31",
