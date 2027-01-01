@@ -1,19 +1,26 @@
 {
-  "updated_at": "2027-01-02T04:04:18+08:00",
+  "updated_at": "2027-01-02T05:02:58+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "Financial News（引述韓國官方運航資料）",
+      "title": "濟州機場元旦強風及降雪：截至台北15:00含預先取消共110班（國內106、國際4），另75班延誤，逾3,000名出發旅客訂位受影響",
+      "url": "https://www.fnnews.com/news/202701011639480151"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "FOX5 Vegas（引述FlightAware）、FAA",
+      "title": "拉斯維加斯元旦強風：截至台北1/2 03:00共116班取消、293班延誤；FAA抵達航班地面延誤平均274分鐘，管制結束時間可能調整",
+      "url": "https://www.fox5vegas.com/2027/01/01/faa-issues-ground-delay-las-vegas-airport-due-high-winds/"
+    },
     {
       "date": "2027-01-01",
       "category": "美卡",
       "source": "Doctor of Credit、Offer.love（指定帳戶回報）",
       "title": "Citi Offers元旦更新：捷藍航空單筆滿US$300回饋US$50、Sixt滿US$200回饋US$20、Turo滿US$150回饋US$25至2/28；Uber滿US$20回饋US$10至1/31，須先登錄",
       "url": "https://www.doctorofcredit.com/citi-offers-save-on-starbucks-uber-best-buy-kroger-shell-jetblue-sixt-turbotax-dish-and-more/"
-    },
-    {
-      "date": "2027-01-01",
-      "category": "航班異動",
-      "source": "美國 FAA",
-      "title": "拉斯維加斯機場元旦因強風實施抵達航班地面延誤計畫，FAA公告平均延誤274分鐘，計畫至台北1/2 15:59；洛杉磯及聖地牙哥仍可能實施流量管制",
-      "url": "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=01012027&gdp=129346&gstop=-1&number=57"
     },
     {
       "date": "2027-01-01",
