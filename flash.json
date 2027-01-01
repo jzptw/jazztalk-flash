@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-01T18:07:08+08:00",
+  "updated_at": "2027-01-01T19:07:09+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航空",
+      "source": "AeroRoutes",
+      "title": "烏茲別克航空塔什干－倫敦蓋特威克每週一班航線預排2027/2/7–3/14暫停，1月由A320neo每週日執飛HY203／204",
+      "url": "https://www.aeroroutes.com/eng/270101-hy1q27lgw"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "Mainly Miles",
+      "title": "新加坡Kris+自1/1將Esso加油哩程回饋由每S$1累積2哩降至0.5哩（App實測），減幅75%",
+      "url": "https://mainlymiles.com/2027/01/01/kris-cuts-esso-earn-rate-back-to-0-5-mpd-again/"
+    },
     {
       "date": "2027-01-01",
       "category": "航線",
@@ -455,6 +469,13 @@
       "source": "AeroRoutes 班表",
       "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
       "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航空",
+      "source": "Malaysia Airlines",
+      "title": "馬航12/30公告元旦行動電源新規：每人限2個、每個最高100Wh，禁止託運、置於上方行李櫃及機上使用或充電",
+      "url": "https://www.malaysiaairlines.com/hq/en/mh-media-centre/important-for-you/power-bank-flight-restrictions.html"
     },
     {
       "date": "2026-12-30",
