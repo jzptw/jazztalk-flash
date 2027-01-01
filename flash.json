@@ -1,6 +1,34 @@
 {
-  "updated_at": "2027-01-02T00:02:58+08:00",
+  "updated_at": "2027-01-02T01:08:43+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "美卡",
+      "source": "Doctor of Credit（持卡人回報）",
+      "title": "Chase Aeroplan聯名卡Pay Yourself Back據報延續至2027/12/31，旅遊消費每點折抵1.25美分、年度上限20萬點（US$2,500）",
+      "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "美卡",
+      "source": "Doctor of Credit",
+      "title": "Chase Sapphire Reserve第一季Pay Yourself Back多數指定消費由每點1.15降至1.10美分，年費仍1.25美分，指定慈善捐款1.50美分",
+      "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-1-10-pay-yourself-back-categories-grocery-dining-gas-more-q1-2027/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "One Mile at a Time、Frequent Flyer Bonuses",
+      "title": "Flying Blue 1月指定獎勵票75折，歐洲往北京及大阪商務艙單程63,750哩起，1/31前訂、6/30前搭乘，稅費另計",
+      "url": "https://onemileatatime.com/deals/flying-blue-promo-rewards/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "One Mile at a Time（媒體報價）",
+      "title": "Miles & More 1月Bundle&Go買哩再推最高60%加贈，美國帳戶US$3,160得24萬哩，每哩1.32美分，台北2/1 06:59截止",
+      "url": "https://onemileatatime.com/deals/buy-lufthansa-miles/"
+    },
     {
       "date": "2027-01-01",
       "category": "航空",
