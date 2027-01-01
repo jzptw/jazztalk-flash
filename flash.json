@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-02T02:08:03+08:00",
+  "updated_at": "2027-01-02T03:07:57+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "航班異動",
+      "source": "美國 FAA",
+      "title": "拉斯維加斯機場元旦因強風實施抵達航班地面延誤計畫，FAA公告平均延誤274分鐘，計畫至台北1/2 15:59；洛杉磯及聖地牙哥仍可能實施流量管制",
+      "url": "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=01012027&gdp=129346&gstop=-1&number=57"
+    },
     {
       "date": "2027-01-01",
       "category": "航班異動",
