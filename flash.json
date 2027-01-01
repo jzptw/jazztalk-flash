@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:08:40+08:00",
+  "updated_at": "2027-01-01T11:07:30+08:00",
   "items": [
     {
       "date": "2027-01-01",
@@ -392,6 +392,13 @@
       "source": "AeroRoutes 班表",
       "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
       "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航空",
+      "source": "阿富汗政府新聞中心",
+      "title": "阿富汗 Ariana Afghan Airlines 購入3架737-300F貨機，12/29舉行啟用儀式、12/30官方確認投入營運；每架載重約17公噸",
+      "url": "https://gmic.gov.af/en/news_details/338"
     },
     {
       "date": "2026-12-30",
