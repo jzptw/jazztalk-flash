@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T14:02:17+08:00",
+  "updated_at": "2027-01-01T15:00:56+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "Mainly Miles",
+      "title": "新加坡 Kris+ 預告 1/15–31 Audio House 實體店每消費 S$1 累積 8 哩、不設上限，搭配合資格信用卡最高 12 哩；完整活動條款待公布",
+      "url": "https://mainlymiles.com/2027/01/01/earn-up-to-12-mpd-at-audio-house-with-kris-from-15-january/"
+    },
     {
       "date": "2027-01-01",
       "category": "航空",
@@ -420,6 +427,13 @@
       "source": "AeroRoutes 班表",
       "title": "ITA 航空 2027/1/15 起羅馬－德里由每週 7 增至 9 班，部分週次達 10 班，A330-900 執飛",
       "url": "https://www.aeroroutes.com/eng/261230-az1q27del"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "航班",
+      "source": "AeroRoutes",
+      "title": "西捷航空 2027/1/11–4/24 最新班表較11月申報減少約1,842班（3.1%），溫哥華往檀香山及茂宜島亦減班",
+      "url": "https://www.aeroroutes.com/eng/261229-ws1q27"
     },
     {
       "date": "2026-12-30",
