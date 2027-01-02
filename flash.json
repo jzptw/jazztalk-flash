@@ -1,19 +1,40 @@
 {
-  "updated_at": "2027-01-02T13:06:18+08:00",
+  "updated_at": "2027-01-02T14:06:03+08:00",
   "items": [
     {
       "date": "2027-01-02",
       "category": "航班異動",
-      "source": "Reuters（引述杜拜機場）、阿聯酋航空官方公告",
-      "title": "杜拜機場確認阿聯酋暫時局部關閉領空，DXB及DWC部分航班延誤或取消；阿聯酋航空暫停杜拜出發航班報到，通知旅客暫勿前往機場",
-      "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
+      "source": "印度時報",
+      "title": "中東空域異動：印度航空逾10班長程航班據航班追蹤資料改降歐洲機場，印度航空及IndiGo均發出國際航班延誤、改道或取消提醒",
+      "url": "https://timesofindia.indiatimes.com/india/west-asia-crisis-multiple-air-india-long-hauls-diverting-flights-to-via-region-to-be-impacted/articleshow/137239586.cms"
     },
     {
       "date": "2027-01-02",
       "category": "航班異動",
-      "source": "FlightStats、鉅聞天下（航班追蹤資料）",
-      "title": "阿聯酋航空1/2杜拜－桃園EK366一度預估延誤2小時30分出發，台北預估17:33抵達；各航班追蹤平台時間不一致，實際起降待確認",
-      "url": "https://www.flightstats.com/v2/flight-tracker/EK/366?date=2&flightId=1428125518&month=1&year=2027"
+      "source": "印度時報",
+      "title": "瑞士航空證實暫停特拉維夫及貝魯特航班至1/4，LX256及LX222兩班共85名旅客已安全改降雅典",
+      "url": "https://timesofindia.indiatimes.com/india/west-asia-crisis-multiple-air-india-long-hauls-diverting-flights-to-via-region-to-be-impacted/articleshow/137239586.cms"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "JetBlue",
+      "title": "捷藍航空佛州事故後公布退改票豁免，1/1前購買的1/1往返羅德岱堡自營航班可免手續費及票差改至1/5前搭乘，或原付款方式退款",
+      "url": "https://www.jetblue.com/travel-alerts"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "Emirates",
+      "title": "阿聯酋航空1/2台北12:31官方更新：杜拜出發航班逐步恢復，但報到仍暫停，已取消23班含河內、雪梨及墨爾本航班，旅客暫勿前往機場",
+      "url": "https://www.emirates.com/english/help/travel-updates/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "AirNav Radar",
+      "title": "阿聯酋航空1/2杜拜－桃園EK366據航班追蹤資料於當地07:56起飛、較表定晚4小時16分，台北預估19:18抵達（資料截至12:11）",
+      "url": "https://www.airnavradar.com/data/flights/EK366"
     },
     {
       "date": "2027-01-02",
