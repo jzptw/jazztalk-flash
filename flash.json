@@ -1,12 +1,33 @@
 {
-  "updated_at": "2027-01-02T16:03:05+08:00",
+  "updated_at": "2027-01-02T17:03:32+08:00",
   "items": [
     {
       "date": "2027-01-02",
-      "category": "機場營運",
-      "source": "FNN",
-      "title": "日航羽田機場1/2行李託運系統故障，國內線部分延誤及取消、報到櫃台排長隊，復原時間尚未公布（日本時間16:05報導）",
-      "url": "https://www.fnn.jp/articles/-/1181831"
+      "category": "航空",
+      "source": "Aviation Wire",
+      "title": "日航羽田機場1/2行李搬運系統已於日本時間14:15恢復，國內線12班取消、3,154人受影響，另29班延誤；日航確認非網路攻擊",
+      "url": "https://www.aviationwire.jp/archives/357736"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "Emirates",
+      "title": "阿聯酋航空1/2台北16:25官方取消名單擴至88班（44組來回），新增倫敦、巴黎、蘇黎世等航線，1/3另取消巴林2班；受影響旅客可查詢改訂或退款",
+      "url": "https://www.emirates.com/english/help/travel-updates/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "梅花新聞網",
+      "title": "星宇航空1/2台北－布拉格JX101受中東空域限制影響，據航班追蹤資料改道繞飛，航司尚未公布後續歐洲航班調整",
+      "url": "https://www.i-meihua.com/Article/Detail/61915"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "Arab News",
+      "title": "沙烏地航空宣布暫停往返科威特、阿布達比、杜拜、多哈及巴林航班至當地1/3上午08:00（台北13:00）",
+      "url": "https://www.arabnews.com/middle-east/regional-airlines-adjust-flight-schedules-amid-us-israel-war-on-iran-3018548"
     },
     {
       "date": "2027-01-02",
@@ -28,13 +49,6 @@
       "source": "Business Upturn（引述IndiGo）",
       "title": "IndiGo因中東空域限制取消往返阿聯酋、科威特、巴林及多哈航班至1/3印度時間02:00，受影響旅客可全額退款或改搭後續航班",
       "url": "https://businessupturn.com/sectors/aviation/indigo-cancels-flights-to-kuwait-bahrain-doha-and-uae-until-2-am-tomorrow-amid-airspace-restrictions/"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航班異動",
-      "source": "The National（引述航司）、Gulf News",
-      "title": "阿聯酋航空1/2台北約14:15恢復杜拜出發航班報到，取消航班增至58班（29組來回），含曼谷、雪梨、墨爾本及休士頓，旅客出發前須確認航班",
-      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
     },
     {
       "date": "2027-01-02",
