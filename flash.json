@@ -1,6 +1,27 @@
 {
-  "updated_at": "2027-01-02T09:08:10+08:00",
+  "updated_at": "2027-01-02T10:04:31+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "Paddle Your Own Kanoo",
+      "title": "杜拜國際機場1/2清晨因飛彈警報據報暫停起降、短暫重開後再受影響，部分抵達航班改降其他機場；復航狀態待確認",
+      "url": "https://www.paddleyourownkanoo.com/2027/01/02/dubai-international-airport-grounds-all-planes-after-uae-targeted-by-iranian-missiles/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "旅遊",
+      "source": "美國駐阿聯酋使館",
+      "title": "美國1/2將阿聯酋旅遊警示升至第四級（不要前往），英國亦自1/1建議避免非必要赴阿聯酋及卡達旅行",
+      "url": "https://ae.usembassy.gov/travel-advisory-united-arab-emirates-2/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "飛安",
+      "source": "WSVN",
+      "title": "捷藍B6 1784 A320於美東1/1以前起落架未放下狀態降落，141人疏散、5名旅客送醫；羅德岱堡機場已重開南跑道，北跑道仍關閉",
+      "url": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/"
+    },
     {
       "date": "2027-01-02",
       "category": "航空",
@@ -9,11 +30,25 @@
       "url": "https://www.intellinews.com/iran-halts-all-flights-at-main-tehran-airport-shuts-airspace/"
     },
     {
-      "date": "2027-01-02",
-      "category": "飛安",
-      "source": "Reuters",
-      "title": "捷藍B6 1784卡塔赫納－羅德岱堡A320於美東1/1以前起落架未放下狀態降落並滑出跑道部分範圍，135名旅客、6名機組員疏散，5名旅客送醫，FAA調查",
-      "url": "https://www.reuters.com/business/aerospace-defense/jetblue-flight-lands-florida-with-nose-gear-up-2027-01-01/"
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "Bilt Rewards",
+      "title": "Bilt官方1/1更新確認轉換凱悅點數已由1:1改為4:3，1萬點僅可換7,500點，Blue會員最低轉2,000點",
+      "url": "https://www.bilt.com/learn/transfer-bilt-points-to-hyatt"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "美卡",
+      "source": "One Mile at a Time",
+      "title": "Chase Freedom Flex第一季指定超市（不含Walmart及Target）與串流服務消費享5倍點數，合計US$1,500上限，3/14前登錄、3/31前消費",
+      "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-freedom-flex-bonus-categories/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航空",
+      "source": "日本航空",
+      "title": "日本航空執行長元旦致詞重申2027年導入737 MAX 8、開航成田－鳳凰城及ZIPAIR成田－多倫多，持續推進機隊更新與北美航網",
+      "url": "https://www.jal.com/ja-jp/about/new_year/"
     },
     {
       "date": "2027-01-01",
@@ -322,13 +357,6 @@
       "source": "AirAsia 官方",
       "title": "亞航2027年配合馬來西亞節慶補貼提供逾15萬席，西馬飛沙巴、砂拉越及納閩單程基本票價最高RM499，限馬國公民，1/1 10:00開賣",
       "url": "https://newsroom.airasia.com/news/airasia-continues-to-support-affordable-festive-travel-through-governments-flight-subsidy-initiative-with-more-than-150000-fare-capped-seats-for-malaysians"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "票務異動",
-      "source": "Loganair 官方",
-      "title": "英國跨年冰雪：Loganair往返希斯洛等11座指定機場、當地12/31 16:00至1/1 15:00航班，可改搭原旅行日14天內航班免改票費及票差",
-      "url": "https://www.loganair.co.uk/news/weather-warning-yellow-weather-warning/"
     },
     {
       "date": "2026-12-31",
