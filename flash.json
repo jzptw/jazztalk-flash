@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-02T12:01:48+08:00",
+  "updated_at": "2027-01-02T13:06:18+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "Reuters（引述杜拜機場）、阿聯酋航空官方公告",
+      "title": "杜拜機場確認阿聯酋暫時局部關閉領空，DXB及DWC部分航班延誤或取消；阿聯酋航空暫停杜拜出發航班報到，通知旅客暫勿前往機場",
+      "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
+    },
     {
       "date": "2027-01-02",
       "category": "航班異動",
@@ -28,13 +35,6 @@
       "source": "Men's Journal",
       "title": "捷藍B6 1784事故更新：涉事A320（N536JB）亦為2005年洛杉磯前輪轉向異常緊急降落的同一架客機；本次141人疏散、5人送醫，兩起原因是否相關尚未確認",
       "url": "https://www.mensjournal.com/news/jetblue-fort-lauderdale-plane-same-jet-2005-lax-landing"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航空",
-      "source": "Paddle Your Own Kanoo",
-      "title": "杜拜國際機場1/2清晨因飛彈警報據報暫停起降、短暫重開後再受影響，部分抵達航班改降其他機場；復航狀態待確認",
-      "url": "https://www.paddleyourownkanoo.com/2027/01/02/dubai-international-airport-grounds-all-planes-after-uae-targeted-by-iranian-missiles/"
     },
     {
       "date": "2027-01-02",
@@ -137,8 +137,8 @@
     {
       "date": "2027-01-01",
       "category": "哩程",
-      "source": "One Mile at a Time、Frequent Flyer Bonuses",
-      "title": "Flying Blue 1月指定獎勵票75折，歐洲往北京及大阪商務艙單程63,750哩起，1/31前訂、6/30前搭乘，稅費另計",
+      "source": "One Mile at a Time、Mainly Miles（媒體整理）",
+      "title": "Flying Blue 1月獎勵票指定航線最高5折，歐洲往北京及大阪商務艙63,750哩、新加坡及曼谷往歐洲豪經艙37,500哩、香港往歐洲經濟艙22,500哩起，1/31前訂、6/30前搭乘，稅費另計",
       "url": "https://onemileatatime.com/deals/flying-blue-promo-rewards/"
     },
     {
@@ -287,6 +287,20 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "飛安",
+      "source": "ABC News（引述NTSB及聯合航空）",
+      "title": "聯合航空UA2496芝加哥－多倫多航班滑行時旅客電子充電裝置起火，1人燒傷送醫、旅客改搭其他客機；NTSB啟動危險物品調查，預計30天內公布初報",
+      "url": "https://abcnews.com/GMA/News/united-passenger-burned-electronic-device-aboard-plane/story?id=139264619"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航班異動",
+      "source": "CBS News（引述美國航空）",
+      "title": "美國航空恢復飛越古巴大部分領空，12/30逾80班通過該空域；往返古巴本身的航班當時仍暫停，關塔那摩及哈瓦那附近部分空域仍受限制",
+      "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/"
     },
     {
       "date": "2026-12-31",
