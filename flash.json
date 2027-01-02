@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-02T08:07:00+08:00",
+  "updated_at": "2027-01-02T09:08:10+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "IntelliNews",
+      "title": "中東戰事再起：以色列暫停所有民航機場營運，伊朗及伊拉克關閉領空；德黑蘭主要國際機場停飛至另行通知，波斯灣轉機航班面臨繞飛及延誤",
+      "url": "https://www.intellinews.com/iran-halts-all-flights-at-main-tehran-airport-shuts-airspace/"
+    },
     {
       "date": "2027-01-02",
       "category": "飛安",
