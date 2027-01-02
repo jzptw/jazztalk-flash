@@ -1,6 +1,69 @@
 {
-  "updated_at": "2027-01-02T18:05:55+08:00",
+  "updated_at": "2027-01-02T19:11:37+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "中央社（引述星宇、華航、長榮）",
+      "title": "星宇證實1/1出發的台北－布拉格JX101避開伊朗周邊空域，將視情勢調整航路及增加備用油料；華航、長榮1/2表示航班目前未受影響",
+      "url": "https://www.cna.com.tw/news/ahel/202701020167.aspx"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "Reuters（引述法國航空）",
+      "title": "法國航空1/2宣布暫停往返杜拜、特拉維夫及貝魯特所有航班兩天，原已暫停的利雅德航線仍停飛至2月底",
+      "url": "https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-following-new-iran-strikes-2027-01-02/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "ILoveQatar（引述卡達航空）",
+      "title": "卡達航空1/2更新：取消伊拉克、科威特、巴林、大馬士革、安曼及貝魯特航班，1/2至1/4另取消9班歐美航班；受影響旅客可改至原旅行日後14天內或退未使用票款（依條款）",
+      "url": "https://www.iloveqatar.net/news/travel/qatar-airways-flight-delays-cancellations-doha-january-2027"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "The National（引述阿提哈德）",
+      "title": "阿提哈德1/2取消阿布達比往返喀比、清邁、貝魯特、安曼、科威特、喀布爾及大馬士革航班，再增羅馬、馬德里、莫斯科及巴林，特拉維夫1/2至1/3全數取消",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "The National（引述漢莎集團）",
+      "title": "漢莎航空集團因中東局勢暫停往返杜拜、特拉維夫、貝魯特、安曼、艾比爾及巴格達航班至1/4（含當日）",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "The National（引述英國航空）",
+      "title": "英國航空因中東局勢取消1/2倫敦飛杜拜航班及1/2至1/3杜拜返回倫敦航班",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "The National（引述Akasa Air）",
+      "title": "印度Akasa Air取消1/2所有中東航班，涉及阿布達比、多哈往返印度5城共8班，可免費改訂或原付款方式退款",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "The National（引述埃及航空）",
+      "title": "埃及航空暫停科威特、艾比爾、巴格達、大馬士革、安曼及貝魯特航班至另行通知，阿布達比、杜拜、達曼、利雅德及沙迦航班暫時維持營運",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "客艙",
+      "source": "One Mile at a Time（媒體分析）",
+      "title": "Starlink機上網路成本：媒體引述Jefferies估計737-800安裝約US$50萬、每月服務費US$1.5萬，OMAAT推算平均每位旅客每航段約US$0.75至1.50",
+      "url": "https://onemileatatime.com/insights/starlink-airlines-economics/"
+    },
     {
       "date": "2027-01-02",
       "category": "航空",
@@ -25,16 +88,9 @@
     {
       "date": "2027-01-02",
       "category": "航空",
-      "source": "梅花新聞網",
-      "title": "星宇航空1/2台北－布拉格JX101受中東空域限制影響，據航班追蹤資料改道繞飛，航司尚未公布後續歐洲航班調整",
-      "url": "https://www.i-meihua.com/Article/Detail/61915"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航空",
-      "source": "Arab News",
-      "title": "沙烏地航空宣布暫停往返科威特、阿布達比、杜拜、多哈及巴林航班至當地1/3上午08:00（台北13:00）",
-      "url": "https://www.arabnews.com/middle-east/regional-airlines-adjust-flight-schedules-amid-us-israel-war-on-iran-3018548"
+      "source": "Saudia 官方",
+      "title": "沙烏地航空宣布暫停往返科威特、阿布達比、杜拜、多哈及巴林航班至1/3 08:00 GMT（沙烏地11:00、台北16:00）",
+      "url": "https://www.saudia.com/en-SA/travel-updates/latest"
     },
     {
       "date": "2027-01-02",
@@ -46,23 +102,9 @@
     {
       "date": "2027-01-02",
       "category": "航班異動",
-      "source": "The Peninsula",
-      "title": "卡達航空1/2發聲明，因應中東局勢與主管機關密切協調，提醒多哈出發及轉機旅客先確認航班狀態，未宣布全面停飛",
-      "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-airways-issues-statement-to-passengers"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航班異動",
       "source": "Business Upturn（引述IndiGo）",
       "title": "IndiGo因中東空域限制取消往返阿聯酋、科威特、巴林及多哈航班至1/3印度時間02:00，受影響旅客可全額退款或改搭後續航班",
       "url": "https://businessupturn.com/sectors/aviation/indigo-cancels-flights-to-kuwait-bahrain-doha-and-uae-until-2-am-tomorrow-amid-airspace-restrictions/"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航班異動",
-      "source": "Etihad Airways",
-      "title": "阿提哈德1/2官方取消阿布達比往返喀比、清邁、貝魯特、安曼、科威特及大馬士革共12班，特拉維夫航線1/2至1/3全數取消",
-      "url": "https://www.etihad.com/en-my/manage/flight-status"
     },
     {
       "date": "2027-01-02",
@@ -147,6 +189,27 @@
       "source": "IntelliNews",
       "title": "中東戰事再起：以色列暫停所有民航機場營運，伊朗及伊拉克關閉領空；德黑蘭主要國際機場停飛至另行通知，波斯灣轉機航班面臨繞飛及延誤",
       "url": "https://www.intellinews.com/iran-halts-all-flights-at-main-tehran-airport-shuts-airspace/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "飯店",
+      "source": "Hyatt 官方條款",
+      "title": "凱悅2027會籍里程碑新制1/1正式生效，10晚或2萬基本點起可選獎勵，每10晚至150晚另有獎勵，合資格獎勵可於同筆訂房合併使用",
+      "url": "https://www.hyatt.com/help/terms/world-of-hyatt-updates"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "飯店",
+      "source": "GHA DISCOVERY（官網核實）",
+      "title": "GHA DISCOVERY App訂房每次合資格住宿額外贈D$5優惠延至2027/3/31，訂房及入住均須於活動期間完成",
+      "url": "https://www.ghadiscovery.com/promotions"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "飯店",
+      "source": "The Travel Signal（條款與台中勤美洲際公告交叉確認）",
+      "title": "IHG One Rewards第一季雙倍基本點數活動1/1正式開始，會員登錄後於3/31前完成第二次及後續合資格付費住宿即可獲雙倍點數、不設上限",
+      "url": "https://thetravelsignal.com/s/begins-today-ihg-one-rewards-double-points-january-1-march-31-2027"
     },
     {
       "date": "2027-01-01",
@@ -413,6 +476,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "機隊",
+      "source": "One Mile at a Time（冰島航空交易所公告交叉確認）",
+      "title": "冰島航空12/30行使4架A321XLR購買權，確定訂單由13增至17架、仍有4架購買權，首架2029年入列、新增4架預計2031至2032年交付（12/31媒體報導）",
+      "url": "https://onemileatatime.com/news/icelandair-airbus-a321xlr/"
     },
     {
       "date": "2026-12-31",
