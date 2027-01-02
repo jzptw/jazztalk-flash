@@ -1,6 +1,27 @@
 {
-  "updated_at": "2027-01-02T15:06:28+08:00",
+  "updated_at": "2027-01-02T16:03:05+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "機場營運",
+      "source": "FNN",
+      "title": "日航羽田機場1/2行李託運系統故障，國內線部分延誤及取消、報到櫃台排長隊，復原時間尚未公布（日本時間16:05報導）",
+      "url": "https://www.fnn.jp/articles/-/1181831"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "FNN",
+      "title": "日本大雪1/2再擴大：日航取消62班、全日空36班，合計98班、約9,350人受影響，日本海側大雪預計持續至1/3（日本時間16:05報導）",
+      "url": "https://www.fnn.jp/articles/-/1181831"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "The Peninsula",
+      "title": "卡達航空1/2發聲明，因應中東局勢與主管機關密切協調，提醒多哈出發及轉機旅客先確認航班狀態，未宣布全面停飛",
+      "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-airways-issues-statement-to-passengers"
+    },
     {
       "date": "2027-01-02",
       "category": "航班異動",
@@ -108,6 +129,20 @@
     },
     {
       "date": "2027-01-01",
+      "category": "機場",
+      "source": "記者新聞網",
+      "title": "星宇航空高雄貴賓室1/1正式啟用，餐飲由四季餐飲主廚團隊規劃，提供6道使用南台灣在地食材的料理",
+      "url": "https://newsdaily.tw/news/xdyr6yxz1w9"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "旅客權益",
+      "source": "Peach Aviation",
+      "title": "樂桃航空大雪退改票措施：新千歲12/31至1/2、仙台1/1至1/2合資格國內線可免手續費改搭或退款",
+      "url": "https://www.flypeach.com/news/heavy-snow"
+    },
+    {
+      "date": "2027-01-01",
       "category": "哩程",
       "source": "Bilt Rewards",
       "title": "Bilt官方1/1更新確認轉換凱悅點數已由1:1改為4:3，1萬點僅可換7,500點，Blue會員最低轉2,000點",
@@ -161,13 +196,6 @@
       "source": "Men's Journal（引述FlightAware）、ABC7、西南航空",
       "title": "美國元旦截至美東09:32共810班延誤、147班取消（全原因）；南加州風雨影響LAX等機場，西南航空7座機場合資格旅客可於原旅行日14天內免票差改搭",
       "url": "https://www.mensjournal.com/travel/more-than-800-u-s-flights-delayed-on-new-years-day-as-storms-hit-lax"
-    },
-    {
-      "date": "2027-01-01",
-      "category": "航班異動",
-      "source": "中央社、Aviation Wire（引述航司）",
-      "title": "日本元旦大雪：日航55班、全日空69班國內線取消，合計124班、逾7,400人受影響；全日空1/2已預先取消10班，日航14座機場可能受影響",
-      "url": "https://www.cna.com.tw/news/aopl/202701010219.aspx"
     },
     {
       "date": "2027-01-01",
