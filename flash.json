@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-02T10:04:31+08:00",
+  "updated_at": "2027-01-02T11:05:08+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "APA",
+      "title": "敘利亞民航主管機關1/2宣布大馬士革國際機場暫停航班24小時，因應中東戰事升級",
+      "url": "https://en.apa.az/asia/syria-suspends-flights-to-damascus-international-airport-545697"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "飛安",
+      "source": "Men's Journal",
+      "title": "捷藍B6 1784事故更新：涉事A320（N536JB）亦為2005年洛杉磯前輪轉向異常緊急降落的同一架客機；本次141人疏散、5人送醫，兩起原因是否相關尚未確認",
+      "url": "https://www.mensjournal.com/news/jetblue-fort-lauderdale-plane-same-jet-2005-lax-landing"
+    },
     {
       "date": "2027-01-02",
       "category": "航空",
@@ -14,13 +28,6 @@
       "source": "美國駐阿聯酋使館",
       "title": "美國1/2將阿聯酋旅遊警示升至第四級（不要前往），英國亦自1/1建議避免非必要赴阿聯酋及卡達旅行",
       "url": "https://ae.usembassy.gov/travel-advisory-united-arab-emirates-2/"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "飛安",
-      "source": "WSVN",
-      "title": "捷藍B6 1784 A320於美東1/1以前起落架未放下狀態降落，141人疏散、5名旅客送醫；羅德岱堡機場已重開南跑道，北跑道仍關閉",
-      "url": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/"
     },
     {
       "date": "2027-01-02",
@@ -266,6 +273,13 @@
       "source": "Times of India（引述 IndiGo）",
       "title": "IndiGo 2026 年引進 58 架、退租或退出 35 架客機，年底機隊逾 430 架；規劃 2027 年底 A321XLR 增至 14 架、2028 年引進 A350",
       "url": "https://timesofindia.indiatimes.com/business/india-business/2026-when-airbus-delivered-most-planes-globally-to-indias-indigo/articleshow/137206696.cms"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "航空",
+      "source": "Aviation A2Z",
+      "title": "印度航空據12/31媒體報導已取消Vista Stream機上串流娛樂，多數A320neo因此無機上娛樂，A321neo保留椅背螢幕；尚未公布替代方案",
+      "url": "https://aviationa2z.com/index.php/2026/12/31/air-india-removes-inflight-entertainment-from-a320neos/"
     },
     {
       "date": "2026-12-31",
