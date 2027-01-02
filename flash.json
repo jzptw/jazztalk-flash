@@ -1,19 +1,26 @@
 {
-  "updated_at": "2027-01-02T17:03:32+08:00",
+  "updated_at": "2027-01-02T18:05:55+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航空",
+      "source": "Emirates",
+      "title": "阿聯酋航空1/2恢復杜拜出發航班辦理登機手續，台北16:25官方取消名單仍有88班（44組來回），1/3另取消巴林2班；受影響旅客可改訂或退款",
+      "url": "https://www.emirates.com/english/help/travel-updates/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "機場",
+      "source": "Dubai Airports",
+      "title": "杜拜機場公司1/2確認阿聯酋領空一度局部關閉，杜拜國際機場（DXB）及阿勒馬克圖姆機場（DWC）部分航班延誤或取消",
+      "url": "https://media.dubaiairports.ae/operational-updates---dxb-and-dwc/"
+    },
     {
       "date": "2027-01-02",
       "category": "航空",
       "source": "Aviation Wire",
       "title": "日航羽田機場1/2行李搬運系統已於日本時間14:15恢復，國內線12班取消、3,154人受影響，另29班延誤；日航確認非網路攻擊",
       "url": "https://www.aviationwire.jp/archives/357736"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航空",
-      "source": "Emirates",
-      "title": "阿聯酋航空1/2台北16:25官方取消名單擴至88班（44組來回），新增倫敦、巴黎、蘇黎世等航線，1/3另取消巴林2班；受影響旅客可查詢改訂或退款",
-      "url": "https://www.emirates.com/english/help/travel-updates/"
     },
     {
       "date": "2027-01-02",
@@ -140,6 +147,27 @@
       "source": "IntelliNews",
       "title": "中東戰事再起：以色列暫停所有民航機場營運，伊朗及伊拉克關閉領空；德黑蘭主要國際機場停飛至另行通知，波斯灣轉機航班面臨繞飛及延誤",
       "url": "https://www.intellinews.com/iran-halts-all-flights-at-main-tehran-airport-shuts-airspace/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "San Francisco Business Times",
+      "title": "聯合航空MileagePlus自1/1實施2028會籍新門檻，取消航段搭配PQP的達標方式，四級門檻為6,000／12,000／18,000／32,000 PQP，仍須搭乘至少4班UA或United Express",
+      "url": "https://www.bizjournals.com/sanfrancisco/news/2027/01/01/united-airlines-alaska-loyalty-program-changes.html"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "InsideFlyer",
+      "title": "Aeroplan今年起實施10% Head Start：符合資格的加拿大高階聯名卡正卡持有人，若2026/12/15前獲核卡且2027/2/15具25K以上會籍，3月底前獲去年全部SQC的10%，不設上限",
+      "url": "https://www.insideflyer.com/posts/aeroplan-adds-uncapped-10-status-credit-carryover/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "航空",
+      "source": "Financial Express",
+      "title": "印度航空執行長元旦向會員表示將以A350-900執飛每日德里－多倫多航班，持續強化孟買及班加羅爾樞紐，並計畫2027年與印度國家銀行推出聯名信用卡",
+      "url": "https://www.financialexpress.com/business/airlines-aviation/air-india-steps-up-focus-on-customer-experience-network-hubs/4423840/"
     },
     {
       "date": "2027-01-01",
