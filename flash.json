@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-02T11:05:08+08:00",
+  "updated_at": "2027-01-02T12:01:48+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "FlightStats、鉅聞天下（航班追蹤資料）",
+      "title": "阿聯酋航空1/2杜拜－桃園EK366一度預估延誤2小時30分出發，台北預估17:33抵達；各航班追蹤平台時間不一致，實際起降待確認",
+      "url": "https://www.flightstats.com/v2/flight-tracker/EK/366?date=2&flightId=1428125518&month=1&year=2027"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "飯店",
+      "source": "The MileLion、台灣Visa官方條款",
+      "title": "Visa與GHA DISCOVERY免費會籍配對延至2027/12/31，台灣Visa無限卡可升Titanium、御璽及白金卡可升Platinum，2027年取得會籍效期至2028年底",
+      "url": "https://milelion.com/2027/01/02/get-instant-gha-discovery-titanium-with-a-visa-infinite-card/"
+    },
     {
       "date": "2027-01-02",
       "category": "航空",
