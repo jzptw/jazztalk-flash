@@ -1,6 +1,48 @@
 {
-  "updated_at": "2027-01-02T14:06:03+08:00",
+  "updated_at": "2027-01-02T15:06:28+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "Business Upturn（引述IndiGo）",
+      "title": "IndiGo因中東空域限制取消往返阿聯酋、科威特、巴林及多哈航班至1/3印度時間02:00，受影響旅客可全額退款或改搭後續航班",
+      "url": "https://businessupturn.com/sectors/aviation/indigo-cancels-flights-to-kuwait-bahrain-doha-and-uae-until-2-am-tomorrow-amid-airspace-restrictions/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "The National（引述航司）、Gulf News",
+      "title": "阿聯酋航空1/2台北約14:15恢復杜拜出發航班報到，取消航班增至58班（29組來回），含曼谷、雪梨、墨爾本及休士頓，旅客出發前須確認航班",
+      "url": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "Etihad Airways",
+      "title": "阿提哈德1/2官方取消阿布達比往返喀比、清邁、貝魯特、安曼、科威特及大馬士革共12班，特拉維夫航線1/2至1/3全數取消",
+      "url": "https://www.etihad.com/en-my/manage/flight-status"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "約旦通訊社（引述約旦皇家航空）",
+      "title": "約旦皇家航空1/2取消飛往敘利亞及伊拉克航班，部分其他航班因改道調整時刻；約旦民航主管機關確認本國空域仍開放",
+      "url": "https://petra.gov.jo/en/news/royal-jordanian-announces-changes-to-its-flight-schedule%C2%A0"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "印度快報、印度時報",
+      "title": "馬航吉隆坡－多哈MH164及阿聯酋班加羅爾－杜拜EK569於1/2改降孟買，另兩班折返，印度航空孟買－倫敦AI129取消",
+      "url": "https://indianexpress.com/article/cities/mumbai/west-asia-airspace-disrupt-mumbai-flights-services-11030454/"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "航班異動",
+      "source": "Gulf Business（引述flydubai）、The National",
+      "title": "杜拜航空因中東空域限制調整航班，1/2至少取消8班往返特拉維夫及貝魯特的航班、杜拜往返伊拉克航班暫停或取消",
+      "url": "https://gulfbusiness.com/en/2027/aviation/dubai-flight-disruptions-emirates-suspends-check-ins-flydubai-cancels-multiple-flights-amid-missile-threat/"
+    },
     {
       "date": "2027-01-02",
       "category": "航班異動",
@@ -21,13 +63,6 @@
       "source": "JetBlue",
       "title": "捷藍航空佛州事故後公布退改票豁免，1/1前購買的1/1往返羅德岱堡自營航班可免手續費及票差改至1/5前搭乘，或原付款方式退款",
       "url": "https://www.jetblue.com/travel-alerts"
-    },
-    {
-      "date": "2027-01-02",
-      "category": "航班異動",
-      "source": "Emirates",
-      "title": "阿聯酋航空1/2台北12:31官方更新：杜拜出發航班逐步恢復，但報到仍暫停，已取消23班含河內、雪梨及墨爾本航班，旅客暫勿前往機場",
-      "url": "https://www.emirates.com/english/help/travel-updates/"
     },
     {
       "date": "2027-01-02",
