@@ -1,12 +1,19 @@
 {
-  "updated_at": "2027-01-02T07:00:26+08:00",
+  "updated_at": "2027-01-02T08:07:00+08:00",
   "items": [
     {
       "date": "2027-01-02",
       "category": "飛安",
-      "source": "Fox News（引述機場）、WESH（引述FAA）",
-      "title": "捷藍航空客機美東1/1降落羅德岱堡機場時據初報鼻輪起落架塌陷，旅客已疏散；FAA暫停抵達航班，原訂台北1/2 07:15解除，傷亡及原因待確認",
-      "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing"
+      "source": "Reuters",
+      "title": "捷藍B6 1784卡塔赫納－羅德岱堡A320於美東1/1以前起落架未放下狀態降落並滑出跑道部分範圍，135名旅客、6名機組員疏散，5名旅客送醫，FAA調查",
+      "url": "https://www.reuters.com/business/aerospace-defense/jetblue-flight-lands-florida-with-nose-gear-up-2027-01-01/"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "哩程",
+      "source": "One Mile at a Time",
+      "title": "Atmos Rewards 1/1正式實施三種累積模式：每飛行哩1點、每美元5點或每航段500點；選擇按金額累積時，符合資格的夥伴直售國際商務及頭等艙按距離250%累積，每年可變更一次",
+      "url": "https://onemileatatime.com/guides/atmos-rewards-choose-how-earn-points/"
     },
     {
       "date": "2027-01-01",
